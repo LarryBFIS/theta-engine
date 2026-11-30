@@ -3398,14 +3398,34 @@
           "executed_at": "2026-11-23T16:40:51.751Z"
         }
       ],
-      "close_orders": [],
-      "close_net_cash": 0.0,
-      "close_legs": [],
-      "closed_at": null,
-      "status": "open",
-      "realized_pnl": null,
-      "unrealized_pnl": 54.74,
-      "cost_to_close_mid": 81.0,
+      "close_orders": [
+        "531008977"
+      ],
+      "close_net_cash": -69.25,
+      "close_legs": [
+        {
+          "symbol": "SPY   261224P00665000",
+          "action": "Sell to Close",
+          "quantity": 1.0,
+          "price": 2.53,
+          "net_cash": 252.87,
+          "fees": 0.13,
+          "executed_at": "2026-11-30T14:30:48.111Z"
+        },
+        {
+          "symbol": "SPY   261224P00675000",
+          "action": "Buy to Close",
+          "quantity": 1.0,
+          "price": 3.22,
+          "net_cash": -322.12,
+          "fees": 0.12,
+          "executed_at": "2026-11-30T14:30:48.111Z"
+        }
+      ],
+      "closed_at": "2026-11-30",
+      "status": "closed",
+      "unrealized_pnl": null,
+      "realized_pnl": 66.49,
       "structure": "short_put_vertical",
       "short_strike": 675.0,
       "long_strike": 665.0,
@@ -3416,7 +3436,8 @@
       "spread_type": "credit",
       "max_profit_total": 138.0,
       "max_loss_total": 862.0,
-      "bpr_total": 862.0
+      "bpr_total": 862.0,
+      "close_debit_per_contract": 0.69
     },
     {
       "id": "ledger_053_spy",
@@ -3444,14 +3465,34 @@
           "executed_at": "2026-11-24T17:13:40.227Z"
         }
       ],
-      "close_orders": [],
-      "close_net_cash": 0.0,
-      "close_legs": [],
-      "closed_at": null,
-      "status": "open",
-      "realized_pnl": null,
-      "unrealized_pnl": 52.24,
-      "cost_to_close_mid": 65.5,
+      "close_orders": [
+        "531201459"
+      ],
+      "close_net_cash": -64.25,
+      "close_legs": [
+        {
+          "symbol": "SPY   261224P00670000",
+          "action": "Buy to Close",
+          "quantity": 1.0,
+          "price": 3.02,
+          "net_cash": -302.12,
+          "fees": 0.12,
+          "executed_at": "2026-11-30T14:30:06.185Z"
+        },
+        {
+          "symbol": "SPY   261224P00660000",
+          "action": "Sell to Close",
+          "quantity": 1.0,
+          "price": 2.38,
+          "net_cash": 237.87,
+          "fees": 0.13,
+          "executed_at": "2026-11-30T14:30:06.186Z"
+        }
+      ],
+      "closed_at": "2026-11-30",
+      "status": "closed",
+      "unrealized_pnl": null,
+      "realized_pnl": 53.49,
       "structure": "short_put_vertical",
       "short_strike": 670.0,
       "long_strike": 660.0,
@@ -3462,7 +3503,8 @@
       "spread_type": "credit",
       "max_profit_total": 120.0,
       "max_loss_total": 880.0,
-      "bpr_total": 880.0
+      "bpr_total": 880.0,
+      "close_debit_per_contract": 0.64
     },
     {
       "id": "ledger_054_qqq",
@@ -3496,8 +3538,8 @@
       "closed_at": null,
       "status": "open",
       "realized_pnl": null,
-      "unrealized_pnl": -47.75,
-      "cost_to_close_mid": 173.5,
+      "unrealized_pnl": -66.75,
+      "cost_to_close_mid": 192.5,
       "structure": "short_call_vertical",
       "short_strike": 690.0,
       "long_strike": 698.0,
