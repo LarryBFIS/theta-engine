@@ -1,11 +1,12 @@
 # Opportunity scan
 
-_Generated 2026-11-30T14:17:43.360581+00:00 · short put verticals ranked by expected return on BPR · regime: elevated vol — premium rich, proceed (-0% day)._
+_Generated 2026-11-30T14:46:07.258958+00:00 · short put verticals ranked by expected return on BPR · regime: elevated vol — premium rich, proceed (-1% day)._
 
 | # | Trade | Tag | DTE | Credit | BPR | POP | Cr/BPR | EV/ctr | EV/BPR | IVR |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | IWM 257/252p | PAPER | 31 | $0.50 | $450 | 80% | 11% | $+2 | 0.4% | 45% |
-| 2 | QQQ 707/715p | PAPER | 31 | $0.93 | $707 | 80% | 13% | $+6 | 0.9% | 66% |
+| 1 | SPY 689/680p | PAPER | 31 | $0.92 | $808 | 80% | 11% | $+6 | 0.8% | 53% |
+| 2 | IWM 256/251p | PAPER | 31 | $0.50 | $450 | 81% | 11% | $+3 | 0.6% | 45% |
+| 3 | QQQ 709/717p | PAPER | 31 | $0.96 | $704 | 80% | 14% | $+6 | 0.9% | 66% |
 
 ## Long-vol watch · cheap IV into a catalyst (paper only)
 
