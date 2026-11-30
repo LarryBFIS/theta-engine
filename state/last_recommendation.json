@@ -1,22 +1,22 @@
 {
-  "last_run": "2026-11-27T20:54:57.618768+00:00",
-  "market_view": "Market is closed for Thanksgiving \u2014 no new price action since last poll 9 minutes ago. QQQ call spread remains the primary risk heading into Monday's open with tech ripping +2.69% today and QQQ sitting only 6% below the 690 short strike.",
+  "last_run": "2026-11-30T13:14:36.274190+00:00",
+  "market_view": "Broad risk-on rip today with SPY +1.62% and QQQ +2.69%, yet VIX sits at 23.5 in a 'risk_off' regime classification \u2014 this divergence is suspicious and likely means the rally is happening into elevated uncertainty. The QQQ call spread is the fire here: QQQ at 651 is now only ~6% below the 690 short strike, and today's tech-led surge (XLK +2.8%) is compressing that buffer fast.",
   "SPY 675/665p": {
-    "action": "HOLD",
+    "action": "ACTION",
     "confidence": 0.88,
-    "timestamp": "2026-11-27T20:54:46.983321+00:00",
-    "reasoning": "Mid $0.855 is ~38% profit with SPY 7.3% OTM \u2014 no breach risk, theta grinding over the long weekend toward 50% target at $0.69."
+    "timestamp": "2026-11-30T13:14:14.504862+00:00",
+    "reasoning": "Mid at $0.70 is 49.3% profit on a $1.38 credit \u2014 that's essentially at the 50% manage target, and with 23 DTE hitting the 21 DTE exit rule in 2 days, this is ready to close now. SPY ripping +1.62% today only helps the puts."
   },
   "SPY 670/660p": {
-    "action": "HOLD",
-    "confidence": 0.83,
-    "timestamp": "2026-11-27T20:54:46.983321+00:00",
-    "reasoning": "Mid $0.755 is ~37% profit with SPY 8% OTM \u2014 GTC close order at $0.60 debit should already be queued for Monday open."
+    "action": "ACTION",
+    "confidence": 0.85,
+    "timestamp": "2026-11-30T13:14:14.504862+00:00",
+    "reasoning": "Mid at $0.655 is 45.4% profit on $1.20 credit \u2014 just under 50% but with 21 DTE in 2 days and SPY +1.62% today further compressing put premium, closing now captures nearly full target and frees BPR. Don't wait for Tuesday's hard exit."
   },
   "QQQ 690/698c": {
-    "action": "WATCH",
-    "confidence": 0.92,
-    "timestamp": "2026-11-27T20:54:46.983321+00:00",
-    "reasoning": "Mid $1.59 is 24% underwater vs $1.28 credit \u2014 hard stop triggers at $1.92 mid (1.5x rule), and a Monday gap-up in tech on low volume could close the 6% buffer to 690 short strike fast."
+    "action": "CRITICAL",
+    "confidence": 0.95,
+    "timestamp": "2026-11-30T13:14:14.504862+00:00",
+    "reasoning": "Mid is $1.87 against a $1.28 credit \u2014 that's 46% underwater and the 1.5x loss rule triggers at $1.92 mid, which is one more leg of this tech rally away. QQQ is up +2.69% today with XLK +2.8%, and the 690 short strike is only 5.98% OTM with 23 DTE \u2014 this spread is bleeding toward max loss."
   }
 }
