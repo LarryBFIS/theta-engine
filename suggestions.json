@@ -81719,6 +81719,35 @@
       "alternative": null,
       "status": "pending",
       "decided_at": null
+    },
+    {
+      "id": "sug_20261130T082728_trade_051_spy_670_660",
+      "trade_id": "trade_051_spy_670_660",
+      "timestamp": "2026-11-30T08:27:28.450427-05:00",
+      "action": "CLOSE",
+      "urgency": "normal",
+      "reasoning": [
+        "\u2705 Captured 50% of max profit at mid (target 50%).",
+        "Close cost: $0.60 mid / $0.88 worst-case fill.",
+        "Profit if closed: $60 (mid) to $32 (worst).",
+        "Closes free $880 BPR for the next setup."
+      ],
+      "metrics_snapshot": {
+        "cost_to_close_mid": 0.5950000000000002,
+        "cost_to_close_worst": 0.8799999999999999,
+        "profit_if_closed_mid": 60.49999999999998,
+        "profit_if_closed_worst": 32.00000000000001,
+        "pct_max_profit_captured_mid": 0.5041666666666665,
+        "dte": 23,
+        "underlying_price": 728.3200073242188,
+        "short_strike_breached": false,
+        "has_live_quotes": true,
+        "net_liq": 5750.253,
+        "day_pnl": 0.0
+      },
+      "alternative": "Hold for $60 more potential profit but risk $880 if breached before expiry.",
+      "status": "pending",
+      "decided_at": null
     }
   ]
 }
