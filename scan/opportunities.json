@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01T18:21:48.030505+00:00",
+  "generated_at": "2026-12-01T18:23:45.839623+00:00",
   "regime": {
-    "vix": 19.58,
-    "vix_day_change_pct": -0.1084,
+    "vix": 19.55,
+    "vix_day_change_pct": -0.1097,
     "level": "normal",
     "stand_down": false,
     "note": "normal regime (-11% day)"
@@ -37,20 +37,20 @@
       },
       "width": 10.0,
       "credit": 1.31,
-      "put_credit": 0.84,
-      "call_credit": 0.47,
+      "put_credit": 0.83,
+      "call_credit": 0.48,
       "fees_est": 3.0,
       "bpr": 869.0,
       "max_loss": 869.0,
       "pop": 0.768,
-      "put_short_delta": 0.1,
+      "put_short_delta": 0.099,
       "call_short_delta": 0.134,
       "credit_to_bpr": 0.151,
       "ev_per_contract": 1.74,
       "ev_on_bpr": 0.002,
       "iv": 0.2519,
       "iv_rank": 0.456,
-      "underlying_price": 667.43,
+      "underlying_price": 667.56,
       "liquidity": 4,
       "earnings_date": null,
       "tag": "paper",
@@ -68,7 +68,7 @@
       ],
       "rank_score": 0.001018,
       "agent_action": "guarded",
-      "agent_reason": "Doubles up an already-open QQQ/us_tech position (a cluster with negative realized expectancy in our book) while selling short vol into a -11% down day with IV rank only 0.456 and near-zero EV on BPR \u2014 correlated, poorly timed, and marginal.",
+      "agent_reason": "Adds a second correlated QQQ/us_tech position (cluster and single-name both on the AVOID list) with EV/BPR ~0.002 and only mid-range IV rank \u2014 no edge, poorly timed on a down day, and it concentrates rather than diversifies the book.",
       "guarded_warn": true,
       "demoted": "guarded \u2014 surfaced with a caution, paper only",
       "agent_reviewed": true,
@@ -76,7 +76,7 @@
         "level": "clear",
         "hits": []
       },
-      "net_liq": 5731.566,
+      "net_liq": 5730.283,
       "ticket": {
         "underlying": "QQQ",
         "code": "IC",
@@ -126,12 +126,12 @@
           "exit_dte": 21
         },
         "fits_live_cap": false,
-        "live_cap": 573.16,
+        "live_cap": 573.03,
         "suggested_width": 7,
         "fit_note": "\u26a0 max loss $869 > 10% live cap ($573) \u2014 narrow to ~7-wide for live, or keep on paper.",
         "text": "QQQ IC \u00d71 \u2014 SELL 610P / BUY 600P / SELL 725C / BUY 733C (2026-12-31) @ $1.31 net credit. Max loss $869. After fill: GTC buy-to-close @ $0.66 (50%). \u26a0 max loss $869 > 10% live cap ($573) \u2014 narrow to ~7-wide for live, or keep on paper."
       },
-      "posted_at": "2026-12-01T18:21:48.030505+00:00"
+      "posted_at": "2026-12-01T18:23:45.839623+00:00"
     }
   ],
   "long_vol": [],
@@ -205,11 +205,11 @@
     ]
   },
   "agent": {
-    "generated_at": "2026-12-01T18:21:47.617583+00:00",
+    "generated_at": "2026-12-01T18:23:45.519756+00:00",
     "model": "kimi-k3",
-    "market_view": "The regime label says 'normal' but the tape note shows a -11% day \u2014 that is a fast, crashing tape where realized vol is almost certainly outpacing the moderate 19.58 VIX print. Selling a balanced short-vol structure into an accelerating equity sell-off is poor timing; the put wing is exposed and implied is not compensating for the actual move.",
-    "portfolio_note": "The book already holds QQQ, IWM, and SPY \u2014 three highly correlated US equity index positions that are effectively one equity-beta bet. Adding a second QQQ structure on top of the existing open QQQ position concentrates, not diversifies, the same risk.",
-    "vol_verdict": "implied_cheap",
+    "market_view": "Normal regime with VIX 19.55, but the tape note flags a down day (-11% day), so the path of least resistance is lower and vol is only mid-range, not elevated. That is a poor backdrop for adding tech short-premium with essentially zero edge \u2014 selling into weakness without rich implied is un compensated.",
+    "portfolio_note": "Book is already fully US-equity-index correlated (QQQ, SPY, IWM) with flat unrealized PnL. A second QQQ position would double the single-name tech bet, not diversify it.",
+    "vol_verdict": "fair",
     "reviewed": 1,
     "vetoed": 1,
     "downsized": 0,
@@ -217,7 +217,7 @@
       {
         "id": "QQQ|iron_condor|610/725",
         "action": "veto",
-        "reason": "Doubles up an already-open QQQ/us_tech position (a cluster with negative realized expectancy in our book) while selling short vol into a -11% down day with IV rank only 0.456 and near-zero EV on BPR \u2014 correlated, poorly timed, and marginal."
+        "reason": "Adds a second correlated QQQ/us_tech position (cluster and single-name both on the AVOID list) with EV/BPR ~0.002 and only mid-range IV rank \u2014 no edge, poorly timed on a down day, and it concentrates rather than diversifies the book."
       }
     ]
   },
@@ -241,20 +241,20 @@
       },
       "width": 10.0,
       "credit": 1.31,
-      "put_credit": 0.84,
-      "call_credit": 0.47,
+      "put_credit": 0.83,
+      "call_credit": 0.48,
       "fees_est": 3.0,
       "bpr": 869.0,
       "max_loss": 869.0,
       "pop": 0.768,
-      "put_short_delta": 0.1,
+      "put_short_delta": 0.099,
       "call_short_delta": 0.134,
       "credit_to_bpr": 0.151,
       "ev_per_contract": 1.74,
       "ev_on_bpr": 0.002,
       "iv": 0.2519,
       "iv_rank": 0.456,
-      "underlying_price": 667.43,
+      "underlying_price": 667.56,
       "liquidity": 4,
       "earnings_date": null,
       "tag": "paper",
@@ -272,7 +272,7 @@
       ],
       "rank_score": 0.001018,
       "agent_action": "guarded",
-      "agent_reason": "Doubles up an already-open QQQ/us_tech position (a cluster with negative realized expectancy in our book) while selling short vol into a -11% down day with IV rank only 0.456 and near-zero EV on BPR \u2014 correlated, poorly timed, and marginal.",
+      "agent_reason": "Adds a second correlated QQQ/us_tech position (cluster and single-name both on the AVOID list) with EV/BPR ~0.002 and only mid-range IV rank \u2014 no edge, poorly timed on a down day, and it concentrates rather than diversifies the book.",
       "guarded_warn": true,
       "demoted": "guarded \u2014 surfaced with a caution, paper only",
       "agent_reviewed": true,
@@ -280,7 +280,7 @@
         "level": "clear",
         "hits": []
       },
-      "net_liq": 5731.566,
+      "net_liq": 5730.283,
       "ticket": {
         "underlying": "QQQ",
         "code": "IC",
@@ -330,12 +330,12 @@
           "exit_dte": 21
         },
         "fits_live_cap": false,
-        "live_cap": 573.16,
+        "live_cap": 573.03,
         "suggested_width": 7,
         "fit_note": "\u26a0 max loss $869 > 10% live cap ($573) \u2014 narrow to ~7-wide for live, or keep on paper.",
         "text": "QQQ IC \u00d71 \u2014 SELL 610P / BUY 600P / SELL 725C / BUY 733C (2026-12-31) @ $1.31 net credit. Max loss $869. After fill: GTC buy-to-close @ $0.66 (50%). \u26a0 max loss $869 > 10% live cap ($573) \u2014 narrow to ~7-wide for live, or keep on paper."
       },
-      "posted_at": "2026-12-01T18:21:48.030505+00:00"
+      "posted_at": "2026-12-01T18:23:45.839623+00:00"
     }
   ],
   "skipped": {
