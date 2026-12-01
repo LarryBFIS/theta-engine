@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T13:21:37.901696+00:00",
+  "generated_at": "2026-12-01T13:51:20.651070+00:00",
   "regime": {
-    "vix": 20.71,
-    "vix_day_change_pct": -0.0569,
+    "vix": 20.99,
+    "vix_day_change_pct": -0.0442,
     "level": "elevated",
     "stand_down": false,
-    "note": "elevated vol \u2014 premium rich, proceed (-6% day)"
+    "note": "elevated vol \u2014 premium rich, proceed (-4% day)"
   },
   "params": {
     "min_iv_rank": 0.3,
@@ -17,101 +17,7 @@
     "longvol_max_iv_rank": 0.3,
     "longvol_catalyst_days": 14
   },
-  "top": [
-    {
-      "underlying": "QQQ",
-      "structure": "short_put_vertical",
-      "expiry": "2026-12-31",
-      "dte": 30,
-      "short_strike": 615.0,
-      "long_strike": 605.0,
-      "short_symbol": "QQQ   261231P00615000",
-      "long_symbol": "QQQ   261231P00605000",
-      "width": 10.0,
-      "credit": 1.01,
-      "mid_credit": 1.28,
-      "fees_est": 3.0,
-      "bpr": 899.0,
-      "max_loss": 899.0,
-      "pop": 0.795,
-      "short_delta": 0.181,
-      "short_spread_pct": 0.048,
-      "credit_to_bpr": 0.112,
-      "ev_per_contract": 6.14,
-      "ev_on_bpr": 0.0068,
-      "iv": 0.2972,
-      "iv_rank": 0.537,
-      "underlying_price": 662.18,
-      "liquidity": 4,
-      "earnings_date": null,
-      "tag": "paper",
-      "sized_for": "paper",
-      "contracts": 1,
-      "max_loss_total": 899.0,
-      "bpr_total": 899.0,
-      "trend": "mixed",
-      "sized_capped": true,
-      "reasoning": "\u26a0\ufe0f BE CAREFUL \u2014 tech ETF with a losing record (-$567). short put vertical 615/605p \u00d71 \u2014 rich premium. Edge: IV rank 54%, EV $+6/ctr (+0.7% on BPR). POP 80% \u00b7 credit $1.01 \u00b7 max loss $899 \u00b7 BPR $899 \u00b7 30 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
-      "learn_multiplier": 0.603,
-      "learn_notes": [
-        "asset_class=single_name \u00d70.68",
-        "cluster=us_tech \u00d70.75",
-        "structure=short_put_vertical \u00d71.19"
-      ],
-      "rank_score": 0.0041,
-      "agent_action": "guarded",
-      "agent_reason": "Single-name tech (QQQ) in us_tech cluster already has 1 open; adding a 2nd would hit cap and violate diversification. Engine shows single_name wr 25% (vs 37% prior) and us_tech wr 27%; additionally, timing into a -6% directional flush with ",
-      "guarded_warn": true,
-      "demoted": "guarded \u2014 surfaced with a caution, paper only",
-      "agent_reviewed": true,
-      "news_risk": {
-        "level": "clear",
-        "hits": []
-      },
-      "net_liq": 5736.54,
-      "ticket": {
-        "underlying": "QQQ",
-        "code": "VP",
-        "order_type": "Net Credit",
-        "limit": 1.01,
-        "contracts": 1,
-        "expiry": "2026-12-31",
-        "legs": [
-          {
-            "action": "SELL",
-            "qty": 1,
-            "expiry": "2026-12-31",
-            "strike": 615.0,
-            "type": "P"
-          },
-          {
-            "action": "BUY",
-            "qty": 1,
-            "expiry": "2026-12-31",
-            "strike": 605.0,
-            "type": "P"
-          }
-        ],
-        "credit_total": 101.0,
-        "max_loss_total": 899.0,
-        "bpr_total": 899.0,
-        "pop": 0.795,
-        "tag": "paper",
-        "manage": {
-          "profit_target_pct": 50,
-          "close_debit": 0.51,
-          "stop_debit": 2.52,
-          "exit_dte": 21
-        },
-        "fits_live_cap": false,
-        "live_cap": 573.65,
-        "suggested_width": 6,
-        "fit_note": "\u26a0 max loss $899 > 10% live cap ($574) \u2014 narrow to ~6-wide for live, or keep on paper.",
-        "text": "QQQ VP \u00d71 \u2014 SELL 615P / BUY 605P (2026-12-31) @ $1.01 net credit. Max loss $899. After fill: GTC buy-to-close @ $0.51 (50%). \u26a0 max loss $899 > 10% live cap ($574) \u2014 narrow to ~6-wide for live, or keep on paper."
-      },
-      "posted_at": "2026-12-01T13:21:37.901696+00:00"
-    }
-  ],
+  "top": [],
   "long_vol": [],
   "events": [],
   "learnings": {
@@ -182,122 +88,13 @@
       }
     ]
   },
-  "agent": {
-    "generated_at": "2026-12-01T13:21:37.662402+00:00",
-    "model": "claude-haiku-4-5",
-    "market_view": "VIX 20.71, elevated regime with premium rich; -6% day suggests volatility crush may persist, favoring premium sellers on a tactical basis. However, momentum is directional; new shorts into tech should wait for stabilization.",
-    "portfolio_note": "Book is down $74 across 3 open positions (QQQ, IWM, SPY). Adding a 4th position, especially in already-exposed us_tech cluster, concentrates risk during a drawdown.",
-    "vol_verdict": "implied_rich",
-    "reviewed": 1,
-    "vetoed": 1,
-    "downsized": 0,
-    "decisions": [
-      {
-        "id": "QQQ|short_put_vertical|615/605",
-        "action": "veto",
-        "reason": "Single-name tech (QQQ) in us_tech cluster already has 1 open; adding a 2nd would hit cap and violate diversification. Engine shows single_name wr 25% (vs 37% prior) and us_tech wr 27%; additionally, timing into a -6% directional flush with "
-      }
-    ]
-  },
-  "all_candidates": [
-    {
-      "underlying": "QQQ",
-      "structure": "short_put_vertical",
-      "expiry": "2026-12-31",
-      "dte": 30,
-      "short_strike": 615.0,
-      "long_strike": 605.0,
-      "short_symbol": "QQQ   261231P00615000",
-      "long_symbol": "QQQ   261231P00605000",
-      "width": 10.0,
-      "credit": 1.01,
-      "mid_credit": 1.28,
-      "fees_est": 3.0,
-      "bpr": 899.0,
-      "max_loss": 899.0,
-      "pop": 0.795,
-      "short_delta": 0.181,
-      "short_spread_pct": 0.048,
-      "credit_to_bpr": 0.112,
-      "ev_per_contract": 6.14,
-      "ev_on_bpr": 0.0068,
-      "iv": 0.2972,
-      "iv_rank": 0.537,
-      "underlying_price": 662.18,
-      "liquidity": 4,
-      "earnings_date": null,
-      "tag": "paper",
-      "sized_for": "paper",
-      "contracts": 1,
-      "max_loss_total": 899.0,
-      "bpr_total": 899.0,
-      "trend": "mixed",
-      "sized_capped": true,
-      "reasoning": "\u26a0\ufe0f BE CAREFUL \u2014 tech ETF with a losing record (-$567). short put vertical 615/605p \u00d71 \u2014 rich premium. Edge: IV rank 54%, EV $+6/ctr (+0.7% on BPR). POP 80% \u00b7 credit $1.01 \u00b7 max loss $899 \u00b7 BPR $899 \u00b7 30 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
-      "learn_multiplier": 0.603,
-      "learn_notes": [
-        "asset_class=single_name \u00d70.68",
-        "cluster=us_tech \u00d70.75",
-        "structure=short_put_vertical \u00d71.19"
-      ],
-      "rank_score": 0.0041,
-      "agent_action": "guarded",
-      "agent_reason": "Single-name tech (QQQ) in us_tech cluster already has 1 open; adding a 2nd would hit cap and violate diversification. Engine shows single_name wr 25% (vs 37% prior) and us_tech wr 27%; additionally, timing into a -6% directional flush with ",
-      "guarded_warn": true,
-      "demoted": "guarded \u2014 surfaced with a caution, paper only",
-      "agent_reviewed": true,
-      "news_risk": {
-        "level": "clear",
-        "hits": []
-      },
-      "net_liq": 5736.54,
-      "ticket": {
-        "underlying": "QQQ",
-        "code": "VP",
-        "order_type": "Net Credit",
-        "limit": 1.01,
-        "contracts": 1,
-        "expiry": "2026-12-31",
-        "legs": [
-          {
-            "action": "SELL",
-            "qty": 1,
-            "expiry": "2026-12-31",
-            "strike": 615.0,
-            "type": "P"
-          },
-          {
-            "action": "BUY",
-            "qty": 1,
-            "expiry": "2026-12-31",
-            "strike": 605.0,
-            "type": "P"
-          }
-        ],
-        "credit_total": 101.0,
-        "max_loss_total": 899.0,
-        "bpr_total": 899.0,
-        "pop": 0.795,
-        "tag": "paper",
-        "manage": {
-          "profit_target_pct": 50,
-          "close_debit": 0.51,
-          "stop_debit": 2.52,
-          "exit_dte": 21
-        },
-        "fits_live_cap": false,
-        "live_cap": 573.65,
-        "suggested_width": 6,
-        "fit_note": "\u26a0 max loss $899 > 10% live cap ($574) \u2014 narrow to ~6-wide for live, or keep on paper.",
-        "text": "QQQ VP \u00d71 \u2014 SELL 615P / BUY 605P (2026-12-31) @ $1.01 net credit. Max loss $899. After fill: GTC buy-to-close @ $0.51 (50%). \u26a0 max loss $899 > 10% live cap ($574) \u2014 narrow to ~6-wide for live, or keep on paper."
-      },
-      "posted_at": "2026-12-01T13:21:37.901696+00:00"
-    }
-  ],
+  "agent": null,
+  "all_candidates": [],
   "skipped": {
     "SPY": "failed: pv: credit/width 0.07 < 0.10",
-    "IWM": "failed: pv: credit/width 0.06 < 0.10",
-    "DIA": "failed: pv: spread short 35%/long 46%",
+    "IWM": "failed: pv: credit/width 0.10 < 0.10",
+    "DIA": "failed: pv: spread short 48%/long 38%",
+    "QQQ": "failed: pv: credit/width 0.09 < 0.10",
     "XLE": "failed: pv: spread short 17%/long 112%",
     "XLF": "failed: pv: no/invalid leg quote",
     "XLV": "failed: pv: no/invalid leg quote",
