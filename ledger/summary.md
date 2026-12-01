@@ -1,19 +1,19 @@
 # Ledger Summary
 
-_Generated 2026-12-01T20:19:02.093477+00:00 from tastytrade transaction history._
+_Generated 2026-12-01T20:31:59.472560+00:00 from tastytrade transaction history._
 
 ## Reconciliation
 
 | Item | Amount |
 |---|---:|
 | Starting capital | $3,389.91 |
-| Net liq (now) | $5,722.07 |
+| Net liq (now) | $5,717.79 |
 | Strategy realized (closed) | $+139.43 |
-| Strategy unrealized (open) | $-114.25 |
-| **Strategy P&L** | **$+25.18** |
+| Strategy unrealized (open) | $-121.25 |
+| **Strategy P&L** | **$+18.18** |
 | Money movement | $-1,869.49 |
-| Non-strategy activity | $+4,176.47 |
-| **Account P&L** | **$+2,332.16** |
+| Non-strategy activity | $+4,179.19 |
+| **Account P&L** | **$+2,327.88** |
 
 _Account P&L = strategy P&L + money movement + non-strategy activity (pre-ledger positions closed in-window). Total fees paid: $158.77._
 
@@ -83,5 +83,5 @@ _Account P&L = strategy P&L + money movement + non-strategy activity (pre-ledger
 | ledger_051_spy | SPY | 2026-11-18 | 2026-11-23 | closed | $-95.02 | — |
 | ledger_052_spy | SPY | 2026-11-23 | 2026-11-30 | closed | $+66.49 | — |
 | ledger_053_spy | SPY | 2026-11-24 | 2026-11-30 | closed | $+53.49 | — |
-| ledger_054_qqq | QQQ | 2026-11-24 | — | open | — | $-114.25 |
+| ledger_054_qqq | QQQ | 2026-11-24 | — | open | — | $-121.25 |
 | ledger_055_nvda | NVDA | 2026-11-27 | 2026-11-27 | closed | $-36.27 | — |
