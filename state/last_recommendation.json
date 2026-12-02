@@ -1,16 +1,16 @@
 {
-  "last_run": "2026-12-02T17:47:22.284413+00:00",
-  "market_view": "VIX at 18.52 continues to bleed lower (-31.86% 5d) confirming the IV crush is fully baked; QQQ -0.31% today but the 8.23% 5d rip keeps the short call spread dangerously exposed at only 3.3% OTM.",
+  "last_run": "2026-12-02T17:55:15.683466+00:00",
+  "market_view": "VIX at 18.38 down another -4.57% today and -32% over 5 days \u2014 IV crush environment favoring short premium, but QQQ 5d rip of +8.29% has the short call spread dangerously close at 3.25% OTM. Broad market neutral-to-bullish with tech underperforming on the day (-0.56% XLK) but the 5d damage is already done.",
   "QQQ 690/698c": {
     "action": "CRITICAL",
     "confidence": 1.0,
-    "timestamp": "2026-12-02T17:47:11Z",
-    "reasoning": "21 DTE hard exit rule triggered at open \u2014 this is a rule violation for every minute it stays open. Mid $2.06 vs $1.28 credit is a $78 unrealized loss with short strike only 3.3% OTM; this was flagged CRITICAL last cycle and has not been closed."
+    "timestamp": "2026-12-02T17:55:02.345762+00:00",
+    "reasoning": "21 DTE hard exit rule was triggered at open today \u2014 this position has been flagged CRITICAL for two consecutive cycles and remains open in direct violation of the mechanical rule. Mid at $2.08 vs $1.28 credit is a $80 unrealized loss and 1.5x credit loss threshold ($1.92) has already been breached; short strike at $690 is only 3.25% OTM on a ticker that ripped 8.29% in 5 days."
   },
   "NVDA 130/135p": {
     "action": "HOLD",
     "confidence": 0.95,
-    "timestamp": "2026-12-02T17:47:11Z",
-    "reasoning": "NVDA at $152.02 with short put at $130 is 14.5% OTM at 106 DTE, mid at -$1.475 is essentially flat to -$1.54 entry \u2014 position structurally sound, no threat."
+    "timestamp": "2026-12-02T17:55:02.345762+00:00",
+    "reasoning": "NVDA at $152.14 with short put at $130 is 14.55% OTM at 106 DTE, mid at -$1.525 is essentially flat to -$1.54 entry \u2014 position is structurally clean with no threats in sight."
   }
 }
