@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-02T15:16:59.561934+00:00",
-  "market_view": "QQQ down 0.7% today but still +7.82% on the 5-day \u2014 short 690c strike is only 3.7% OTM with QQQ at 665. VIX crushed -29.5% on the week means no IV help coming; this position is a sitting duck.",
+  "last_run": "2026-12-02T15:31:33.673481+00:00",
+  "market_view": "QQQ down 0.95% today with XLK -1.55%, giving the short 690c some breathing room, but current mid at $1.845 is still 1.44x the $1.28 credit and 21 DTE is hit today \u2014 both exit rules are active. No recovery play here.",
   "QQQ 690/698c": {
     "action": "CRITICAL",
     "confidence": 1.0,
-    "timestamp": "2026-12-02T15:16:48Z",
-    "reasoning": "THIRD consecutive alert cycle with zero execution \u2014 both hard rules breached simultaneously: 21 DTE exit rule triggered today (opened Nov 24, expires Dec 24) AND mid at $1.965 is 1.54x the $1.28 credit (above 1.5x stop). Every 15-minute delay is compounding an active rule violation."
+    "timestamp": "2026-12-02T15:31:23Z",
+    "reasoning": "21 DTE hard exit rule triggered today (opened Nov 24, expires Dec 24) \u2014 this alone is a mandatory close regardless of P&L. Mid at $1.845 is 1.44x credit, still inside the 1.5x stop but the DTE rule supersedes everything."
   }
 }
