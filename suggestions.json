@@ -81964,6 +81964,33 @@
       "alternative": "Hold to expiry, but the next 21 days carry concentrated gamma risk.",
       "status": "pending",
       "decided_at": null
+    },
+    {
+      "id": "sug_20261202T093235_trade_052_qqq_690_698",
+      "trade_id": "trade_052_qqq_690_698",
+      "timestamp": "2026-12-02T09:32:36.267918-05:00",
+      "action": "CLOSE",
+      "urgency": "normal",
+      "reasoning": [
+        "\u23f0 21 DTE \u2014 at the 21-DTE cliff. Gamma risk grows from here.",
+        "Currently -69% captured ($-88 mid)."
+      ],
+      "metrics_snapshot": {
+        "cost_to_close_mid": 2.16,
+        "cost_to_close_worst": 2.3000000000000007,
+        "profit_if_closed_mid": -88.00000000000001,
+        "profit_if_closed_worst": -102.00000000000007,
+        "pct_max_profit_captured_mid": -0.6875000000000001,
+        "dte": 21,
+        "underlying_price": 666.72998046875,
+        "short_strike_breached": false,
+        "has_live_quotes": true,
+        "net_liq": 5745.223,
+        "day_pnl": 0.0
+      },
+      "alternative": "ROLL: short strike is 3.5% OTM \u2014 candidate to roll to next monthly expiry for additional credit.",
+      "status": "pending",
+      "decided_at": null
     }
   ]
 }
