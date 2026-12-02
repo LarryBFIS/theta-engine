@@ -83387,6 +83387,61 @@
       "alternative": null,
       "status": "pending",
       "decided_at": null
+    },
+    {
+      "id": "sug_20261202T154100_trade_052_qqq_690_698",
+      "trade_id": "trade_052_qqq_690_698",
+      "timestamp": "2026-12-02T15:41:01.076625-05:00",
+      "action": "CLOSE",
+      "urgency": "normal",
+      "reasoning": [
+        "\u23f0 21 DTE \u2014 at the 21-DTE cliff. Gamma risk grows from here.",
+        "Currently -64% captured ($-82 mid)."
+      ],
+      "metrics_snapshot": {
+        "cost_to_close_mid": 2.1,
+        "cost_to_close_worst": 2.17,
+        "profit_if_closed_mid": -82.0,
+        "profit_if_closed_worst": -88.99999999999999,
+        "pct_max_profit_captured_mid": -0.640625,
+        "dte": 21,
+        "underlying_price": 668.260009765625,
+        "short_strike_breached": false,
+        "has_live_quotes": true,
+        "net_liq": 5752.715,
+        "day_pnl": 0.0
+      },
+      "alternative": "ROLL: short strike is 3.3% OTM \u2014 candidate to roll to next monthly expiry for additional credit.",
+      "status": "pending",
+      "decided_at": null
+    },
+    {
+      "id": "sug_20261202T154101_trade_053_nvda_130_135",
+      "trade_id": "trade_053_nvda_130_135",
+      "timestamp": "2026-12-02T15:41:01.564561-05:00",
+      "action": "CLOSE",
+      "urgency": "high",
+      "reasoning": [
+        "\ud83d\udcc9 Unrealized loss is $4 \u2014 >1.5\u00d7 credit received.",
+        "Mechanical loss-cutting trigger to avoid the full $154 max loss.",
+        "Close cost: $-1.50 mid / $-1.30 worst."
+      ],
+      "metrics_snapshot": {
+        "cost_to_close_mid": -1.5,
+        "cost_to_close_worst": -1.2999999999999998,
+        "profit_if_closed_mid": -4.0000000000000036,
+        "profit_if_closed_worst": -24.00000000000002,
+        "pct_max_profit_captured_mid": 0.025974025974025997,
+        "dte": 106,
+        "underlying_price": 152.5500030517578,
+        "short_strike_breached": false,
+        "has_live_quotes": true,
+        "net_liq": 5752.715,
+        "day_pnl": 0.0
+      },
+      "alternative": null,
+      "status": "pending",
+      "decided_at": null
     }
   ]
 }
