@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-02T15:42:45.681994+00:00",
-  "market_view": "QQQ down 0.91% today with XLK off 1.53%, offering slight directional help on this short call spread, but it's irrelevant \u2014 the 21 DTE hard exit rule is active and mandatory. VIX at 19.54 is benign but no rule override exists.",
+  "last_run": "2026-12-02T15:51:19.017243+00:00",
+  "market_view": "QQQ down 0.86% today with XLK off 1.46%, mildly favorable for this short call spread but completely irrelevant \u2014 the 21 DTE mandatory exit was already flagged 8 minutes ago and remains active. No new information changes the action.",
   "QQQ 690/698c": {
     "action": "CRITICAL",
     "confidence": 1.0,
-    "timestamp": "2026-12-02T15:42:35Z",
-    "reasoning": "21 DTE hard exit rule triggered \u2014 opened Nov 24, expires Dec 24, today is the mandatory close date with zero exceptions per playbook. Mid at $1.87 is 1.46x credit ($1.28), still below 1.5x stop but DTE rule supersedes P&L entirely."
+    "timestamp": "2026-12-02T15:51:09Z",
+    "reasoning": "21 DTE hard exit rule is active \u2014 this was flagged CRITICAL last cycle and has not been acted on. Position must be closed NOW, no exceptions per playbook. Mid at $1.86 means closing for a $58 loss but rule supersedes P&L entirely."
   }
 }

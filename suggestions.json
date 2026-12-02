@@ -82153,6 +82153,33 @@
       "alternative": "ROLL: short strike is 3.9% OTM \u2014 candidate to roll to next monthly expiry for additional credit.",
       "status": "pending",
       "decided_at": null
+    },
+    {
+      "id": "sug_20261202T105104_trade_052_qqq_690_698",
+      "trade_id": "trade_052_qqq_690_698",
+      "timestamp": "2026-12-02T10:51:04.606399-05:00",
+      "action": "CLOSE",
+      "urgency": "normal",
+      "reasoning": [
+        "\u23f0 21 DTE \u2014 at the 21-DTE cliff. Gamma risk grows from here.",
+        "Currently -45% captured ($-58 mid)."
+      ],
+      "metrics_snapshot": {
+        "cost_to_close_mid": 1.8600000000000003,
+        "cost_to_close_worst": 1.9500000000000002,
+        "profit_if_closed_mid": -58.00000000000003,
+        "profit_if_closed_worst": -67.00000000000001,
+        "pct_max_profit_captured_mid": -0.4531250000000002,
+        "dte": 21,
+        "underlying_price": 664.2100219726562,
+        "short_strike_breached": false,
+        "has_live_quotes": true,
+        "net_liq": 5787.22,
+        "day_pnl": 0.0
+      },
+      "alternative": "ROLL: short strike is 3.9% OTM \u2014 candidate to roll to next monthly expiry for additional credit.",
+      "status": "pending",
+      "decided_at": null
     }
   ]
 }
