@@ -3538,8 +3538,8 @@
       "closed_at": null,
       "status": "open",
       "realized_pnl": null,
-      "unrealized_pnl": -68.75,
-      "cost_to_close_mid": 194.5,
+      "unrealized_pnl": -67.75,
+      "cost_to_close_mid": 193.5,
       "structure": "short_call_vertical",
       "short_strike": 690.0,
       "long_strike": 698.0,
@@ -3588,6 +3588,70 @@
       "status": "closed",
       "unrealized_pnl": null,
       "realized_pnl": -36.27
+    },
+    {
+      "id": "ledger_056_nvda",
+      "underlying": "NVDA",
+      "opened_at": "2026-12-02",
+      "open_order_id": "532592433",
+      "open_net_cash": -302.52,
+      "open_legs": [
+        {
+          "symbol": "NVDA  270319P00130000",
+          "action": "Sell to Open",
+          "quantity": 1.0,
+          "price": 6.62,
+          "net_cash": 660.86,
+          "fees": 1.14,
+          "executed_at": "2026-12-02T16:53:22.605Z"
+        },
+        {
+          "symbol": "NVDA  270319C00175000",
+          "action": "Sell to Open",
+          "quantity": 1.0,
+          "price": 8.25,
+          "net_cash": 823.86,
+          "fees": 1.14,
+          "executed_at": "2026-12-02T16:53:22.605Z"
+        },
+        {
+          "symbol": "NVDA  270319P00135000",
+          "action": "Buy to Open",
+          "quantity": 1.0,
+          "price": 8.16,
+          "net_cash": -817.12,
+          "fees": 1.12,
+          "executed_at": "2026-12-02T16:53:22.605Z"
+        },
+        {
+          "symbol": "NVDA  270319C00170000",
+          "action": "Buy to Open",
+          "quantity": 1.0,
+          "price": 9.69,
+          "net_cash": -970.12,
+          "fees": 1.12,
+          "executed_at": "2026-12-02T16:53:22.605Z"
+        }
+      ],
+      "close_orders": [],
+      "close_net_cash": 0.0,
+      "close_legs": [],
+      "closed_at": null,
+      "status": "open",
+      "realized_pnl": null,
+      "unrealized_pnl": -5.02,
+      "cost_to_close_mid": -297.5,
+      "structure": "short_put_vertical",
+      "short_strike": 130.0,
+      "long_strike": 135.0,
+      "expiry": "2027-03-19",
+      "contracts": 1,
+      "credit_per_contract": -1.54,
+      "width": 5.0,
+      "spread_type": "debit",
+      "max_profit_total": 346.0,
+      "max_loss_total": 154.0,
+      "bpr_total": 154.0
     }
   ]
 }
