@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T20:19:53.677344+00:00",
+  "generated_at": "2026-12-02T20:48:49.639716+00:00",
   "params": {
     "min_sample": 20,
     "shrink_k": 10.0,
@@ -10,26 +10,26 @@
     "total_hi": 1.6
   },
   "global": {
-    "closed": 115,
-    "wins": 42,
+    "closed": 116,
+    "wins": 43,
     "losses": 73,
-    "win_rate": 0.365,
-    "total_pnl": -13769.5
+    "win_rate": 0.371,
+    "total_pnl": -13745.0
   },
   "buckets": {
     "asset_class": {
       "index_etf": {
-        "n": 53,
-        "wins": 28,
+        "n": 54,
+        "wins": 29,
         "losses": 25,
-        "win_rate": 0.528,
-        "avg_pnl": -15.31,
-        "avg_win": 60.38,
+        "win_rate": 0.537,
+        "avg_pnl": -14.57,
+        "avg_win": 59.14,
         "avg_loss": -100.08,
-        "total_pnl": -811.5,
-        "shrunk_win_rate": 0.502,
+        "total_pnl": -787.0,
+        "shrunk_win_rate": 0.511,
         "actionable": true,
-        "multiplier": 1.376,
+        "multiplier": 1.379,
         "recommendation": "favor"
       },
       "sector_etf": {
@@ -41,7 +41,7 @@
         "avg_win": 49.5,
         "avg_loss": -168.88,
         "total_pnl": -626.0,
-        "shrunk_win_rate": 0.31,
+        "shrunk_win_rate": 0.314,
         "actionable": false,
         "multiplier": 1.0,
         "recommendation": "watch (n=5 < 20)"
@@ -57,23 +57,23 @@
         "total_pnl": -12332.0,
         "shrunk_win_rate": 0.249,
         "actionable": true,
-        "multiplier": 0.681,
+        "multiplier": 0.673,
         "recommendation": "AVOID (neg expectancy; wr 25% < prior 37%)"
       }
     },
     "structure": {
       "short_put_vertical": {
-        "n": 77,
-        "wins": 34,
+        "n": 78,
+        "wins": 35,
         "losses": 43,
-        "win_rate": 0.442,
-        "avg_pnl": -65.31,
-        "avg_win": 58.29,
+        "win_rate": 0.449,
+        "avg_pnl": -64.15,
+        "avg_win": 57.33,
         "avg_loss": -163.03,
-        "total_pnl": -5028.5,
-        "shrunk_win_rate": 0.433,
+        "total_pnl": -5004.0,
+        "shrunk_win_rate": 0.44,
         "actionable": true,
-        "multiplier": 1.185,
+        "multiplier": 1.187,
         "recommendation": "favor"
       },
       "short_call_vertical": {
@@ -85,9 +85,9 @@
         "avg_win": 49.36,
         "avg_loss": -342.76,
         "total_pnl": -7538.0,
-        "shrunk_win_rate": 0.266,
+        "shrunk_win_rate": 0.268,
         "actionable": true,
-        "multiplier": 0.729,
+        "multiplier": 0.722,
         "recommendation": "AVOID (neg expectancy; wr 27% < prior 37%)"
       },
       "iron_condor": {
@@ -99,7 +99,7 @@
         "avg_win": 46.0,
         "avg_loss": -178.43,
         "total_pnl": -1203.0,
-        "shrunk_win_rate": 0.258,
+        "shrunk_win_rate": 0.261,
         "actionable": false,
         "multiplier": 1.0,
         "recommendation": "watch (n=8 < 20)"
@@ -107,17 +107,17 @@
     },
     "cluster": {
       "us_index": {
-        "n": 46,
-        "wins": 27,
+        "n": 47,
+        "wins": 28,
         "losses": 19,
-        "win_rate": 0.587,
-        "avg_pnl": -2.59,
-        "avg_win": 57.83,
+        "win_rate": 0.596,
+        "avg_pnl": -2.01,
+        "avg_win": 56.64,
         "avg_loss": -88.45,
-        "total_pnl": -119.0,
-        "shrunk_win_rate": 0.547,
+        "total_pnl": -94.5,
+        "shrunk_win_rate": 0.556,
         "actionable": true,
-        "multiplier": 1.499,
+        "multiplier": 1.5,
         "recommendation": "favor"
       },
       "metals": {
@@ -129,7 +129,7 @@
         "avg_win": 49.5,
         "avg_loss": -418.0,
         "total_pnl": -368.5,
-        "shrunk_win_rate": 0.388,
+        "shrunk_win_rate": 0.392,
         "actionable": false,
         "multiplier": 1.0,
         "recommendation": "watch (n=2 < 20)"
@@ -143,9 +143,9 @@
         "avg_win": 55.31,
         "avg_loss": -239.63,
         "total_pnl": -8387.0,
-        "shrunk_win_rate": 0.273,
+        "shrunk_win_rate": 0.274,
         "actionable": true,
-        "multiplier": 0.747,
+        "multiplier": 0.739,
         "recommendation": "AVOID (neg expectancy; wr 27% < prior 37%)"
       },
       "energy": {
@@ -157,7 +157,7 @@
         "avg_win": 43.5,
         "avg_loss": -312.92,
         "total_pnl": -1834.0,
-        "shrunk_win_rate": 0.274,
+        "shrunk_win_rate": 0.277,
         "actionable": false,
         "multiplier": 1.0,
         "recommendation": "watch (n=7 < 20)"
@@ -171,7 +171,7 @@
         "avg_win": null,
         "avg_loss": -548.75,
         "total_pnl": -1097.5,
-        "shrunk_win_rate": 0.304,
+        "shrunk_win_rate": 0.309,
         "actionable": false,
         "multiplier": 1.0,
         "recommendation": "watch (n=2 < 20)"
@@ -185,7 +185,7 @@
         "avg_win": null,
         "avg_loss": -297.75,
         "total_pnl": -595.5,
-        "shrunk_win_rate": 0.304,
+        "shrunk_win_rate": 0.309,
         "actionable": false,
         "multiplier": 1.0,
         "recommendation": "watch (n=2 < 20)"
@@ -199,7 +199,7 @@
         "avg_win": null,
         "avg_loss": -392.33,
         "total_pnl": -1177.0,
-        "shrunk_win_rate": 0.281,
+        "shrunk_win_rate": 0.285,
         "actionable": false,
         "multiplier": 1.0,
         "recommendation": "watch (n=3 < 20)"
@@ -213,7 +213,7 @@
         "avg_win": null,
         "avg_loss": -95.5,
         "total_pnl": -191.0,
-        "shrunk_win_rate": 0.304,
+        "shrunk_win_rate": 0.309,
         "actionable": false,
         "multiplier": 1.0,
         "recommendation": "watch (n=2 < 20)"
@@ -229,9 +229,9 @@
         "avg_win": 91.89,
         "avg_loss": -190.33,
         "total_pnl": -2028.0,
-        "shrunk_win_rate": 0.372,
+        "shrunk_win_rate": 0.374,
         "actionable": true,
-        "multiplier": 1.019,
+        "multiplier": 1.008,
         "recommendation": "neutral"
       },
       "4x": {
@@ -243,7 +243,7 @@
         "avg_win": 106.0,
         "avg_loss": -315.82,
         "total_pnl": -3156.0,
-        "shrunk_win_rate": 0.277,
+        "shrunk_win_rate": 0.279,
         "actionable": false,
         "multiplier": 1.0,
         "recommendation": "watch (n=14 < 20)"
@@ -257,23 +257,23 @@
         "avg_win": 55.5,
         "avg_loss": -311.42,
         "total_pnl": -3826.5,
-        "shrunk_win_rate": 0.283,
+        "shrunk_win_rate": 0.285,
         "actionable": false,
         "multiplier": 1.0,
         "recommendation": "watch (n=17 < 20)"
       },
       "1x": {
-        "n": 60,
-        "wins": 26,
+        "n": 61,
+        "wins": 27,
         "losses": 34,
-        "win_rate": 0.433,
-        "avg_pnl": -79.32,
-        "avg_win": 38.71,
+        "win_rate": 0.443,
+        "avg_pnl": -77.61,
+        "avg_win": 38.19,
         "avg_loss": -169.57,
-        "total_pnl": -4759.0,
-        "shrunk_win_rate": 0.424,
+        "total_pnl": -4734.5,
+        "shrunk_win_rate": 0.432,
         "actionable": true,
-        "multiplier": 1.16,
+        "multiplier": 1.167,
         "recommendation": "favor"
       }
     }
