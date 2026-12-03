@@ -83772,6 +83772,61 @@
       "alternative": null,
       "status": "pending",
       "decided_at": null
+    },
+    {
+      "id": "sug_20261203T085613_trade_052_qqq_690_698",
+      "trade_id": "trade_052_qqq_690_698",
+      "timestamp": "2026-12-03T08:56:13.333299-05:00",
+      "action": "CLOSE",
+      "urgency": "normal",
+      "reasoning": [
+        "\u23f0 20 DTE \u2014 at the 21-DTE cliff. Gamma risk grows from here.",
+        "Currently -38% captured ($-49 mid)."
+      ],
+      "metrics_snapshot": {
+        "cost_to_close_mid": 1.77,
+        "cost_to_close_worst": 1.9600000000000004,
+        "profit_if_closed_mid": -49.0,
+        "profit_if_closed_worst": -68.00000000000004,
+        "pct_max_profit_captured_mid": -0.3828125,
+        "dte": 20,
+        "underlying_price": 666.260009765625,
+        "short_strike_breached": false,
+        "has_live_quotes": true,
+        "net_liq": 5747.789,
+        "day_pnl": 0.0
+      },
+      "alternative": "ROLL: short strike is 3.6% OTM \u2014 candidate to roll to next monthly expiry for additional credit.",
+      "status": "pending",
+      "decided_at": null
+    },
+    {
+      "id": "sug_20261203T085613_trade_053_nvda_130_135",
+      "trade_id": "trade_053_nvda_130_135",
+      "timestamp": "2026-12-03T08:56:13.750367-05:00",
+      "action": "CLOSE",
+      "urgency": "high",
+      "reasoning": [
+        "\ud83d\udcc9 Unrealized loss is $-18 \u2014 >1.5\u00d7 credit received.",
+        "Mechanical loss-cutting trigger to avoid the full $154 max loss.",
+        "Close cost: $-1.72 mid / $-1.05 worst."
+      ],
+      "metrics_snapshot": {
+        "cost_to_close_mid": -1.7249999999999996,
+        "cost_to_close_worst": -1.049999999999999,
+        "profit_if_closed_mid": 18.49999999999996,
+        "profit_if_closed_worst": -49.000000000000114,
+        "pct_max_profit_captured_mid": -0.12012987012986988,
+        "dte": 105,
+        "underlying_price": 151.72000122070312,
+        "short_strike_breached": false,
+        "has_live_quotes": true,
+        "net_liq": 5747.789,
+        "day_pnl": 0.0
+      },
+      "alternative": null,
+      "status": "pending",
+      "decided_at": null
     }
   ]
 }
