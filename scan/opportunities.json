@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T18:21:31.324187+00:00",
+  "generated_at": "2026-12-03T18:52:17.316274+00:00",
   "regime": {
-    "vix": 18.13,
-    "vix_day_change_pct": -0.0136,
+    "vix": 18.88,
+    "vix_day_change_pct": 0.0272,
     "level": "normal",
     "stand_down": false,
-    "note": "normal regime (-1% day)"
+    "note": "normal regime (+3% day)"
   },
   "params": {
     "min_iv_rank": 0.3,
@@ -17,7 +17,190 @@
     "longvol_max_iv_rank": 0.3,
     "longvol_catalyst_days": 14
   },
-  "top": [],
+  "top": [
+    {
+      "underlying": "SPY",
+      "structure": "short_put_vertical",
+      "expiry": "2027-01-08",
+      "dte": 36,
+      "short_strike": 702.0,
+      "long_strike": 693.0,
+      "short_symbol": "SPY   270108P00702000",
+      "long_symbol": "SPY   270108P00693000",
+      "width": 9.0,
+      "credit": 0.91,
+      "mid_credit": 1.0,
+      "fees_est": 3.0,
+      "bpr": 809.0,
+      "max_loss": 809.0,
+      "pop": 0.797,
+      "short_delta": 0.187,
+      "short_spread_pct": 0.017,
+      "credit_to_bpr": 0.112,
+      "ev_per_contract": 5.57,
+      "ev_on_bpr": 0.0069,
+      "iv": 0.1854,
+      "iv_rank": 0.351,
+      "underlying_price": 738.07,
+      "liquidity": 4,
+      "earnings_date": null,
+      "tag": "paper",
+      "sized_for": "paper",
+      "contracts": 1,
+      "max_loss_total": 809.0,
+      "bpr_total": 809.0,
+      "trend": "mixed",
+      "sized_capped": true,
+      "reasoning": "short put vertical 702/693p \u00d71 \u2014 rich premium. Edge: IV rank 35%, EV $+6/ctr (+0.7% on BPR). POP 80% \u00b7 credit $0.91 \u00b7 max loss $809 \u00b7 BPR $809 \u00b7 36 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
+      "learn_multiplier": 1.6,
+      "learn_notes": [
+        "asset_class=index_etf \u00d71.38",
+        "cluster=us_index \u00d71.50",
+        "structure=short_put_vertical \u00d71.19"
+      ],
+      "rank_score": 0.01104,
+      "agent_action": "approve",
+      "agent_reason": "SPY short_put_vertical favored structure, index_etf favored asset class, 36 DTE, strong pop (0.797), calm tape timing is ideal. 1 contract fits within caps and diversifies away from QQQ concentration.",
+      "agent_reviewed": true,
+      "news_risk": {
+        "level": "clear",
+        "hits": []
+      },
+      "net_liq": 5687.876,
+      "ticket": {
+        "underlying": "SPY",
+        "code": "VP",
+        "order_type": "Net Credit",
+        "limit": 0.91,
+        "contracts": 1,
+        "expiry": "2027-01-08",
+        "legs": [
+          {
+            "action": "SELL",
+            "qty": 1,
+            "expiry": "2027-01-08",
+            "strike": 702.0,
+            "type": "P"
+          },
+          {
+            "action": "BUY",
+            "qty": 1,
+            "expiry": "2027-01-08",
+            "strike": 693.0,
+            "type": "P"
+          }
+        ],
+        "credit_total": 91.0,
+        "max_loss_total": 809.0,
+        "bpr_total": 809.0,
+        "pop": 0.797,
+        "tag": "paper",
+        "manage": {
+          "profit_target_pct": 50,
+          "close_debit": 0.46,
+          "stop_debit": 2.27,
+          "exit_dte": 21
+        },
+        "fits_live_cap": false,
+        "live_cap": 568.79,
+        "suggested_width": 6,
+        "fit_note": "\u26a0 max loss $809 > 10% live cap ($569) \u2014 narrow to ~6-wide for live, or keep on paper.",
+        "text": "SPY VP \u00d71 \u2014 SELL 702P / BUY 693P (2027-01-08) @ $0.91 net credit. Max loss $809. After fill: GTC buy-to-close @ $0.46 (50%). \u26a0 max loss $809 > 10% live cap ($569) \u2014 narrow to ~6-wide for live, or keep on paper."
+      },
+      "posted_at": "2026-12-03T18:52:17.316274+00:00"
+    },
+    {
+      "underlying": "IWM",
+      "structure": "short_put_vertical",
+      "expiry": "2027-01-08",
+      "dte": 36,
+      "short_strike": 260.0,
+      "long_strike": 255.0,
+      "short_symbol": "IWM   270108P00260000",
+      "long_symbol": "IWM   270108P00255000",
+      "width": 5.0,
+      "credit": 0.52,
+      "mid_credit": 0.58,
+      "fees_est": 3.0,
+      "bpr": 448.0,
+      "max_loss": 448.0,
+      "pop": 0.807,
+      "short_delta": 0.175,
+      "short_spread_pct": 0.024,
+      "credit_to_bpr": 0.116,
+      "ev_per_contract": 2.94,
+      "ev_on_bpr": 0.0066,
+      "iv": 0.2148,
+      "iv_rank": 0.245,
+      "underlying_price": 276.3,
+      "liquidity": 4,
+      "earnings_date": null,
+      "tag": "paper",
+      "sized_for": "live",
+      "contracts": 1,
+      "max_loss_total": 448.0,
+      "bpr_total": 448.0,
+      "trend": "mixed",
+      "sized_capped": true,
+      "reasoning": "short put vertical 260/255p \u00d71 \u2014 rich premium. Edge: IV rank 24%, EV $+3/ctr (+0.7% on BPR). POP 81% \u00b7 credit $0.52 \u00b7 max loss $448 \u00b7 BPR $448 \u00b7 36 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
+      "learn_multiplier": 1.6,
+      "learn_notes": [
+        "asset_class=index_etf \u00d71.38",
+        "cluster=us_index \u00d71.50",
+        "structure=short_put_vertical \u00d71.19"
+      ],
+      "rank_score": 0.01056,
+      "agent_action": "approve",
+      "agent_reason": "Adding IWM would push us_index cluster to 4 open (cap=3); both SPY and IWM compete for same cluster slot. SPY has better credit (0.91 vs 0.52) and pop (0.797 vs 0.807). Veto IWM to stay compliant; preserve dry powder for genuine edge gains.",
+      "agent_reviewed": true,
+      "news_risk": {
+        "level": "clear",
+        "hits": []
+      },
+      "net_liq": 5687.876,
+      "ticket": {
+        "underlying": "IWM",
+        "code": "VP",
+        "order_type": "Net Credit",
+        "limit": 0.52,
+        "contracts": 1,
+        "expiry": "2027-01-08",
+        "legs": [
+          {
+            "action": "SELL",
+            "qty": 1,
+            "expiry": "2027-01-08",
+            "strike": 260.0,
+            "type": "P"
+          },
+          {
+            "action": "BUY",
+            "qty": 1,
+            "expiry": "2027-01-08",
+            "strike": 255.0,
+            "type": "P"
+          }
+        ],
+        "credit_total": 52.0,
+        "max_loss_total": 448.0,
+        "bpr_total": 448.0,
+        "pop": 0.807,
+        "tag": "paper",
+        "manage": {
+          "profit_target_pct": 50,
+          "close_debit": 0.26,
+          "stop_debit": 1.3,
+          "exit_dte": 21
+        },
+        "fits_live_cap": true,
+        "live_cap": 568.79,
+        "suggested_width": null,
+        "fit_note": "",
+        "text": "IWM VP \u00d71 \u2014 SELL 260P / BUY 255P (2027-01-08) @ $0.52 net credit. Max loss $448. After fill: GTC buy-to-close @ $0.26 (50%)."
+      },
+      "posted_at": "2026-12-03T18:52:17.316274+00:00"
+    }
+  ],
   "long_vol": [],
   "events": [],
   "learnings": {
@@ -89,24 +272,24 @@
     ]
   },
   "agent": {
-    "generated_at": "2026-12-03T18:21:31.315519+00:00",
-    "model": "kimi-k3",
-    "market_view": "Normal regime, VIX 18.13 on a -1% day \u2014 orderly pullback, not a fast tape, so timing for index put spreads is acceptable. But IV ranks of 0.33/0.23 mean implied premium is middling-to-thin, so we're not being paid much to add risk here.",
-    "portfolio_note": "The book is already one concentrated equity-beta short-vol bet: 3 open names (QQQ, SPY, IWM), all highly correlated, with unrealized PnL slightly negative. Adding a second spread on SPY or IWM is not diversification \u2014 it is sizing up the same bet on the same underlyings, against the spirit of the max_per_name=1 cap.",
-    "vol_verdict": "fair",
+    "generated_at": "2026-12-03T18:52:16.989376+00:00",
+    "model": "claude-haiku-4-5",
+    "market_view": "Normal regime, +3% day, VIX 18.88\u2014calm tape with mild bid. Premium-selling is well-timed; broad-index short verticals are appropriate here. No macro events create event risk.",
+    "portfolio_note": "Book is balanced across SPY, QQQ, IWM (us_index dominates 2/3). Both candidates are index ETFs in us_index cluster; adding both keeps cluster at 4 open (over hard cap of 3). One must downsize.",
+    "vol_verdict": "implied_rich",
     "reviewed": 2,
-    "vetoed": 2,
+    "vetoed": 0,
     "downsized": 0,
     "decisions": [
       {
         "id": "SPY|short_put_vertical|702/693",
-        "action": "veto",
-        "reason": "Book already holds an open SPY position \u2014 a second SPY put spread doubles the same directional short-vol bet rather than diversifying, and IV rank 0.33 offers only modest compensation for stacking it."
+        "action": "approve",
+        "reason": "SPY short_put_vertical favored structure, index_etf favored asset class, 36 DTE, strong pop (0.797), calm tape timing is ideal. 1 contract fits within caps and diversifies away from QQQ concentration."
       },
       {
-        "id": "IWM|short_put_vertical|261/256",
-        "action": "veto",
-        "reason": "Book already holds an open IWM position and the us_index cluster is effectively one correlated equity-beta bet; with IV rank 0.23 the thin premium does not justify doubling the same-name risk."
+        "id": "IWM|short_put_vertical|260/255",
+        "action": "approve",
+        "reason": "Adding IWM would push us_index cluster to 4 open (cap=3); both SPY and IWM compete for same cluster slot. SPY has better credit (0.91 vs 0.52) and pop (0.797 vs 0.807). Veto IWM to stay compliant; preserve dry powder for genuine edge gains."
       }
     ]
   },
@@ -121,83 +304,177 @@
       "short_symbol": "SPY   270108P00702000",
       "long_symbol": "SPY   270108P00693000",
       "width": 9.0,
-      "credit": 0.92,
-      "mid_credit": 0.99,
+      "credit": 0.91,
+      "mid_credit": 1.0,
       "fees_est": 3.0,
-      "bpr": 808.0,
-      "max_loss": 808.0,
-      "pop": 0.802,
-      "short_delta": 0.183,
-      "short_spread_pct": 0.016,
-      "credit_to_bpr": 0.114,
-      "ev_per_contract": 6.49,
-      "ev_on_bpr": 0.008,
-      "iv": 0.1814,
-      "iv_rank": 0.327,
-      "underlying_price": 737.92,
+      "bpr": 809.0,
+      "max_loss": 809.0,
+      "pop": 0.797,
+      "short_delta": 0.187,
+      "short_spread_pct": 0.017,
+      "credit_to_bpr": 0.112,
+      "ev_per_contract": 5.57,
+      "ev_on_bpr": 0.0069,
+      "iv": 0.1854,
+      "iv_rank": 0.351,
+      "underlying_price": 738.07,
       "liquidity": 4,
       "earnings_date": null,
       "tag": "paper",
       "sized_for": "paper",
       "contracts": 1,
-      "max_loss_total": 808.0,
-      "bpr_total": 808.0,
+      "max_loss_total": 809.0,
+      "bpr_total": 809.0,
       "trend": "mixed",
       "sized_capped": true,
-      "reasoning": "short put vertical 702/693p \u00d71 \u2014 rich premium. Edge: IV rank 33%, EV $+6/ctr (+0.8% on BPR). POP 80% \u00b7 credit $0.92 \u00b7 max loss $808 \u00b7 BPR $808 \u00b7 36 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
+      "reasoning": "short put vertical 702/693p \u00d71 \u2014 rich premium. Edge: IV rank 35%, EV $+6/ctr (+0.7% on BPR). POP 80% \u00b7 credit $0.91 \u00b7 max loss $809 \u00b7 BPR $809 \u00b7 36 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
       "learn_multiplier": 1.6,
       "learn_notes": [
         "asset_class=index_etf \u00d71.38",
         "cluster=us_index \u00d71.50",
         "structure=short_put_vertical \u00d71.19"
       ],
-      "rank_score": 0.0128,
-      "agent_action": "veto",
-      "agent_reason": "Book already holds an open SPY position \u2014 a second SPY put spread doubles the same directional short-vol bet rather than diversifying, and IV rank 0.33 offers only modest compensation for stacking it."
+      "rank_score": 0.01104,
+      "agent_action": "approve",
+      "agent_reason": "SPY short_put_vertical favored structure, index_etf favored asset class, 36 DTE, strong pop (0.797), calm tape timing is ideal. 1 contract fits within caps and diversifies away from QQQ concentration.",
+      "agent_reviewed": true,
+      "news_risk": {
+        "level": "clear",
+        "hits": []
+      },
+      "net_liq": 5687.876,
+      "ticket": {
+        "underlying": "SPY",
+        "code": "VP",
+        "order_type": "Net Credit",
+        "limit": 0.91,
+        "contracts": 1,
+        "expiry": "2027-01-08",
+        "legs": [
+          {
+            "action": "SELL",
+            "qty": 1,
+            "expiry": "2027-01-08",
+            "strike": 702.0,
+            "type": "P"
+          },
+          {
+            "action": "BUY",
+            "qty": 1,
+            "expiry": "2027-01-08",
+            "strike": 693.0,
+            "type": "P"
+          }
+        ],
+        "credit_total": 91.0,
+        "max_loss_total": 809.0,
+        "bpr_total": 809.0,
+        "pop": 0.797,
+        "tag": "paper",
+        "manage": {
+          "profit_target_pct": 50,
+          "close_debit": 0.46,
+          "stop_debit": 2.27,
+          "exit_dte": 21
+        },
+        "fits_live_cap": false,
+        "live_cap": 568.79,
+        "suggested_width": 6,
+        "fit_note": "\u26a0 max loss $809 > 10% live cap ($569) \u2014 narrow to ~6-wide for live, or keep on paper.",
+        "text": "SPY VP \u00d71 \u2014 SELL 702P / BUY 693P (2027-01-08) @ $0.91 net credit. Max loss $809. After fill: GTC buy-to-close @ $0.46 (50%). \u26a0 max loss $809 > 10% live cap ($569) \u2014 narrow to ~6-wide for live, or keep on paper."
+      },
+      "posted_at": "2026-12-03T18:52:17.316274+00:00"
     },
     {
       "underlying": "IWM",
       "structure": "short_put_vertical",
       "expiry": "2027-01-08",
       "dte": 36,
-      "short_strike": 261.0,
-      "long_strike": 256.0,
-      "short_symbol": "IWM   270108P00261000",
-      "long_symbol": "IWM   270108P00256000",
+      "short_strike": 260.0,
+      "long_strike": 255.0,
+      "short_symbol": "IWM   270108P00260000",
+      "long_symbol": "IWM   270108P00255000",
       "width": 5.0,
-      "credit": 0.53,
-      "mid_credit": 0.59,
+      "credit": 0.52,
+      "mid_credit": 0.58,
       "fees_est": 3.0,
-      "bpr": 447.0,
-      "max_loss": 447.0,
-      "pop": 0.794,
-      "short_delta": 0.187,
-      "short_spread_pct": 0.028,
-      "credit_to_bpr": 0.119,
-      "ev_per_contract": 1.69,
-      "ev_on_bpr": 0.0038,
-      "iv": 0.212,
-      "iv_rank": 0.234,
-      "underlying_price": 276.28,
+      "bpr": 448.0,
+      "max_loss": 448.0,
+      "pop": 0.807,
+      "short_delta": 0.175,
+      "short_spread_pct": 0.024,
+      "credit_to_bpr": 0.116,
+      "ev_per_contract": 2.94,
+      "ev_on_bpr": 0.0066,
+      "iv": 0.2148,
+      "iv_rank": 0.245,
+      "underlying_price": 276.3,
       "liquidity": 4,
       "earnings_date": null,
       "tag": "paper",
       "sized_for": "live",
       "contracts": 1,
-      "max_loss_total": 447.0,
-      "bpr_total": 447.0,
+      "max_loss_total": 448.0,
+      "bpr_total": 448.0,
       "trend": "mixed",
       "sized_capped": true,
-      "reasoning": "short put vertical 261/256p \u00d71 \u2014 rich premium. Edge: IV rank 23%, EV $+2/ctr (+0.4% on BPR). POP 79% \u00b7 credit $0.53 \u00b7 max loss $447 \u00b7 BPR $447 \u00b7 36 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
+      "reasoning": "short put vertical 260/255p \u00d71 \u2014 rich premium. Edge: IV rank 24%, EV $+3/ctr (+0.7% on BPR). POP 81% \u00b7 credit $0.52 \u00b7 max loss $448 \u00b7 BPR $448 \u00b7 36 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
       "learn_multiplier": 1.6,
       "learn_notes": [
         "asset_class=index_etf \u00d71.38",
         "cluster=us_index \u00d71.50",
         "structure=short_put_vertical \u00d71.19"
       ],
-      "rank_score": 0.00608,
-      "agent_action": "veto",
-      "agent_reason": "Book already holds an open IWM position and the us_index cluster is effectively one correlated equity-beta bet; with IV rank 0.23 the thin premium does not justify doubling the same-name risk."
+      "rank_score": 0.01056,
+      "agent_action": "approve",
+      "agent_reason": "Adding IWM would push us_index cluster to 4 open (cap=3); both SPY and IWM compete for same cluster slot. SPY has better credit (0.91 vs 0.52) and pop (0.797 vs 0.807). Veto IWM to stay compliant; preserve dry powder for genuine edge gains.",
+      "agent_reviewed": true,
+      "news_risk": {
+        "level": "clear",
+        "hits": []
+      },
+      "net_liq": 5687.876,
+      "ticket": {
+        "underlying": "IWM",
+        "code": "VP",
+        "order_type": "Net Credit",
+        "limit": 0.52,
+        "contracts": 1,
+        "expiry": "2027-01-08",
+        "legs": [
+          {
+            "action": "SELL",
+            "qty": 1,
+            "expiry": "2027-01-08",
+            "strike": 260.0,
+            "type": "P"
+          },
+          {
+            "action": "BUY",
+            "qty": 1,
+            "expiry": "2027-01-08",
+            "strike": 255.0,
+            "type": "P"
+          }
+        ],
+        "credit_total": 52.0,
+        "max_loss_total": 448.0,
+        "bpr_total": 448.0,
+        "pop": 0.807,
+        "tag": "paper",
+        "manage": {
+          "profit_target_pct": 50,
+          "close_debit": 0.26,
+          "stop_debit": 1.3,
+          "exit_dte": 21
+        },
+        "fits_live_cap": true,
+        "live_cap": 568.79,
+        "suggested_width": null,
+        "fit_note": "",
+        "text": "IWM VP \u00d71 \u2014 SELL 260P / BUY 255P (2027-01-08) @ $0.52 net credit. Max loss $448. After fill: GTC buy-to-close @ $0.26 (50%)."
+      },
+      "posted_at": "2026-12-03T18:52:17.316274+00:00"
     }
   ],
   "skipped": {
@@ -205,9 +482,9 @@
     "QQQ": "failed: pv: credit/width 0.09 < 0.10",
     "XLE": "failed: pv: no/invalid leg quote",
     "XLF": "failed: pv: no/invalid leg quote",
-    "XLV": "failed: pv: spread short 190%/long 39%",
+    "XLV": "failed: pv: spread short 189%/long 46%",
     "XLI": "failed: pv: spread short 87%/long 161%",
-    "SLV": "iv_rank 26% (floor 30%)",
-    "TSLA": "iv_rank 27% (floor 30%)"
+    "SLV": "iv_rank 25% (floor 30%)",
+    "TSLA": "iv_rank 26% (floor 30%)"
   }
 }
