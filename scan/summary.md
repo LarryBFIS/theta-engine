@@ -1,10 +1,10 @@
 # Opportunity scan
 
-_Generated 2026-12-03T19:47:59.170151+00:00 · short put verticals ranked by expected return on BPR · regime: normal regime (+3% day)._
+_Generated 2026-12-03T19:50:36.836197+00:00 · short put verticals ranked by expected return on BPR · regime: normal regime (+3% day)._
 
 | # | Trade | Tag | DTE | Credit | BPR | POP | Cr/BPR | EV/ctr | EV/BPR | IVR |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | SPY 702/693p | PAPER | 36 | $0.92 | $808 | 80% | 11% | $+6 | 0.7% | 34% |
+| — | _no setups passed filters_ | | | | | | | | | |
 
 ## Long-vol watch · cheap IV into a catalyst (paper only)
 
