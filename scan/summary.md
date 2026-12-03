@@ -1,6 +1,6 @@
 # Opportunity scan
 
-_Generated 2026-12-03T12:58:24.648560+00:00 · short put verticals ranked by expected return on BPR · regime: vol stress — standing down on new LIVE risk (+17% day)._
+_Generated 2026-12-03T13:20:06.861151+00:00 · short put verticals ranked by expected return on BPR · regime: vol stress — standing down on new LIVE risk (+16% day)._
 
 | # | Trade | Tag | DTE | Credit | BPR | POP | Cr/BPR | EV/ctr | EV/BPR | IVR |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
