@@ -1,6 +1,6 @@
 # Ledger Summary
 
-_Generated 2026-12-04T16:14:50.681656+00:00 from tastytrade transaction history._
+_Generated 2026-12-04T16:16:16.138947+00:00 from tastytrade transaction history._
 
 ## Reconciliation
 
@@ -12,7 +12,7 @@ _Generated 2026-12-04T16:14:50.681656+00:00 from tastytrade transaction history.
 | Strategy unrealized (open) | $-6.77 |
 | **Strategy P&L** | **$+132.66** |
 | Money movement | $-1,869.49 |
-| Non-strategy activity | $+4,154.86 |
+| Non-strategy activity | $+4,147.36 |
 | **Account P&L** | **$+2,418.03** |
 
 _Account P&L = strategy P&L + money movement + non-strategy activity (pre-ledger positions closed in-window). Total fees paid: $163.28._
