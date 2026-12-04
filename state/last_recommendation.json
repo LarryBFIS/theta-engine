@@ -1,16 +1,16 @@
 {
-  "last_run": "2026-12-04T14:29:31.547291+00:00",
-  "market_view": "QQQ +0.89% today, +4.09% five-day, XLK +1.84% intraday \u2014 tech momentum is unrelenting and the 690 short call is now only 2.65% OTM with VIX spiking +6.28%. This is an active loser that has already breached the 21 DTE rule and is not being closed.",
+  "last_run": "2026-12-04T14:37:42.449784+00:00",
+  "market_view": "QQQ down 1.43% today but still only 4.1% from the 690 short strike, and XLK getting hit -2.87% \u2014 tech selling off hard intraday but position remains a confirmed loser past the 21 DTE hard rule. VIX up 7.58% adds to urgency on the open short call spread.",
   "QQQ 690/698c": {
     "action": "CRITICAL",
     "confidence": 1.0,
-    "timestamp": "2026-12-04T14:29:22Z",
-    "reasoning": "21 DTE hard exit rule triggered and unactioned across multiple cycles \u2014 position is a confirmed loser (mid $1.525 vs $1.28 credit), QQQ is 2.65% from the short 690 strike on a ripping tape, and delay increases assignment and blow-through risk every minute."
+    "timestamp": "2026-12-04T14:37:29Z",
+    "reasoning": "21 DTE hard exit rule was triggered at open and has been unactioned across multiple cycles \u2014 position is at 19 DTE now and is a confirmed loser (mid $1.74 vs $1.28 credit, -35.9% unrealized loss approaching the 1.5x stop at $1.92). Today's tech selloff is a gift \u2014 QQQ dropping gives a better fill opportunity right now."
   },
   "NVDA 130/135p": {
-    "action": "HOLD",
-    "confidence": 0.95,
-    "timestamp": "2026-12-04T14:29:22Z",
-    "reasoning": "NVDA $150.57 keeps the 130 short put 13.7% OTM with 104 DTE, credit is healthy, and all rules are clean with no threats in sight."
+    "action": "WATCH",
+    "confidence": 0.85,
+    "timestamp": "2026-12-04T14:37:29Z",
+    "reasoning": "NVDA underlying dropped to $139.72 from $150.57 at last check \u2014 that's a ~7% move down in days, compressing the short 130 put distance from 13.7% to 6.96% OTM. Still fine structurally but the downward velocity warrants monitoring."
   }
 }
