@@ -1,16 +1,16 @@
 {
-  "last_run": "2026-12-04T15:14:08.430451+00:00",
-  "market_view": "Tech rout continues with QQQ -2.44% and XLK -3.81%, VIX +9.37% to 20.19 \u2014 risk-off regime intact. NVDA stop trigger is the primary live risk now that QQQ call spread is effectively at max profit with 690 strike 5.2% OTM.",
+  "last_run": "2026-12-04T15:19:23.259704+00:00",
+  "market_view": "Tech rout deepening \u2014 QQQ -2.25%, XLK -3.62%, VIX spiking +12.57% to 20.78 in a clear risk-off regime. Both positions were flagged CRITICAL last cycle; if Jay hasn't acted in the past 5 minutes, he needs to close both now.",
   "QQQ 690/698c": {
     "action": "CRITICAL",
     "confidence": 1.0,
-    "timestamp": "2026-12-04T15:13:56Z",
-    "reasoning": "Position is 19 DTE \u2014 already past the 21 DTE hard exit rule that triggered last cycle. QQQ at 655.82 puts 690 short call 5.21% OTM in a deepening tech selloff; spread is near minimum value and this is the best fill available."
+    "timestamp": "2026-12-04T15:19:10Z",
+    "reasoning": "19 DTE already violates the 21 DTE hard exit rule \u2014 this should have been closed last cycle. QQQ at 657 puts 690 short call 5% OTM but this is a stale winner rotting; close immediately for near-max profit before any reversal eats the remaining theta."
   },
   "NVDA 130/135p": {
     "action": "CRITICAL",
-    "confidence": 0.88,
-    "timestamp": "2026-12-04T15:13:56Z",
-    "reasoning": "Current mid cost is $2.225 against a 1.5x stop trigger of $2.31 (1.5x the $1.54 credit) \u2014 the position is within $0.085 of the hard stop with XLK down 3.81% today and NVDA only 5.9% above the 130 short put; worst-case fill at $1.95 is already above credit received meaning position is at a loss."
+    "confidence": 0.95,
+    "timestamp": "2026-12-04T15:19:10Z",
+    "reasoning": "Current mid at $2.175 is already above the $1.54 credit received and worst-case fill $1.95 exceeds credit \u2014 position is a loser right now, and XLK -3.62% with continued tech pressure means 130 short put at 6% OTM has real risk of breach on sustained selloff."
   }
 }
