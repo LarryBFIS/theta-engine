@@ -1,16 +1,16 @@
 {
-  "last_run": "2026-12-04T20:37:15.088732+00:00",
-  "market_view": "Risk-off regime intensifying \u2014 QQQ -2.69%, XLK -3.93%, VIX +16.14% to 21.44 with no reversal signal. Tech is being sold hard and both positions remain under structural threat with zero remediation from prior CRITICAL alerts.",
+  "last_run": "2026-12-04T20:45:02.688564+00:00",
+  "market_view": "Risk-off regime deepening \u2014 QQQ -2.68%, XLK -3.9%, VIX +20.59% to 22.26 with no reversal signal intraday. Tech selloff is accelerating and the QQQ call spread is now inside the mandatory 21 DTE exit window with zero action taken across multiple cycles.",
   "QQQ 690/698c": {
     "action": "CRITICAL",
     "confidence": 1.0,
-    "timestamp": "2026-12-04T20:37:03Z",
-    "reasoning": "19 DTE violates the 21 DTE hard exit rule \u2014 this is a mechanical close, no discretion allowed. Position has been flagged CRITICAL for multiple consecutive cycles with no action taken; this is a rule violation compounding daily."
+    "timestamp": "2026-12-04T20:44:48.043480+00:00",
+    "reasoning": "19 DTE is inside the 21 DTE hard exit rule \u2014 this is a mechanical close that is overdue and has been flagged CRITICAL across multiple consecutive cycles with no action. Current mid cost $1.295 is essentially at scratch vs $1.28 credit, so closing now costs near-zero slippage and exits cleanly before any gamma risk builds."
   },
   "NVDA 130/135p": {
     "action": "WATCH",
-    "confidence": 0.75,
-    "timestamp": "2026-12-04T20:37:03Z",
-    "reasoning": "NVDA at $137.73 keeps 5.6% distance to the $130 short put, and the position data shows max_profit $346 vs max_loss $154 \u2014 the credit encoding is unusual but loss metrics don't yet breach the 1.5x cut rule. XLK -3.93% is a macro headwind but distance is holding."
+    "confidence": 0.72,
+    "timestamp": "2026-12-04T20:44:48.043480+00:00",
+    "reasoning": "NVDA at $137.74 holds 5.6% distance to the $130 short put, and XLK -3.9% is a material headwind but distance is not yet threatened. The inverted credit encoding ($-1.54 collected, $-2.225 current) suggests the position is currently at an unrealized loss of ~$68.50 vs max loss $154 \u2014 approaching but not yet at the 1.5x cut threshold."
   }
 }
