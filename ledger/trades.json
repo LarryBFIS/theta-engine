@@ -3532,14 +3532,34 @@
           "executed_at": "2026-11-24T17:15:35.938Z"
         }
       ],
-      "close_orders": [],
-      "close_net_cash": 0.0,
-      "close_legs": [],
-      "closed_at": null,
-      "status": "open",
-      "realized_pnl": null,
-      "unrealized_pnl": 46.75,
-      "cost_to_close_mid": 79.0,
+      "close_orders": [
+        "534217515"
+      ],
+      "close_net_cash": -79.25,
+      "close_legs": [
+        {
+          "symbol": "QQQ   261224C00698000",
+          "action": "Sell to Close",
+          "quantity": 1.0,
+          "price": 1.1,
+          "net_cash": 109.87,
+          "fees": 0.13,
+          "executed_at": "2026-12-07T18:39:11.768Z"
+        },
+        {
+          "symbol": "QQQ   261224C00690000",
+          "action": "Buy to Close",
+          "quantity": 1.0,
+          "price": 1.89,
+          "net_cash": -189.12,
+          "fees": 0.12,
+          "executed_at": "2026-12-07T18:39:11.768Z"
+        }
+      ],
+      "closed_at": "2026-12-07",
+      "status": "closed",
+      "unrealized_pnl": null,
+      "realized_pnl": 46.5,
       "structure": "short_call_vertical",
       "short_strike": 690.0,
       "long_strike": 698.0,
@@ -3550,7 +3570,8 @@
       "spread_type": "credit",
       "max_profit_total": 128.0,
       "max_loss_total": 672.0,
-      "bpr_total": 672.0
+      "bpr_total": 672.0,
+      "close_debit_per_contract": 0.79
     },
     {
       "id": "ledger_055_nvda",
@@ -3639,8 +3660,8 @@
       "closed_at": null,
       "status": "open",
       "realized_pnl": null,
-      "unrealized_pnl": 32.48,
-      "cost_to_close_mid": -335.0,
+      "unrealized_pnl": 29.98,
+      "cost_to_close_mid": -332.5,
       "structure": "short_put_vertical",
       "short_strike": 130.0,
       "long_strike": 135.0,
