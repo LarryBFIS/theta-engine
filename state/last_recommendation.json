@@ -1,16 +1,16 @@
 {
-  "last_run": "2026-12-07T15:14:30.620268+00:00",
-  "market_view": "Risk-off deepening \u2014 QQQ -1.16%, VIX 22.73 up 4.89% with tech XLK -1.8% leading the selloff. No reversal signals, defensive sectors (XLP +0.51%, XLV -0.06%) outperforming confirms rotation out of risk assets.",
+  "last_run": "2026-12-07T15:20:50.009125+00:00",
+  "market_view": "Risk-off accelerating \u2014 QQQ -1.32%, VIX 22.86 up 5.49%, XLK -2.01% with no reversal signal. Defensive rotation into XLP/XLF/XLE confirms institutional selling, not a dip-buy environment.",
   "QQQ 690/698c": {
     "action": "CRITICAL",
     "confidence": 1.0,
-    "timestamp": "2026-12-07T15:14:15Z",
-    "reasoning": "16 DTE is past the 21 DTE hard exit rule \u2014 no exceptions per playbook. This alert has been issued twice with zero action taken; mid at $0.86 is 33% profit and QQQ selling off further only increases assignment risk if a snapback rally occurs."
+    "timestamp": "2026-12-07T15:20:36Z",
+    "reasoning": "16 DTE breaches the 21 DTE hard exit rule \u2014 this is the third consecutive alert with no action taken. Mid at $0.835 is 35% profit; close now before a risk-off snapback rally threatens the short 690c."
   },
   "NVDA 130/135p": {
     "action": "CRITICAL",
     "confidence": 1.0,
-    "timestamp": "2026-12-07T15:14:15Z",
-    "reasoning": "This was entered as a net debit (-$1.54) which means it is a long put vertical structurally \u2014 but it's being tracked as a short put vertical, and NVDA at $130.65 is essentially at the short strike with 101 DTE. Current mark of -$2.625 vs entry -$1.54 represents a loss of $1.085 on a $1.54 debit, and the structure has no theta working in your favor with 101 DTE remaining."
+    "timestamp": "2026-12-07T15:20:36Z",
+    "reasoning": "NVDA at $130.00 means the short 130p strike is exactly at the money with 101 DTE \u2014 this is not a short put vertical generating theta, the negative credit entry (-$1.54) confirms this is a long debit spread with current mark at -$2.525, a realized loss of ~$98.50 on a $154 max loss structure. NVDA risk-off selloff with XLK -2% today puts this deeper ITM."
   }
 }
