@@ -90895,6 +90895,34 @@
       "alternative": "Hold and hope. Risk: up to $154 max loss (currently $0 unrealized).",
       "status": "pending",
       "decided_at": null
+    },
+    {
+      "id": "sug_20261207T135444_trade_053_nvda_130_135",
+      "trade_id": "trade_053_nvda_130_135",
+      "timestamp": "2026-12-07T13:54:45.046507-05:00",
+      "action": "URGENT_CLOSE",
+      "urgency": "high",
+      "reasoning": [
+        "\u26a0\ufe0f NVDA @ $129.87 is BELOW short strike $130 (ITM).",
+        "Max loss exposure increasing. Current close: $-2.62 mid / $-2.45 worst.",
+        "101 DTE remaining; negative delta hurts daily."
+      ],
+      "metrics_snapshot": {
+        "cost_to_close_mid": -2.625,
+        "cost_to_close_worst": -2.450000000000001,
+        "profit_if_closed_mid": 108.5,
+        "profit_if_closed_worst": 91.0000000000001,
+        "pct_max_profit_captured_mid": -0.7045454545454545,
+        "dte": 101,
+        "underlying_price": 129.8699951171875,
+        "short_strike_breached": true,
+        "has_live_quotes": true,
+        "net_liq": 5884.134,
+        "day_pnl": 0.0
+      },
+      "alternative": "Hold and hope. Risk: up to $154 max loss (currently $0 unrealized).",
+      "status": "pending",
+      "decided_at": null
     }
   ]
 }
