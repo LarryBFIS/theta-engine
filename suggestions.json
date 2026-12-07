@@ -89382,6 +89382,61 @@
       "alternative": null,
       "status": "pending",
       "decided_at": null
+    },
+    {
+      "id": "sug_20261207T093648_trade_052_qqq_690_698",
+      "trade_id": "trade_052_qqq_690_698",
+      "timestamp": "2026-12-07T09:36:49.007504-05:00",
+      "action": "CLOSE",
+      "urgency": "normal",
+      "reasoning": [
+        "\u23f0 16 DTE \u2014 at the 21-DTE cliff. Gamma risk grows from here.",
+        "Currently 41% captured ($53 mid)."
+      ],
+      "metrics_snapshot": {
+        "cost_to_close_mid": 0.7549999999999999,
+        "cost_to_close_worst": 0.81,
+        "profit_if_closed_mid": 52.500000000000014,
+        "profit_if_closed_worst": 47.0,
+        "pct_max_profit_captured_mid": 0.4101562500000001,
+        "dte": 16,
+        "underlying_price": 645.25,
+        "short_strike_breached": false,
+        "has_live_quotes": true,
+        "net_liq": 5899.131,
+        "day_pnl": 0.0
+      },
+      "alternative": "ROLL: short strike is 6.9% OTM \u2014 candidate to roll to next monthly expiry for additional credit.",
+      "status": "pending",
+      "decided_at": null
+    },
+    {
+      "id": "sug_20261207T093649_trade_053_nvda_130_135",
+      "trade_id": "trade_053_nvda_130_135",
+      "timestamp": "2026-12-07T09:36:49.509692-05:00",
+      "action": "URGENT_CLOSE",
+      "urgency": "high",
+      "reasoning": [
+        "\u26a0\ufe0f NVDA @ $127.53 is BELOW short strike $130 (ITM).",
+        "Max loss exposure increasing. Current close: $-2.95 mid / $-2.60 worst.",
+        "101 DTE remaining; negative delta hurts daily."
+      ],
+      "metrics_snapshot": {
+        "cost_to_close_mid": -2.9499999999999993,
+        "cost_to_close_worst": -2.6000000000000014,
+        "profit_if_closed_mid": 140.99999999999991,
+        "profit_if_closed_worst": 106.00000000000014,
+        "pct_max_profit_captured_mid": -0.9155844155844151,
+        "dte": 101,
+        "underlying_price": 127.5250015258789,
+        "short_strike_breached": true,
+        "has_live_quotes": true,
+        "net_liq": 5899.131,
+        "day_pnl": 0.0
+      },
+      "alternative": "Hold and hope. Risk: up to $154 max loss (currently $0 unrealized).",
+      "status": "pending",
+      "decided_at": null
     }
   ]
 }
