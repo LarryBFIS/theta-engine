@@ -1,16 +1,16 @@
 {
-  "last_run": "2026-12-07T15:12:52.136348+00:00",
-  "market_view": "Risk-off continues with QQQ -1.07% and VIX at 22.58 (+4.2%), tech sector XLK -1.69% \u2014 both positions remain in critical territory with no reversal signal. VIX has pulled back slightly from 23.07 peak but regime is unchanged.",
+  "last_run": "2026-12-07T15:14:30.620268+00:00",
+  "market_view": "Risk-off deepening \u2014 QQQ -1.16%, VIX 22.73 up 4.89% with tech XLK -1.8% leading the selloff. No reversal signals, defensive sectors (XLP +0.51%, XLV -0.06%) outperforming confirms rotation out of risk assets.",
   "QQQ 690/698c": {
     "action": "CRITICAL",
     "confidence": 1.0,
-    "timestamp": "2026-12-07T15:12:39Z",
-    "reasoning": "16 DTE violates the 21 DTE hard exit rule \u2014 this rule has no exceptions and was flagged 17 minutes ago with zero action taken. Mid at $0.87 is 32% profit, still better than holding into further decay risk with tech selling off."
+    "timestamp": "2026-12-07T15:14:15Z",
+    "reasoning": "16 DTE is past the 21 DTE hard exit rule \u2014 no exceptions per playbook. This alert has been issued twice with zero action taken; mid at $0.86 is 33% profit and QQQ selling off further only increases assignment risk if a snapback rally occurs."
   },
   "NVDA 130/135p": {
     "action": "CRITICAL",
     "confidence": 1.0,
-    "timestamp": "2026-12-07T15:12:39Z",
-    "reasoning": "NVDA at $130.74 with short strike at 130 \u2014 still at the breach line, opened at a net debit of -$1.54 and now marked at -$2.575 mid, which exceeds the 1.5x credit loss rule on a debit spread that was structurally flawed on entry (net debit spreads have no credit to collect). This position has negative expected value with 101 DTE and no time decay working in your favor."
+    "timestamp": "2026-12-07T15:14:15Z",
+    "reasoning": "This was entered as a net debit (-$1.54) which means it is a long put vertical structurally \u2014 but it's being tracked as a short put vertical, and NVDA at $130.65 is essentially at the short strike with 101 DTE. Current mark of -$2.625 vs entry -$1.54 represents a loss of $1.085 on a $1.54 debit, and the structure has no theta working in your favor with 101 DTE remaining."
   }
 }
