@@ -1,37 +1,37 @@
 # Engine learnings — realized edge by bucket
 
-_Generated 2026-12-07T14:15:46.917764+00:00 · from the outcomes ledger. Buckets act on the scanner only at n ≥ 20 closes (shrunk toward the global prior). Below that they're shown but inert (×1.00)._
+_Generated 2026-12-07T14:45:33.008847+00:00 · from the outcomes ledger. Buckets act on the scanner only at n ≥ 20 closes (shrunk toward the global prior). Below that they're shown but inert (×1.00)._
 
-**Global: 116 closed · win rate 37% · realized $-13745.00**
+**Global: 119 closed · win rate 37% · realized $-14213.50**
 
 ## asset_class
 
 | value | n | win rate | shrunk | avg P&L | total | ×mult | call |
 |---|---:|---:|---:|---:|---:|---:|---|
 | sector_etf | 5 | 20% | 31% | $-125 | $-626 | ×1.00 | watch (n=5 < 20) |
-| index_etf | 54 | 54% | 51% | $-15 | $-787 | ×1.38 | favor |
-| single_name | 57 | 23% | 25% | $-216 | $-12332 | ×0.67 | AVOID (neg expectancy; wr 25% < prior 37%) |
+| index_etf | 56 | 52% | 50% | $-23 | $-1297 | ×1.34 | favor |
+| single_name | 58 | 24% | 26% | $-212 | $-12290 | ×0.70 | AVOID (neg expectancy; wr 26% < prior 37%) |
 
 ## structure
 
 | value | n | win rate | shrunk | avg P&L | total | ×mult | call |
 |---|---:|---:|---:|---:|---:|---:|---|
 | iron_condor | 8 | 12% | 26% | $-150 | $-1203 | ×1.00 | watch (n=8 < 20) |
-| short_put_vertical | 78 | 45% | 44% | $-64 | $-5004 | ×1.19 | favor |
-| short_call_vertical | 30 | 23% | 27% | $-251 | $-7538 | ×0.72 | AVOID (neg expectancy; wr 27% < prior 37%) |
+| short_put_vertical | 80 | 44% | 43% | $-69 | $-5514 | ×1.16 | favor |
+| short_call_vertical | 31 | 26% | 28% | $-242 | $-7496 | ×0.77 | AVOID (neg expectancy; wr 29% < prior 37%) |
 
 ## cluster
 
 | value | n | win rate | shrunk | avg P&L | total | ×mult | call |
 |---|---:|---:|---:|---:|---:|---:|---|
-| us_index | 47 | 60% | 56% | $-2 | $-94 | ×1.50 | favor |
 | healthcare | 2 | 0% | 31% | $-96 | $-191 | ×1.00 | watch (n=2 < 20) |
 | metals | 2 | 50% | 39% | $-184 | $-368 | ×1.00 | watch (n=2 < 20) |
 | consumer | 2 | 0% | 31% | $-298 | $-596 | ×1.00 | watch (n=2 < 20) |
+| us_index | 49 | 57% | 54% | $-12 | $-604 | ×1.45 | favor |
 | financials | 2 | 0% | 31% | $-549 | $-1098 | ×1.00 | watch (n=2 < 20) |
 | industrials | 3 | 0% | 28% | $-392 | $-1177 | ×1.00 | watch (n=3 < 20) |
 | energy | 7 | 14% | 28% | $-262 | $-1834 | ×1.00 | watch (n=7 < 20) |
-| us_tech | 51 | 26% | 27% | $-164 | $-8387 | ×0.74 | AVOID (neg expectancy; wr 27% < prior 37%) |
+| us_tech | 52 | 27% | 28% | $-160 | $-8346 | ×0.77 | AVOID (neg expectancy; wr 29% < prior 37%) |
 
 ## size
 
@@ -40,5 +40,5 @@ _Generated 2026-12-07T14:15:46.917764+00:00 · from the outcomes ledger. Buckets
 | 2x | 24 | 38% | 37% | $-84 | $-2028 | ×1.01 | neutral |
 | 4x | 14 | 21% | 28% | $-225 | $-3156 | ×1.00 | watch (n=14 < 20) |
 | 3x | 17 | 24% | 28% | $-225 | $-3826 | ×1.00 | watch (n=17 < 20) |
-| 1x | 61 | 44% | 43% | $-78 | $-4734 | ×1.17 | favor |
+| 1x | 64 | 44% | 43% | $-81 | $-5203 | ×1.16 | favor |
 
