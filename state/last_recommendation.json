@@ -1,16 +1,16 @@
 {
-  "last_run": "2026-12-07T14:23:07.089965+00:00",
-  "market_view": "Risk-off regime deepening \u2014 QQQ -2.64%, XLK -3.76%, VIX 22.72 up 4.85% today; tech selloff is accelerating with no news catalyst to fade, making both positions increasingly untenable.",
+  "last_run": "2026-12-07T14:29:38.792754+00:00",
+  "market_view": "Risk-off regime persisting with QQQ -2.64% and XLK -3.76% \u2014 tech selloff showing no signs of reversal and VIX still elevated at 22.67, up 4.61% on the day.",
   "QQQ 690/698c": {
     "action": "CRITICAL",
     "confidence": 1.0,
-    "timestamp": "2026-12-07T14:22:55Z",
-    "reasoning": "16 DTE violates the 21 DTE hard exit rule \u2014 this is the third consecutive alert on a non-negotiable rule breach that is still open. Mid at $0.90 locks ~$38 profit."
+    "timestamp": "2026-12-07T14:29:27.342052+00:00",
+    "reasoning": "16 DTE is past the 21 DTE hard exit rule \u2014 this position should have been closed days ago and is STILL open. Mid at $0.90 locks ~$38 profit and this is a non-negotiable rule violation."
   },
   "NVDA 130/135p": {
     "action": "CRITICAL",
     "confidence": 1.0,
-    "timestamp": "2026-12-07T14:22:55Z",
-    "reasoning": "Current mid cost -$2.50 against credit -$1.54 means unrealized loss is $0.96/contract on a position where the 1.5x stop trigger was $2.31 total cost \u2014 stop was breached last cycle and position is STILL open with XLK accelerating lower today."
+    "timestamp": "2026-12-07T14:29:27.342052+00:00",
+    "reasoning": "Position was entered at a credit of -$1.54 (net debit structure \u2014 this is a long put spread, not a short put spread), current mid at -$2.21 represents a $0.67 adverse move; with XLK -3.76% and NVDA exposed to tech selloff, the 1.5x stop on a $154 max loss ($231 trigger) is at risk and this position has been flagged CRITICAL two consecutive cycles with no action taken."
   }
 }
