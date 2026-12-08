@@ -1,6 +1,6 @@
 # Ledger Summary
 
-_Generated 2026-12-08T18:15:46.034292+00:00 from tastytrade transaction history._
+_Generated 2026-12-08T18:17:17.481842+00:00 from tastytrade transaction history._
 
 ## Reconciliation
 
@@ -85,5 +85,5 @@ _Account P&L = strategy P&L + money movement + non-strategy activity (pre-ledger
 | ledger_053_spy | SPY | 2026-11-24 | 2026-11-30 | closed | $+53.49 | — |
 | ledger_054_qqq | QQQ | 2026-11-24 | 2026-12-07 | closed | $+46.50 | — |
 | ledger_055_nvda | NVDA | 2026-11-27 | 2026-11-27 | closed | $-36.27 | — |
-| ledger_056_nvda | NVDA | 2026-12-02 | — | open | — | $+34.98 |
-| ledger_057_nvda | NVDA | 2026-12-08 | — | open | — | $-78.62 |
+| ledger_056_nvda | NVDA | 2026-12-02 | — | open | — | $+37.48 |
+| ledger_057_nvda | NVDA | 2026-12-08 | — | open | — | $-81.12 |
