@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T12:49:02.264962+00:00",
+  "generated_at": "2026-12-08T13:14:55.406535+00:00",
   "regime": {
     "vix": 22.22,
     "vix_day_change_pct": -0.0447,
@@ -22,69 +22,69 @@
   "events": [],
   "learnings": {
     "global": {
-      "closed": 119,
+      "closed": 120,
       "wins": 44,
-      "losses": 75,
-      "win_rate": 0.37,
-      "total_pnl": -14213.5
+      "losses": 76,
+      "win_rate": 0.367,
+      "total_pnl": -14482.0
     },
     "min_sample": 20,
     "actionable": [
       {
         "dim": "asset_class",
         "value": "index_etf",
-        "multiplier": 1.34,
+        "multiplier": 1.35,
         "recommendation": "favor",
         "n": 56
       },
       {
         "dim": "asset_class",
         "value": "single_name",
-        "multiplier": 0.704,
+        "multiplier": 0.698,
         "recommendation": "AVOID (neg expectancy; wr 26% < prior 37%)",
-        "n": 58
+        "n": 59
       },
       {
         "dim": "structure",
         "value": "short_put_vertical",
-        "multiplier": 1.163,
+        "multiplier": 1.172,
         "recommendation": "favor",
         "n": 80
       },
       {
         "dim": "structure",
         "value": "short_call_vertical",
-        "multiplier": 0.772,
-        "recommendation": "AVOID (neg expectancy; wr 29% < prior 37%)",
-        "n": 31
+        "multiplier": 0.758,
+        "recommendation": "AVOID (neg expectancy; wr 28% < prior 37%)",
+        "n": 32
       },
       {
         "dim": "cluster",
         "value": "us_index",
-        "multiplier": 1.453,
+        "multiplier": 1.464,
         "recommendation": "favor",
         "n": 49
       },
       {
         "dim": "cluster",
         "value": "us_tech",
-        "multiplier": 0.772,
-        "recommendation": "AVOID (neg expectancy; wr 29% < prior 37%)",
-        "n": 52
+        "multiplier": 0.765,
+        "recommendation": "AVOID (neg expectancy; wr 28% < prior 37%)",
+        "n": 53
       },
       {
         "dim": "size",
         "value": "2x",
-        "multiplier": 1.01,
+        "multiplier": 1.016,
         "recommendation": "neutral",
         "n": 24
       },
       {
         "dim": "size",
         "value": "1x",
-        "multiplier": 1.158,
+        "multiplier": 1.152,
         "recommendation": "favor",
-        "n": 64
+        "n": 65
       }
     ]
   },
@@ -92,14 +92,14 @@
   "all_candidates": [],
   "skipped": {
     "SPY": "failed: pv: credit/width 0.09 < 0.10",
-    "IWM": "failed: pv: spread short 23%/long 39%",
+    "IWM": "failed: pv: spread short 22%/long 32%",
     "DIA": "failed: pv: spread short 31%/long 21%",
-    "QQQ": "failed: pv: credit/width 0.04 < 0.10",
+    "QQQ": "failed: pv: credit/width 0.05 < 0.10",
     "XLE": "failed: pv: no/invalid leg quote",
     "XLF": "failed: pv: no/invalid leg quote",
     "XLV": "failed: pv: no/invalid leg quote",
     "XLI": "failed: pv: spread short 135%/long 190%",
     "SLV": "iv_rank 28% (floor 30%)",
-    "TSLA": "failed: pv: spread short 42%/long 33%"
+    "TSLA": "failed: pv: spread short 41%/long 33%"
   }
 }
