@@ -1,8 +1,8 @@
 # Paper-trade book
 
-_Shadow P&L of the scanner's picks — zero risk, proving the edge. Updated 2026-12-09T16:41:16.487562+00:00._
+_Shadow P&L of the scanner's picks — zero risk, proving the edge. Updated 2026-12-09T16:49:27.380841+00:00._
 
-**75 trades · 3 open / 72 closed · win rate 43% · realized $-6197.50 · open $-6.00 · total $-6203.50**
+**75 trades · 3 open / 72 closed · win rate 43% · realized $-6197.50 · open $-9.00 · total $-6206.50**
 
 | ID | Trade | Tag | Status | Credit | Realized | Unreal | Reason |
 |---|---|---|---|---:|---:|---:|---|
@@ -79,5 +79,5 @@ _Shadow P&L of the scanner's picks — zero risk, proving the edge. Updated 2026
 | paper_0071_iwm | IWM 257/252p | PAPER | closed | $0.50 | $-86 | — | stop_1.5x |
 | paper_0072_iwm | IWM 253/248p | PAPER | open | $0.51 | — | $-4 |  |
 | paper_0073_qqq | QQQ 700/708p | PAPER | closed | $0.95 | $-302 | — | stop_1.5x |
-| paper_0074_spy | SPY 680/670p | PAPER | open | $1.04 | — | $+5 |  |
-| paper_0075_qqq | QQQ 595/585p | PAPER | open | $1.02 | — | $-7 |  |
+| paper_0074_spy | SPY 680/670p | PAPER | open | $1.04 | — | $+3 |  |
+| paper_0075_qqq | QQQ 595/585p | PAPER | open | $1.02 | — | $-8 |  |
