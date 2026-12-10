@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T13:50:39.771579+00:00",
+  "generated_at": "2026-12-10T14:19:06.111570+00:00",
   "regime": {
-    "vix": 21.71,
-    "vix_day_change_pct": 0.0473,
+    "vix": 21.86,
+    "vix_day_change_pct": 0.0545,
     "level": "elevated",
     "stand_down": false,
     "note": "elevated vol \u2014 premium rich, proceed (+5% day)"
@@ -17,7 +17,101 @@
     "longvol_max_iv_rank": 0.3,
     "longvol_catalyst_days": 14
   },
-  "top": [],
+  "top": [
+    {
+      "underlying": "QQQ",
+      "structure": "short_call_vertical",
+      "expiry": "2027-01-15",
+      "dte": 36,
+      "short_strike": 695.0,
+      "long_strike": 705.0,
+      "short_symbol": "QQQ   270115C00695000",
+      "long_symbol": "QQQ   270115C00705000",
+      "width": 10.0,
+      "credit": 1.32,
+      "mid_credit": 1.49,
+      "fees_est": 3.0,
+      "bpr": 868.0,
+      "max_loss": 868.0,
+      "pop": 0.803,
+      "short_delta": 0.224,
+      "short_spread_pct": 0.047,
+      "credit_to_bpr": 0.152,
+      "ev_per_contract": 10.93,
+      "ev_on_bpr": 0.0126,
+      "iv": 0.2989,
+      "iv_rank": 0.567,
+      "underlying_price": 644.44,
+      "liquidity": 4,
+      "earnings_date": null,
+      "tag": "paper",
+      "sized_for": "paper",
+      "contracts": 1,
+      "max_loss_total": 868.0,
+      "bpr_total": 868.0,
+      "trend": "bearish",
+      "sized_capped": true,
+      "reasoning": "\u26a0\ufe0f BE CAREFUL \u2014 tech ETF with a losing record (-$567). short call vertical 695/705c \u00d71 \u2014 bearish lean. Edge: IV rank 57%, EV $+11/ctr (+1.3% on BPR). POP 80% \u00b7 credit $1.32 \u00b7 max loss $868 \u00b7 BPR $868 \u00b7 36 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
+      "learn_multiplier": 0.416,
+      "learn_notes": [
+        "asset_class=single_name \u00d70.71",
+        "cluster=us_tech \u00d70.77",
+        "structure=short_call_vertical \u00d70.77"
+      ],
+      "rank_score": 0.005242,
+      "agent_action": "guarded",
+      "agent_reason": "Duplicates existing QQQ/us_tech exposure (one correlated bet sized up), both the structure and cluster are on the avoid list, and short calls into a +5% day fights the tape with an $868 max loss.",
+      "guarded_warn": true,
+      "demoted": "guarded \u2014 surfaced with a caution, paper only",
+      "agent_reviewed": true,
+      "news_risk": {
+        "level": "clear",
+        "hits": []
+      },
+      "net_liq": 5671.867,
+      "ticket": {
+        "underlying": "QQQ",
+        "code": "VC",
+        "order_type": "Net Credit",
+        "limit": 1.32,
+        "contracts": 1,
+        "expiry": "2027-01-15",
+        "legs": [
+          {
+            "action": "SELL",
+            "qty": 1,
+            "expiry": "2027-01-15",
+            "strike": 695.0,
+            "type": "C"
+          },
+          {
+            "action": "BUY",
+            "qty": 1,
+            "expiry": "2027-01-15",
+            "strike": 705.0,
+            "type": "C"
+          }
+        ],
+        "credit_total": 132.0,
+        "max_loss_total": 868.0,
+        "bpr_total": 868.0,
+        "pop": 0.803,
+        "tag": "paper",
+        "manage": {
+          "profit_target_pct": 50,
+          "close_debit": 0.66,
+          "stop_debit": 3.3,
+          "exit_dte": 21
+        },
+        "fits_live_cap": false,
+        "live_cap": 567.19,
+        "suggested_width": 6,
+        "fit_note": "\u26a0 max loss $868 > 10% live cap ($567) \u2014 narrow to ~6-wide for live, or keep on paper.",
+        "text": "QQQ VC \u00d71 \u2014 SELL 695C / BUY 705C (2027-01-15) @ $1.32 net credit. Max loss $868. After fill: GTC buy-to-close @ $0.66 (50%). \u26a0 max loss $868 > 10% live cap ($567) \u2014 narrow to ~6-wide for live, or keep on paper."
+      },
+      "posted_at": "2026-12-10T14:19:06.111570+00:00"
+    }
+  ],
   "long_vol": [],
   "events": [],
   "learnings": {
@@ -89,19 +183,24 @@
     ]
   },
   "agent": {
-    "generated_at": "2026-12-10T13:50:39.760275+00:00",
+    "generated_at": "2026-12-10T14:19:05.832241+00:00",
     "model": "kimi-k3",
-    "market_view": "Tape just ripped +5% on the day with VIX still elevated at 21.7 \u2014 a strong momentum session where implied vol is likely being crushed intraday. Selling call spreads into this strength is fighting the tape; premium selling is better timed on the put side or after the move stalls.",
-    "portfolio_note": "Book is tiny (1 open QQQ, small unrealized loss) but sits in us_tech, a cluster our own data flags as negative expectancy. Adding a correlated equity-index short-call bet with no real edge compounds direction risk rather than diversifying it.",
-    "vol_verdict": "fair",
-    "reviewed": 1,
-    "vetoed": 1,
+    "market_view": "VIX 21.86 (elevated) with a sharp +5% up day \u2014 implied premium is rich, but the tape is ripping, so short-delta call spreads are fighting momentum right now. Rich vol argues for selling premium eventually, but timing favors waiting for the rip to stall, and put-side structures would fit this tape better than call-side.",
+    "portfolio_note": "Book is tiny (1 open QQQ, us_tech, -$5 unrealized) but the realized record (-$16.4k, 35% WR) says the edge is unproven, so size must stay minimal. Adding a second us_tech/QQQ position would stack correlated exposure on the same bet.",
+    "vol_verdict": "implied_rich",
+    "reviewed": 2,
+    "vetoed": 2,
     "downsized": 0,
     "decisions": [
       {
         "id": "IWM|short_call_vertical|285/290",
         "action": "veto",
-        "reason": "Short call verticals are negative expectancy in our own book (27% WR), and selling calls into a +5% rip with ~zero EV (0.003) and middling IV rank (0.32) is poor timing with no compensated edge."
+        "reason": "Engine data shows short_call_vertical is negative-expectancy (27% WR), and selling calls immediately after a +5% rip is poor timing despite the favored index-etf class and thin 0.32 IV rank."
+      },
+      {
+        "id": "QQQ|short_call_vertical|695/705",
+        "action": "veto",
+        "reason": "Duplicates existing QQQ/us_tech exposure (one correlated bet sized up), both the structure and cluster are on the avoid list, and short calls into a +5% day fights the tape with an $868 max loss."
       }
     ]
   },
@@ -116,50 +215,142 @@
       "short_symbol": "IWM   270115C00285000",
       "long_symbol": "IWM   270115C00290000",
       "width": 5.0,
-      "credit": 0.6,
-      "mid_credit": 0.67,
+      "credit": 0.57,
+      "mid_credit": 0.65,
       "fees_est": 3.0,
-      "bpr": 440.0,
-      "max_loss": 440.0,
-      "pop": 0.786,
-      "short_delta": 0.236,
-      "short_spread_pct": 0.058,
-      "credit_to_bpr": 0.136,
-      "ev_per_contract": 1.31,
-      "ev_on_bpr": 0.003,
+      "bpr": 443.0,
+      "max_loss": 443.0,
+      "pop": 0.793,
+      "short_delta": 0.229,
+      "short_spread_pct": 0.067,
+      "credit_to_bpr": 0.129,
+      "ev_per_contract": 1.85,
+      "ev_on_bpr": 0.0042,
       "iv": 0.2314,
       "iv_rank": 0.319,
-      "underlying_price": 269.76,
+      "underlying_price": 269.31,
       "liquidity": 4,
       "earnings_date": null,
       "tag": "paper",
       "sized_for": "live",
       "contracts": 1,
-      "max_loss_total": 440.0,
-      "bpr_total": 440.0,
+      "max_loss_total": 443.0,
+      "bpr_total": 443.0,
       "trend": "bearish",
       "sized_capped": true,
-      "reasoning": "short call vertical 285/290c \u00d71 \u2014 bearish lean. Edge: IV rank 32%, EV $+1/ctr (+0.3% on BPR). POP 79% \u00b7 credit $0.60 \u00b7 max loss $440 \u00b7 BPR $440 \u00b7 36 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
+      "reasoning": "short call vertical 285/290c \u00d71 \u2014 bearish lean. Edge: IV rank 32%, EV $+2/ctr (+0.4% on BPR). POP 79% \u00b7 credit $0.57 \u00b7 max loss $443 \u00b7 BPR $443 \u00b7 36 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
       "learn_multiplier": 1.455,
       "learn_notes": [
         "asset_class=index_etf \u00d71.33",
         "cluster=us_index \u00d71.43",
         "structure=short_call_vertical \u00d70.77"
       ],
-      "rank_score": 0.004365,
+      "rank_score": 0.006111,
       "agent_action": "veto",
-      "agent_reason": "Short call verticals are negative expectancy in our own book (27% WR), and selling calls into a +5% rip with ~zero EV (0.003) and middling IV rank (0.32) is poor timing with no compensated edge."
+      "agent_reason": "Engine data shows short_call_vertical is negative-expectancy (27% WR), and selling calls immediately after a +5% rip is poor timing despite the favored index-etf class and thin 0.32 IV rank."
+    },
+    {
+      "underlying": "QQQ",
+      "structure": "short_call_vertical",
+      "expiry": "2027-01-15",
+      "dte": 36,
+      "short_strike": 695.0,
+      "long_strike": 705.0,
+      "short_symbol": "QQQ   270115C00695000",
+      "long_symbol": "QQQ   270115C00705000",
+      "width": 10.0,
+      "credit": 1.32,
+      "mid_credit": 1.49,
+      "fees_est": 3.0,
+      "bpr": 868.0,
+      "max_loss": 868.0,
+      "pop": 0.803,
+      "short_delta": 0.224,
+      "short_spread_pct": 0.047,
+      "credit_to_bpr": 0.152,
+      "ev_per_contract": 10.93,
+      "ev_on_bpr": 0.0126,
+      "iv": 0.2989,
+      "iv_rank": 0.567,
+      "underlying_price": 644.44,
+      "liquidity": 4,
+      "earnings_date": null,
+      "tag": "paper",
+      "sized_for": "paper",
+      "contracts": 1,
+      "max_loss_total": 868.0,
+      "bpr_total": 868.0,
+      "trend": "bearish",
+      "sized_capped": true,
+      "reasoning": "\u26a0\ufe0f BE CAREFUL \u2014 tech ETF with a losing record (-$567). short call vertical 695/705c \u00d71 \u2014 bearish lean. Edge: IV rank 57%, EV $+11/ctr (+1.3% on BPR). POP 80% \u00b7 credit $1.32 \u00b7 max loss $868 \u00b7 BPR $868 \u00b7 36 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
+      "learn_multiplier": 0.416,
+      "learn_notes": [
+        "asset_class=single_name \u00d70.71",
+        "cluster=us_tech \u00d70.77",
+        "structure=short_call_vertical \u00d70.77"
+      ],
+      "rank_score": 0.005242,
+      "agent_action": "guarded",
+      "agent_reason": "Duplicates existing QQQ/us_tech exposure (one correlated bet sized up), both the structure and cluster are on the avoid list, and short calls into a +5% day fights the tape with an $868 max loss.",
+      "guarded_warn": true,
+      "demoted": "guarded \u2014 surfaced with a caution, paper only",
+      "agent_reviewed": true,
+      "news_risk": {
+        "level": "clear",
+        "hits": []
+      },
+      "net_liq": 5671.867,
+      "ticket": {
+        "underlying": "QQQ",
+        "code": "VC",
+        "order_type": "Net Credit",
+        "limit": 1.32,
+        "contracts": 1,
+        "expiry": "2027-01-15",
+        "legs": [
+          {
+            "action": "SELL",
+            "qty": 1,
+            "expiry": "2027-01-15",
+            "strike": 695.0,
+            "type": "C"
+          },
+          {
+            "action": "BUY",
+            "qty": 1,
+            "expiry": "2027-01-15",
+            "strike": 705.0,
+            "type": "C"
+          }
+        ],
+        "credit_total": 132.0,
+        "max_loss_total": 868.0,
+        "bpr_total": 868.0,
+        "pop": 0.803,
+        "tag": "paper",
+        "manage": {
+          "profit_target_pct": 50,
+          "close_debit": 0.66,
+          "stop_debit": 3.3,
+          "exit_dte": 21
+        },
+        "fits_live_cap": false,
+        "live_cap": 567.19,
+        "suggested_width": 6,
+        "fit_note": "\u26a0 max loss $868 > 10% live cap ($567) \u2014 narrow to ~6-wide for live, or keep on paper.",
+        "text": "QQQ VC \u00d71 \u2014 SELL 695C / BUY 705C (2027-01-15) @ $1.32 net credit. Max loss $868. After fill: GTC buy-to-close @ $0.66 (50%). \u26a0 max loss $868 > 10% live cap ($567) \u2014 narrow to ~6-wide for live, or keep on paper."
+      },
+      "posted_at": "2026-12-10T14:19:06.111570+00:00"
     }
   ],
   "skipped": {
     "SPY": "failed: pv: credit/width 0.08 < 0.10",
     "DIA": "failed: pv: spread short 39%/long 49%",
-    "QQQ": "failed: pv: spread short 26%/long 31%",
     "XLE": "failed: pv: spread short 23%/long 143%",
     "XLF": "failed: pv: no/invalid leg quote",
     "XLV": "failed: pv: no/invalid leg quote",
-    "XLI": "failed: pv: spread short 168%/long 143%",
+    "XLI": "failed: pv: no/invalid leg quote",
     "SLV": "iv_rank 29% (floor 30%)",
-    "TSLA": "failed: pv: exec credit -0.65 <= 0"
+    "TSLA": "failed: pv: exec credit -0.10 <= 0"
   }
 }
