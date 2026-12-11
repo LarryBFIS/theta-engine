@@ -3654,14 +3654,52 @@
           "executed_at": "2026-12-02T16:53:22.605Z"
         }
       ],
-      "close_orders": [],
-      "close_net_cash": 0.0,
-      "close_legs": [],
-      "closed_at": null,
-      "status": "open",
-      "realized_pnl": null,
-      "unrealized_pnl": 39.98,
-      "cost_to_close_mid": -342.5,
+      "close_orders": [
+        "536197156"
+      ],
+      "close_net_cash": 332.46,
+      "close_legs": [
+        {
+          "symbol": "NVDA  270319P00130000",
+          "action": "Buy to Close",
+          "quantity": 1.0,
+          "price": 16.73,
+          "net_cash": -1673.12,
+          "fees": 0.12,
+          "executed_at": "2026-12-11T17:39:44.797Z"
+        },
+        {
+          "symbol": "NVDA  270319P00135000",
+          "action": "Sell to Close",
+          "quantity": 1.0,
+          "price": 19.46,
+          "net_cash": 1945.83,
+          "fees": 0.17,
+          "executed_at": "2026-12-11T17:39:44.797Z"
+        },
+        {
+          "symbol": "NVDA  270319C00175000",
+          "action": "Buy to Close",
+          "quantity": 1.0,
+          "price": 3.1,
+          "net_cash": -310.12,
+          "fees": 0.12,
+          "executed_at": "2026-12-11T17:39:44.797Z"
+        },
+        {
+          "symbol": "NVDA  270319C00170000",
+          "action": "Sell to Close",
+          "quantity": 1.0,
+          "price": 3.7,
+          "net_cash": 369.87,
+          "fees": 0.13,
+          "executed_at": "2026-12-11T17:39:44.797Z"
+        }
+      ],
+      "closed_at": "2026-12-11",
+      "status": "closed",
+      "unrealized_pnl": null,
+      "realized_pnl": 29.94,
       "structure": "short_put_vertical",
       "short_strike": 130.0,
       "long_strike": 135.0,
@@ -3672,7 +3710,8 @@
       "spread_type": "debit",
       "max_profit_total": 346.0,
       "max_loss_total": 154.0,
-      "bpr_total": 154.0
+      "bpr_total": 154.0,
+      "close_debit_per_contract": -2.73
     },
     {
       "id": "ledger_057_nvda",
@@ -3771,8 +3810,8 @@
       "closed_at": null,
       "status": "open",
       "realized_pnl": null,
-      "unrealized_pnl": 1.88,
-      "cost_to_close_mid": -115.0
+      "unrealized_pnl": 11.88,
+      "cost_to_close_mid": -125.0
     }
   ]
 }
