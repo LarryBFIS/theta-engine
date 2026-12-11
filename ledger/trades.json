@@ -3804,14 +3804,51 @@
           "executed_at": "2026-12-11T17:23:59.224Z"
         }
       ],
+      "close_orders": [
+        "536210936"
+      ],
+      "close_net_cash": 134.87,
+      "close_legs": [
+        {
+          "symbol": "NVDA  261216C00135000",
+          "action": "Sell to Close",
+          "quantity": 1.0,
+          "price": 1.35,
+          "net_cash": 134.87,
+          "fees": 0.13,
+          "executed_at": "2026-12-11T17:56:27.828Z"
+        }
+      ],
+      "closed_at": "2026-12-11",
+      "status": "closed",
+      "unrealized_pnl": null,
+      "realized_pnl": 21.75
+    },
+    {
+      "id": "ledger_060_nvda",
+      "underlying": "NVDA",
+      "opened_at": "2026-12-11",
+      "open_order_id": "536210936",
+      "open_net_cash": -1467.12,
+      "open_legs": [
+        {
+          "symbol": "NVDA  270416C00135000",
+          "action": "Buy to Open",
+          "quantity": 1.0,
+          "price": 14.66,
+          "net_cash": -1467.12,
+          "fees": 1.12,
+          "executed_at": "2026-12-11T17:56:27.828Z"
+        }
+      ],
       "close_orders": [],
       "close_net_cash": 0.0,
       "close_legs": [],
       "closed_at": null,
       "status": "open",
       "realized_pnl": null,
-      "unrealized_pnl": 24.38,
-      "cost_to_close_mid": -137.5
+      "unrealized_pnl": 22.88,
+      "cost_to_close_mid": -1490.0
     }
   ]
 }
