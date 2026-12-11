@@ -6837,7 +6837,12 @@
       "model": null,
       "vol_verdict": null,
       "market_view": "",
-      "resolved": false
+      "resolved": true,
+      "resolved_at": "2026-12-11",
+      "actual_price": 704.0,
+      "realized_move_pct": 0.0432,
+      "realized_move_signed": -0.0432,
+      "stayed_in_range": false
     },
     {
       "id": "2afb4cff32cf",
@@ -6852,7 +6857,12 @@
       "model": null,
       "vol_verdict": null,
       "market_view": "",
-      "resolved": false
+      "resolved": true,
+      "resolved_at": "2026-12-11",
+      "actual_price": 634.13,
+      "realized_move_pct": 0.0421,
+      "realized_move_signed": -0.0421,
+      "stayed_in_range": false
     },
     {
       "id": "f62c49fb68e5",
@@ -6867,7 +6877,12 @@
       "model": null,
       "vol_verdict": null,
       "market_view": "",
-      "resolved": false
+      "resolved": true,
+      "resolved_at": "2026-12-11",
+      "actual_price": 264.12,
+      "realized_move_pct": 0.0433,
+      "realized_move_signed": -0.0433,
+      "stayed_in_range": false
     },
     {
       "id": "27f374b28a1f",
@@ -6882,7 +6897,12 @@
       "model": null,
       "vol_verdict": null,
       "market_view": "",
-      "resolved": false
+      "resolved": true,
+      "resolved_at": "2026-12-11",
+      "actual_price": 491.76,
+      "realized_move_pct": 0.0411,
+      "realized_move_signed": -0.0411,
+      "stayed_in_range": false
     },
     {
       "id": "272850cbed70",
@@ -6897,7 +6917,12 @@
       "model": null,
       "vol_verdict": null,
       "market_view": "",
-      "resolved": false
+      "resolved": true,
+      "resolved_at": "2026-12-11",
+      "actual_price": 347.0,
+      "realized_move_pct": 0.1745,
+      "realized_move_signed": -0.1745,
+      "stayed_in_range": false
     },
     {
       "id": "36fc9e2a5ff3",
@@ -7197,6 +7222,81 @@
       "model": "kimi-k3",
       "vol_verdict": "implied_rich",
       "market_view": "+3% rip day with VIX still 21.3 \u2014 vol is rich, but the tape is moving fast in one direction; selling calls into this strength is fighting the tape, and put selling is fine structurally but the book is already long-delta across all three index names.",
+      "resolved": false
+    },
+    {
+      "id": "693684cdb775",
+      "index": "SPY",
+      "forecast_date": "2026-12-11",
+      "target_date": "2026-12-18",
+      "horizon_days": 7,
+      "spot_at_forecast": 704.0,
+      "iv": 0.2576,
+      "implied_move_pct": 0.0357,
+      "implied_move_abs": 25.11,
+      "model": "claude-haiku-4-5",
+      "vol_verdict": "implied_rich",
+      "market_view": "VIX 25.48, elevated regime, premium rich (-3% day confirms volatility crush opportunity). Timing is favorable for SHORT premium, but we are already long 3 open positions with QQQ (us_tech) showing weakness; adding call verticals into an up-move risk compounds directional and clus",
+      "resolved": false
+    },
+    {
+      "id": "1e4cd61435ba",
+      "index": "QQQ",
+      "forecast_date": "2026-12-11",
+      "target_date": "2026-12-18",
+      "horizon_days": 7,
+      "spot_at_forecast": 634.13,
+      "iv": 0.3398,
+      "implied_move_pct": 0.0471,
+      "implied_move_abs": 29.84,
+      "model": "claude-haiku-4-5",
+      "vol_verdict": "implied_rich",
+      "market_view": "VIX 25.48, elevated regime, premium rich (-3% day confirms volatility crush opportunity). Timing is favorable for SHORT premium, but we are already long 3 open positions with QQQ (us_tech) showing weakness; adding call verticals into an up-move risk compounds directional and clus",
+      "resolved": false
+    },
+    {
+      "id": "0df7ff53d57b",
+      "index": "IWM",
+      "forecast_date": "2026-12-11",
+      "target_date": "2026-12-18",
+      "horizon_days": 7,
+      "spot_at_forecast": 264.12,
+      "iv": 0.2635,
+      "implied_move_pct": 0.0365,
+      "implied_move_abs": 9.64,
+      "model": "claude-haiku-4-5",
+      "vol_verdict": "implied_rich",
+      "market_view": "VIX 25.48, elevated regime, premium rich (-3% day confirms volatility crush opportunity). Timing is favorable for SHORT premium, but we are already long 3 open positions with QQQ (us_tech) showing weakness; adding call verticals into an up-move risk compounds directional and clus",
+      "resolved": false
+    },
+    {
+      "id": "eb756cb925c4",
+      "index": "DIA",
+      "forecast_date": "2026-12-11",
+      "target_date": "2026-12-18",
+      "horizon_days": 7,
+      "spot_at_forecast": 491.76,
+      "iv": 0.2117,
+      "implied_move_pct": 0.0293,
+      "implied_move_abs": 14.42,
+      "model": "claude-haiku-4-5",
+      "vol_verdict": "implied_rich",
+      "market_view": "VIX 25.48, elevated regime, premium rich (-3% day confirms volatility crush opportunity). Timing is favorable for SHORT premium, but we are already long 3 open positions with QQQ (us_tech) showing weakness; adding call verticals into an up-move risk compounds directional and clus",
+      "resolved": false
+    },
+    {
+      "id": "37468afafc27",
+      "index": "TSLA",
+      "forecast_date": "2026-12-11",
+      "target_date": "2026-12-18",
+      "horizon_days": 7,
+      "spot_at_forecast": 347.0,
+      "iv": 0.5362,
+      "implied_move_pct": 0.0743,
+      "implied_move_abs": 25.77,
+      "model": "claude-haiku-4-5",
+      "vol_verdict": "implied_rich",
+      "market_view": "VIX 25.48, elevated regime, premium rich (-3% day confirms volatility crush opportunity). Timing is favorable for SHORT premium, but we are already long 3 open positions with QQQ (us_tech) showing weakness; adding call verticals into an up-move risk compounds directional and clus",
       "resolved": false
     }
   ]
