@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T16:50:22.202878+00:00",
+  "generated_at": "2026-12-11T16:50:51.147091+00:00",
   "regime": {
-    "vix": 23.04,
-    "vix_day_change_pct": -0.1216,
+    "vix": 23.1,
+    "vix_day_change_pct": -0.1193,
     "level": "elevated",
     "stand_down": false,
     "note": "elevated vol \u2014 premium rich, proceed (-12% day)"
@@ -29,7 +29,7 @@
       "long_symbol": "IWM   270115P00244000",
       "width": 5.0,
       "credit": 0.61,
-      "mid_credit": 0.64,
+      "mid_credit": 0.65,
       "fees_est": 3.0,
       "bpr": 439.0,
       "max_loss": 439.0,
@@ -37,11 +37,11 @@
       "short_delta": 0.183,
       "short_spread_pct": 0.016,
       "credit_to_bpr": 0.139,
-      "ev_per_contract": 2.6,
+      "ev_per_contract": 2.58,
       "ev_on_bpr": 0.0059,
       "iv": 0.2445,
       "iv_rank": 0.377,
-      "underlying_price": 265.85,
+      "underlying_price": 265.84,
       "liquidity": 4,
       "earnings_date": null,
       "tag": "paper",
@@ -60,13 +60,13 @@
       ],
       "rank_score": 0.00944,
       "agent_action": "approve",
-      "agent_reason": "Short-put vertical in elevated regime aligns with tape; IWM still has 1 slot, cluster at 3/3 but this is diversification within index; good structure + timing.",
+      "agent_reason": "Index ETF, short-put vertical (favored structure), good IV rank, balanced directional play in elevated vol; timing is sound for selling premium into elevated tape.",
       "agent_reviewed": true,
       "news_risk": {
         "level": "clear",
         "hits": []
       },
-      "net_liq": 5845.301,
+      "net_liq": 5864.29,
       "ticket": {
         "underlying": "IWM",
         "code": "VP",
@@ -102,101 +102,12 @@
           "exit_dte": 21
         },
         "fits_live_cap": true,
-        "live_cap": 584.53,
+        "live_cap": 586.43,
         "suggested_width": null,
         "fit_note": "",
         "text": "IWM VP \u00d71 \u2014 SELL 249P / BUY 244P (2027-01-15) @ $0.61 net credit. Max loss $439. After fill: GTC buy-to-close @ $0.30 (50%)."
       },
-      "posted_at": "2026-12-11T16:50:22.202878+00:00"
-    },
-    {
-      "underlying": "XLI",
-      "structure": "short_call_vertical",
-      "expiry": "2027-01-15",
-      "dte": 35,
-      "short_strike": 175.0,
-      "long_strike": 180.0,
-      "short_symbol": "XLI   270115C00175000",
-      "long_symbol": "XLI   270115C00180000",
-      "width": 5.0,
-      "credit": 0.5,
-      "mid_credit": 0.58,
-      "fees_est": 3.0,
-      "bpr": 450.0,
-      "max_loss": 450.0,
-      "pop": 0.798,
-      "short_delta": 0.224,
-      "short_spread_pct": 0.146,
-      "credit_to_bpr": 0.111,
-      "ev_per_contract": 1.82,
-      "ev_on_bpr": 0.004,
-      "iv": 0.2444,
-      "iv_rank": 0.631,
-      "underlying_price": 164.75,
-      "liquidity": 3,
-      "earnings_date": null,
-      "tag": "paper",
-      "sized_for": "live",
-      "contracts": 1,
-      "max_loss_total": 450.0,
-      "bpr_total": 450.0,
-      "trend": "bearish",
-      "sized_capped": true,
-      "reasoning": "short call vertical 175/180c \u00d71 \u2014 bearish lean. Edge: IV rank 63%, EV $+2/ctr (+0.4% on BPR). POP 80% \u00b7 credit $0.50 \u00b7 max loss $450 \u00b7 BPR $450 \u00b7 35 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
-      "learn_multiplier": 0.841,
-      "learn_notes": [
-        "structure=short_call_vertical \u00d70.84"
-      ],
-      "rank_score": 0.003364,
-      "agent_action": "approve",
-      "agent_reason": "Sector short-call also fights tape, but XLI is ETF + new cluster (industrials). Approve 1 contract as a hedge diversifier, not 2.",
-      "agent_reviewed": true,
-      "news_risk": {
-        "level": "clear",
-        "hits": []
-      },
-      "net_liq": 5845.301,
-      "ticket": {
-        "underlying": "XLI",
-        "code": "VC",
-        "order_type": "Net Credit",
-        "limit": 0.5,
-        "contracts": 1,
-        "expiry": "2027-01-15",
-        "legs": [
-          {
-            "action": "SELL",
-            "qty": 1,
-            "expiry": "2027-01-15",
-            "strike": 175.0,
-            "type": "C"
-          },
-          {
-            "action": "BUY",
-            "qty": 1,
-            "expiry": "2027-01-15",
-            "strike": 180.0,
-            "type": "C"
-          }
-        ],
-        "credit_total": 50.0,
-        "max_loss_total": 450.0,
-        "bpr_total": 450.0,
-        "pop": 0.798,
-        "tag": "paper",
-        "manage": {
-          "profit_target_pct": 50,
-          "close_debit": 0.25,
-          "stop_debit": 1.25,
-          "exit_dte": 21
-        },
-        "fits_live_cap": true,
-        "live_cap": 584.53,
-        "suggested_width": null,
-        "fit_note": "",
-        "text": "XLI VC \u00d71 \u2014 SELL 175C / BUY 180C (2027-01-15) @ $0.50 net credit. Max loss $450. After fill: GTC buy-to-close @ $0.25 (50%)."
-      },
-      "posted_at": "2026-12-11T16:50:22.202878+00:00"
+      "posted_at": "2026-12-11T16:50:51.147091+00:00"
     },
     {
       "underlying": "QQQ",
@@ -209,19 +120,19 @@
       "long_symbol": "QQQ   270115C00700000",
       "width": 10.0,
       "credit": 1.59,
-      "mid_credit": 1.64,
+      "mid_credit": 1.62,
       "fees_est": 3.0,
       "bpr": 841.0,
       "max_loss": 841.0,
-      "pop": 0.791,
+      "pop": 0.792,
       "short_delta": 0.237,
-      "short_spread_pct": 0.012,
+      "short_spread_pct": 0.01,
       "credit_to_bpr": 0.189,
-      "ev_per_contract": 10.18,
-      "ev_on_bpr": 0.0121,
+      "ev_per_contract": 10.3,
+      "ev_on_bpr": 0.0122,
       "iv": 0.3103,
       "iv_rank": 0.594,
-      "underlying_price": 641.19,
+      "underlying_price": 641.11,
       "liquidity": 4,
       "earnings_date": null,
       "tag": "paper",
@@ -238,9 +149,9 @@
         "cluster=us_tech \u00d70.75",
         "structure=short_call_vertical \u00d70.84"
       ],
-      "rank_score": 0.005288,
+      "rank_score": 0.005331,
       "agent_action": "guarded",
-      "agent_reason": "Single-name + short_call_vertical: cluster already at 1/3 (us_tech neg expectancy flag); selling calls into QQQ into a down day is fighting sentiment, not harvesting vol.",
+      "agent_reason": "QQQ is single_name asset class with negative realized expectancy (27% wr), us_tech cluster already at cap; short calls into tech bounce is poorly timed and violates our learnings.",
       "guarded_warn": true,
       "demoted": "guarded \u2014 surfaced with a caution, paper only",
       "agent_reviewed": true,
@@ -248,7 +159,7 @@
         "level": "clear",
         "hits": []
       },
-      "net_liq": 5845.301,
+      "net_liq": 5864.29,
       "ticket": {
         "underlying": "QQQ",
         "code": "VC",
@@ -275,7 +186,7 @@
         "credit_total": 159.0,
         "max_loss_total": 841.0,
         "bpr_total": 841.0,
-        "pop": 0.791,
+        "pop": 0.792,
         "tag": "paper",
         "manage": {
           "profit_target_pct": 50,
@@ -284,12 +195,12 @@
           "exit_dte": 21
         },
         "fits_live_cap": false,
-        "live_cap": 584.53,
+        "live_cap": 586.43,
         "suggested_width": 7,
-        "fit_note": "\u26a0 max loss $841 > 10% live cap ($585) \u2014 narrow to ~7-wide for live, or keep on paper.",
-        "text": "QQQ VC \u00d71 \u2014 SELL 690C / BUY 700C (2027-01-15) @ $1.59 net credit. Max loss $841. After fill: GTC buy-to-close @ $0.80 (50%). \u26a0 max loss $841 > 10% live cap ($585) \u2014 narrow to ~7-wide for live, or keep on paper."
+        "fit_note": "\u26a0 max loss $841 > 10% live cap ($586) \u2014 narrow to ~7-wide for live, or keep on paper.",
+        "text": "QQQ VC \u00d71 \u2014 SELL 690C / BUY 700C (2027-01-15) @ $1.59 net credit. Max loss $841. After fill: GTC buy-to-close @ $0.80 (50%). \u26a0 max loss $841 > 10% live cap ($586) \u2014 narrow to ~7-wide for live, or keep on paper."
       },
-      "posted_at": "2026-12-11T16:50:22.202878+00:00"
+      "posted_at": "2026-12-11T16:50:51.147091+00:00"
     }
   ],
   "long_vol": [],
@@ -363,39 +274,39 @@
     ]
   },
   "agent": {
-    "generated_at": "2026-12-11T16:50:21.725793+00:00",
+    "generated_at": "2026-12-11T16:50:50.772189+00:00",
     "model": "claude-haiku-4-5",
-    "market_view": "VIX 23 + elevated regime with -12% session = rich premium, good for selling. However, tape is HOT and directional; we're in a selloff. Timing favors SHORT-PUT (downside premium) over SHORT-CALL (fighting the rip/reversal risk).",
-    "portfolio_note": "4 open, all index/broad. Book is +$21 unrealized. Adding SHORT-CALL into elevated tape risks chasing directional fade; SHORT-PUT verticals fit the regime better.",
+    "market_view": "VIX 23.1, elevated regime, premium rich after -12% day \u2014 a tactical short-vol window, but only for index-core positions. Tech and single names are already under fire; adding directional short calls into a rip is poorly timed.",
+    "portfolio_note": "Book is 4 open (all index/tech mix), +$21 unrealized. us_tech cluster already at 1; us_index at 3/3 cap. Room exists, but must respect clustering and structure headwinds.",
     "vol_verdict": "implied_rich",
     "reviewed": 5,
-    "vetoed": 3,
+    "vetoed": 4,
     "downsized": 0,
     "decisions": [
       {
         "id": "SPY|short_call_vertical|750/760",
         "action": "veto",
-        "reason": "Short-call into a selloff is poorly timed; tape is rolling over, and selling upside calls here is a directional fade, not a vol harvest."
+        "reason": "Short-call verticals have 30% win rate in our book (vs 36% baseline); elevated vol and -12% day mean we are selling into a rip \u2014 poor timing even though SPY is core and cap allows."
       },
       {
         "id": "IWM|short_put_vertical|249/244",
         "action": "approve",
-        "reason": "Short-put vertical in elevated regime aligns with tape; IWM still has 1 slot, cluster at 3/3 but this is diversification within index; good structure + timing."
+        "reason": "Index ETF, short-put vertical (favored structure), good IV rank, balanced directional play in elevated vol; timing is sound for selling premium into elevated tape."
       },
       {
         "id": "QQQ|short_call_vertical|690/700",
         "action": "veto",
-        "reason": "Single-name + short_call_vertical: cluster already at 1/3 (us_tech neg expectancy flag); selling calls into QQQ into a down day is fighting sentiment, not harvesting vol."
+        "reason": "QQQ is single_name asset class with negative realized expectancy (27% wr), us_tech cluster already at cap; short calls into tech bounce is poorly timed and violates our learnings."
       },
       {
         "id": "XLI|short_call_vertical|175/180",
-        "action": "approve",
-        "reason": "Sector short-call also fights tape, but XLI is ETF + new cluster (industrials). Approve 1 contract as a hedge diversifier, not 2."
+        "action": "veto",
+        "reason": "Short-call verticals underperform (30% wr); selling calls into an up tape after -12% move is tactical but structural headwind outweighs the vol-rich signal."
       },
       {
         "id": "TSLA|iron_condor|270/410",
         "action": "veto",
-        "reason": "Single-name + negative track record (us_tech cluster wr 27%); wide-range condor on individual stock has gap risk. Veto entirely."
+        "reason": "Single-name, us_tech cluster (already capped), iron condor lacks focus, and TSLA carry idiosyncratic gap risk; not suitable for a risk-managed portfolio."
       }
     ]
   },
@@ -413,17 +324,17 @@
       "credit": 1.06,
       "mid_credit": 1.09,
       "fees_est": 3.0,
-      "bpr": 894.0,
-      "max_loss": 894.0,
-      "pop": 0.795,
-      "short_delta": 0.226,
-      "short_spread_pct": 0.02,
-      "credit_to_bpr": 0.119,
-      "ev_per_contract": 6.63,
-      "ev_on_bpr": 0.0074,
+      "bpr": 892.0,
+      "max_loss": 892.0,
+      "pop": 0.796,
+      "short_delta": 0.225,
+      "short_spread_pct": 0.015,
+      "credit_to_bpr": 0.121,
+      "ev_per_contract": 6.87,
+      "ev_on_bpr": 0.0077,
       "iv": 0.232,
       "iv_rank": 0.537,
-      "underlying_price": 708.64,
+      "underlying_price": 708.6,
       "liquidity": 4,
       "earnings_date": null,
       "tag": "paper",
@@ -433,16 +344,16 @@
       "bpr_total": 894.0,
       "trend": "bearish",
       "sized_capped": true,
-      "reasoning": "short call vertical 750/760c \u00d71 \u2014 bearish lean. Edge: IV rank 54%, EV $+7/ctr (+0.7% on BPR). POP 80% \u00b7 credit $1.06 \u00b7 max loss $894 \u00b7 BPR $894 \u00b7 35 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
+      "reasoning": "short call vertical 750/760c \u00d71 \u2014 bearish lean. Edge: IV rank 54%, EV $+7/ctr (+0.8% on BPR). POP 80% \u00b7 credit $1.08 \u00b7 max loss $892 \u00b7 BPR $892 \u00b7 35 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
       "learn_multiplier": 1.569,
       "learn_notes": [
         "asset_class=index_etf \u00d71.32",
         "cluster=us_index \u00d71.42",
         "structure=short_call_vertical \u00d70.84"
       ],
-      "rank_score": 0.011611,
+      "rank_score": 0.012081,
       "agent_action": "veto",
-      "agent_reason": "Short-call into a selloff is poorly timed; tape is rolling over, and selling upside calls here is a directional fade, not a vol harvest."
+      "agent_reason": "Short-call verticals have 30% win rate in our book (vs 36% baseline); elevated vol and -12% day mean we are selling into a rip \u2014 poor timing even though SPY is core and cap allows."
     },
     {
       "underlying": "IWM",
@@ -455,7 +366,7 @@
       "long_symbol": "IWM   270115P00244000",
       "width": 5.0,
       "credit": 0.61,
-      "mid_credit": 0.64,
+      "mid_credit": 0.65,
       "fees_est": 3.0,
       "bpr": 439.0,
       "max_loss": 439.0,
@@ -463,11 +374,11 @@
       "short_delta": 0.183,
       "short_spread_pct": 0.016,
       "credit_to_bpr": 0.139,
-      "ev_per_contract": 2.6,
+      "ev_per_contract": 2.58,
       "ev_on_bpr": 0.0059,
       "iv": 0.2445,
       "iv_rank": 0.377,
-      "underlying_price": 265.85,
+      "underlying_price": 265.84,
       "liquidity": 4,
       "earnings_date": null,
       "tag": "paper",
@@ -486,13 +397,13 @@
       ],
       "rank_score": 0.00944,
       "agent_action": "approve",
-      "agent_reason": "Short-put vertical in elevated regime aligns with tape; IWM still has 1 slot, cluster at 3/3 but this is diversification within index; good structure + timing.",
+      "agent_reason": "Index ETF, short-put vertical (favored structure), good IV rank, balanced directional play in elevated vol; timing is sound for selling premium into elevated tape.",
       "agent_reviewed": true,
       "news_risk": {
         "level": "clear",
         "hits": []
       },
-      "net_liq": 5845.301,
+      "net_liq": 5864.29,
       "ticket": {
         "underlying": "IWM",
         "code": "VP",
@@ -528,12 +439,12 @@
           "exit_dte": 21
         },
         "fits_live_cap": true,
-        "live_cap": 584.53,
+        "live_cap": 586.43,
         "suggested_width": null,
         "fit_note": "",
         "text": "IWM VP \u00d71 \u2014 SELL 249P / BUY 244P (2027-01-15) @ $0.61 net credit. Max loss $439. After fill: GTC buy-to-close @ $0.30 (50%)."
       },
-      "posted_at": "2026-12-11T16:50:22.202878+00:00"
+      "posted_at": "2026-12-11T16:50:51.147091+00:00"
     },
     {
       "underlying": "QQQ",
@@ -546,19 +457,19 @@
       "long_symbol": "QQQ   270115C00700000",
       "width": 10.0,
       "credit": 1.59,
-      "mid_credit": 1.64,
+      "mid_credit": 1.62,
       "fees_est": 3.0,
       "bpr": 841.0,
       "max_loss": 841.0,
-      "pop": 0.791,
+      "pop": 0.792,
       "short_delta": 0.237,
-      "short_spread_pct": 0.012,
+      "short_spread_pct": 0.01,
       "credit_to_bpr": 0.189,
-      "ev_per_contract": 10.18,
-      "ev_on_bpr": 0.0121,
+      "ev_per_contract": 10.3,
+      "ev_on_bpr": 0.0122,
       "iv": 0.3103,
       "iv_rank": 0.594,
-      "underlying_price": 641.19,
+      "underlying_price": 641.11,
       "liquidity": 4,
       "earnings_date": null,
       "tag": "paper",
@@ -575,9 +486,9 @@
         "cluster=us_tech \u00d70.75",
         "structure=short_call_vertical \u00d70.84"
       ],
-      "rank_score": 0.005288,
+      "rank_score": 0.005331,
       "agent_action": "guarded",
-      "agent_reason": "Single-name + short_call_vertical: cluster already at 1/3 (us_tech neg expectancy flag); selling calls into QQQ into a down day is fighting sentiment, not harvesting vol.",
+      "agent_reason": "QQQ is single_name asset class with negative realized expectancy (27% wr), us_tech cluster already at cap; short calls into tech bounce is poorly timed and violates our learnings.",
       "guarded_warn": true,
       "demoted": "guarded \u2014 surfaced with a caution, paper only",
       "agent_reviewed": true,
@@ -585,7 +496,7 @@
         "level": "clear",
         "hits": []
       },
-      "net_liq": 5845.301,
+      "net_liq": 5864.29,
       "ticket": {
         "underlying": "QQQ",
         "code": "VC",
@@ -612,7 +523,7 @@
         "credit_total": 159.0,
         "max_loss_total": 841.0,
         "bpr_total": 841.0,
-        "pop": 0.791,
+        "pop": 0.792,
         "tag": "paper",
         "manage": {
           "profit_target_pct": 50,
@@ -621,12 +532,12 @@
           "exit_dte": 21
         },
         "fits_live_cap": false,
-        "live_cap": 584.53,
+        "live_cap": 586.43,
         "suggested_width": 7,
-        "fit_note": "\u26a0 max loss $841 > 10% live cap ($585) \u2014 narrow to ~7-wide for live, or keep on paper.",
-        "text": "QQQ VC \u00d71 \u2014 SELL 690C / BUY 700C (2027-01-15) @ $1.59 net credit. Max loss $841. After fill: GTC buy-to-close @ $0.80 (50%). \u26a0 max loss $841 > 10% live cap ($585) \u2014 narrow to ~7-wide for live, or keep on paper."
+        "fit_note": "\u26a0 max loss $841 > 10% live cap ($586) \u2014 narrow to ~7-wide for live, or keep on paper.",
+        "text": "QQQ VC \u00d71 \u2014 SELL 690C / BUY 700C (2027-01-15) @ $1.59 net credit. Max loss $841. After fill: GTC buy-to-close @ $0.80 (50%). \u26a0 max loss $841 > 10% live cap ($586) \u2014 narrow to ~7-wide for live, or keep on paper."
       },
-      "posted_at": "2026-12-11T16:50:22.202878+00:00"
+      "posted_at": "2026-12-11T16:50:51.147091+00:00"
     },
     {
       "underlying": "XLI",
@@ -639,19 +550,19 @@
       "long_symbol": "XLI   270115C00180000",
       "width": 5.0,
       "credit": 0.5,
-      "mid_credit": 0.58,
+      "mid_credit": 0.62,
       "fees_est": 3.0,
       "bpr": 450.0,
       "max_loss": 450.0,
-      "pop": 0.798,
-      "short_delta": 0.224,
+      "pop": 0.797,
+      "short_delta": 0.225,
       "short_spread_pct": 0.146,
       "credit_to_bpr": 0.111,
-      "ev_per_contract": 1.82,
-      "ev_on_bpr": 0.004,
+      "ev_per_contract": 1.73,
+      "ev_on_bpr": 0.0038,
       "iv": 0.2444,
       "iv_rank": 0.631,
-      "underlying_price": 164.75,
+      "underlying_price": 164.79,
       "liquidity": 3,
       "earnings_date": null,
       "tag": "paper",
@@ -666,56 +577,9 @@
       "learn_notes": [
         "structure=short_call_vertical \u00d70.84"
       ],
-      "rank_score": 0.003364,
-      "agent_action": "approve",
-      "agent_reason": "Sector short-call also fights tape, but XLI is ETF + new cluster (industrials). Approve 1 contract as a hedge diversifier, not 2.",
-      "agent_reviewed": true,
-      "news_risk": {
-        "level": "clear",
-        "hits": []
-      },
-      "net_liq": 5845.301,
-      "ticket": {
-        "underlying": "XLI",
-        "code": "VC",
-        "order_type": "Net Credit",
-        "limit": 0.5,
-        "contracts": 1,
-        "expiry": "2027-01-15",
-        "legs": [
-          {
-            "action": "SELL",
-            "qty": 1,
-            "expiry": "2027-01-15",
-            "strike": 175.0,
-            "type": "C"
-          },
-          {
-            "action": "BUY",
-            "qty": 1,
-            "expiry": "2027-01-15",
-            "strike": 180.0,
-            "type": "C"
-          }
-        ],
-        "credit_total": 50.0,
-        "max_loss_total": 450.0,
-        "bpr_total": 450.0,
-        "pop": 0.798,
-        "tag": "paper",
-        "manage": {
-          "profit_target_pct": 50,
-          "close_debit": 0.25,
-          "stop_debit": 1.25,
-          "exit_dte": 21
-        },
-        "fits_live_cap": true,
-        "live_cap": 584.53,
-        "suggested_width": null,
-        "fit_note": "",
-        "text": "XLI VC \u00d71 \u2014 SELL 175C / BUY 180C (2027-01-15) @ $0.50 net credit. Max loss $450. After fill: GTC buy-to-close @ $0.25 (50%)."
-      },
-      "posted_at": "2026-12-11T16:50:22.202878+00:00"
+      "rank_score": 0.003196,
+      "agent_action": "veto",
+      "agent_reason": "Short-call verticals underperform (30% wr); selling calls into an up tape after -12% move is tactical but structural headwind outweighs the vol-rich signal."
     },
     {
       "underlying": "TSLA",
@@ -745,11 +609,11 @@
       "put_short_delta": 0.059,
       "call_short_delta": 0.163,
       "credit_to_bpr": 0.121,
-      "ev_per_contract": 1.64,
+      "ev_per_contract": 1.65,
       "ev_on_bpr": 0.0037,
       "iv": 0.5304,
       "iv_rank": 0.424,
-      "underlying_price": 344.28,
+      "underlying_price": 344.19,
       "liquidity": 4,
       "earnings_date": "2027-01-27",
       "tag": "paper",
@@ -767,7 +631,7 @@
       ],
       "rank_score": 0.001924,
       "agent_action": "veto",
-      "agent_reason": "Single-name + negative track record (us_tech cluster wr 27%); wide-range condor on individual stock has gap risk. Veto entirely."
+      "agent_reason": "Single-name, us_tech cluster (already capped), iron condor lacks focus, and TSLA carry idiosyncratic gap risk; not suitable for a risk-managed portfolio."
     }
   ],
   "skipped": {
