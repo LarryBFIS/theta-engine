@@ -7137,7 +7137,12 @@
       "model": null,
       "vol_verdict": null,
       "market_view": "",
-      "resolved": false
+      "resolved": true,
+      "resolved_at": "2026-12-16",
+      "actual_price": 693.55,
+      "realized_move_pct": 0.0397,
+      "realized_move_signed": -0.0397,
+      "stayed_in_range": false
     },
     {
       "id": "f602bb2c9f2a",
@@ -7152,7 +7157,12 @@
       "model": null,
       "vol_verdict": null,
       "market_view": "",
-      "resolved": false
+      "resolved": true,
+      "resolved_at": "2026-12-16",
+      "actual_price": 635.42,
+      "realized_move_pct": 0.017,
+      "realized_move_signed": -0.017,
+      "stayed_in_range": true
     },
     {
       "id": "18ddc191a052",
@@ -7167,7 +7177,12 @@
       "model": null,
       "vol_verdict": null,
       "market_view": "",
-      "resolved": false
+      "resolved": true,
+      "resolved_at": "2026-12-16",
+      "actual_price": 257.77,
+      "realized_move_pct": 0.0454,
+      "realized_move_signed": -0.0454,
+      "stayed_in_range": false
     },
     {
       "id": "9939b5bffd2e",
@@ -7182,7 +7197,12 @@
       "model": null,
       "vol_verdict": null,
       "market_view": "",
-      "resolved": false
+      "resolved": true,
+      "resolved_at": "2026-12-16",
+      "actual_price": 478.67,
+      "realized_move_pct": 0.054,
+      "realized_move_signed": -0.054,
+      "stayed_in_range": false
     },
     {
       "id": "53cfe9fbc958",
@@ -7197,7 +7217,12 @@
       "model": null,
       "vol_verdict": null,
       "market_view": "",
-      "resolved": false
+      "resolved": true,
+      "resolved_at": "2026-12-16",
+      "actual_price": 371.5,
+      "realized_move_pct": 0.0319,
+      "realized_move_signed": 0.0319,
+      "stayed_in_range": true
     },
     {
       "id": "753f796c62af",
@@ -7497,6 +7522,81 @@
       "model": "claude-haiku-4-5",
       "vol_verdict": "implied_rich",
       "market_view": "VIX 23.52, elevated regime, -4% daily move: vol is rich and sellable, but tape is fast and directional. This is a window to harvest premium, but only on diversified, non-directional structures\u2014not on beaten-down clusters like tech.",
+      "resolved": false
+    },
+    {
+      "id": "6ab10658ecf5",
+      "index": "SPY",
+      "forecast_date": "2026-12-16",
+      "target_date": "2026-12-23",
+      "horizon_days": 7,
+      "spot_at_forecast": 693.55,
+      "iv": 0.2504,
+      "implied_move_pct": 0.0347,
+      "implied_move_abs": 24.05,
+      "model": "kimi-k3",
+      "vol_verdict": "implied_rich",
+      "market_view": "Elevated-vol tape (VIX 24.24) in an active -2% sell-off: premium is rich, but the move is fast and mean-reversion rips are common in this regime. Selling call spreads on index/tech after a down day is with-trend but exposed to sharp snapback, and our own book shows call verticals",
+      "resolved": false
+    },
+    {
+      "id": "f04f81815cbb",
+      "index": "QQQ",
+      "forecast_date": "2026-12-16",
+      "target_date": "2026-12-23",
+      "horizon_days": 7,
+      "spot_at_forecast": 635.42,
+      "iv": 0.3177,
+      "implied_move_pct": 0.044,
+      "implied_move_abs": 27.96,
+      "model": "kimi-k3",
+      "vol_verdict": "implied_rich",
+      "market_view": "Elevated-vol tape (VIX 24.24) in an active -2% sell-off: premium is rich, but the move is fast and mean-reversion rips are common in this regime. Selling call spreads on index/tech after a down day is with-trend but exposed to sharp snapback, and our own book shows call verticals",
+      "resolved": false
+    },
+    {
+      "id": "58e23cbaaab2",
+      "index": "IWM",
+      "forecast_date": "2026-12-16",
+      "target_date": "2026-12-23",
+      "horizon_days": 7,
+      "spot_at_forecast": 257.77,
+      "iv": 0.2628,
+      "implied_move_pct": 0.0364,
+      "implied_move_abs": 9.38,
+      "model": "kimi-k3",
+      "vol_verdict": "implied_rich",
+      "market_view": "Elevated-vol tape (VIX 24.24) in an active -2% sell-off: premium is rich, but the move is fast and mean-reversion rips are common in this regime. Selling call spreads on index/tech after a down day is with-trend but exposed to sharp snapback, and our own book shows call verticals",
+      "resolved": false
+    },
+    {
+      "id": "a0d0b2d2b571",
+      "index": "DIA",
+      "forecast_date": "2026-12-16",
+      "target_date": "2026-12-23",
+      "horizon_days": 7,
+      "spot_at_forecast": 478.67,
+      "iv": 0.2105,
+      "implied_move_pct": 0.0292,
+      "implied_move_abs": 13.96,
+      "model": "kimi-k3",
+      "vol_verdict": "implied_rich",
+      "market_view": "Elevated-vol tape (VIX 24.24) in an active -2% sell-off: premium is rich, but the move is fast and mean-reversion rips are common in this regime. Selling call spreads on index/tech after a down day is with-trend but exposed to sharp snapback, and our own book shows call verticals",
+      "resolved": false
+    },
+    {
+      "id": "9e56238ef5ef",
+      "index": "TSLA",
+      "forecast_date": "2026-12-16",
+      "target_date": "2026-12-23",
+      "horizon_days": 7,
+      "spot_at_forecast": 371.5,
+      "iv": 0.5177,
+      "implied_move_pct": 0.0717,
+      "implied_move_abs": 26.63,
+      "model": "kimi-k3",
+      "vol_verdict": "implied_rich",
+      "market_view": "Elevated-vol tape (VIX 24.24) in an active -2% sell-off: premium is rich, but the move is fast and mean-reversion rips are common in this regime. Selling call spreads on index/tech after a down day is with-trend but exposed to sharp snapback, and our own book shows call verticals",
       "resolved": false
     }
   ]
