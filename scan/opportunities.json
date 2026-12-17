@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T17:45:57.410174+00:00",
+  "generated_at": "2026-12-17T17:49:46.449515+00:00",
   "regime": {
-    "vix": 20.74,
-    "vix_day_change_pct": -0.1275,
+    "vix": 20.7,
+    "vix_day_change_pct": -0.1292,
     "level": "elevated",
     "stand_down": false,
     "note": "elevated vol \u2014 premium rich, proceed (-13% day)"
@@ -18,97 +18,6 @@
     "longvol_catalyst_days": 14
   },
   "top": [
-    {
-      "underlying": "SPY",
-      "structure": "short_put_vertical",
-      "expiry": "2027-01-22",
-      "dte": 36,
-      "short_strike": 677.0,
-      "long_strike": 668.0,
-      "short_symbol": "SPY   270122P00677000",
-      "long_symbol": "SPY   270122P00668000",
-      "width": 9.0,
-      "credit": 1.03,
-      "mid_credit": 1.08,
-      "fees_est": 3.0,
-      "bpr": 797.0,
-      "max_loss": 797.0,
-      "pop": 0.797,
-      "short_delta": 0.185,
-      "short_spread_pct": 0.009,
-      "credit_to_bpr": 0.129,
-      "ev_per_contract": 6.78,
-      "ev_on_bpr": 0.0085,
-      "iv": 0.2074,
-      "iv_rank": 0.439,
-      "underlying_price": 716.24,
-      "liquidity": 4,
-      "earnings_date": null,
-      "tag": "paper",
-      "sized_for": "paper",
-      "contracts": 1,
-      "max_loss_total": 797.0,
-      "bpr_total": 797.0,
-      "trend": "bearish",
-      "sized_capped": true,
-      "reasoning": "short put vertical 677/668p \u00d71 \u2014 rich premium. Edge: IV rank 44%, EV $+7/ctr (+0.9% on BPR). POP 80% \u00b7 credit $1.03 \u00b7 max loss $797 \u00b7 BPR $797 \u00b7 36 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
-      "learn_multiplier": 1.6,
-      "learn_notes": [
-        "asset_class=index_etf \u00d71.29",
-        "cluster=us_index \u00d71.38",
-        "structure=short_put_vertical \u00d71.11"
-      ],
-      "rank_score": 0.0136,
-      "agent_action": "approve",
-      "agent_reason": "Veto: us_index cluster already at 2/3 cap; tape is -13% and vol elevated from stress, not calm richness. Adding puts into a sell-off is poorly timed even with favorable mechanics.",
-      "agent_reviewed": true,
-      "news_risk": {
-        "level": "clear",
-        "hits": []
-      },
-      "net_liq": 6187.304,
-      "ticket": {
-        "underlying": "SPY",
-        "code": "VP",
-        "order_type": "Net Credit",
-        "limit": 1.03,
-        "contracts": 1,
-        "expiry": "2027-01-22",
-        "legs": [
-          {
-            "action": "SELL",
-            "qty": 1,
-            "expiry": "2027-01-22",
-            "strike": 677.0,
-            "type": "P"
-          },
-          {
-            "action": "BUY",
-            "qty": 1,
-            "expiry": "2027-01-22",
-            "strike": 668.0,
-            "type": "P"
-          }
-        ],
-        "credit_total": 103.0,
-        "max_loss_total": 797.0,
-        "bpr_total": 797.0,
-        "pop": 0.797,
-        "tag": "paper",
-        "manage": {
-          "profit_target_pct": 50,
-          "close_debit": 0.52,
-          "stop_debit": 2.58,
-          "exit_dte": 21
-        },
-        "fits_live_cap": false,
-        "live_cap": 618.73,
-        "suggested_width": 7,
-        "fit_note": "\u26a0 max loss $797 > 10% live cap ($619) \u2014 narrow to ~7-wide for live, or keep on paper.",
-        "text": "SPY VP \u00d71 \u2014 SELL 677P / BUY 668P (2027-01-22) @ $1.03 net credit. Max loss $797. After fill: GTC buy-to-close @ $0.52 (50%). \u26a0 max loss $797 > 10% live cap ($619) \u2014 narrow to ~7-wide for live, or keep on paper."
-      },
-      "posted_at": "2026-12-17T17:45:57.410174+00:00"
-    },
     {
       "underlying": "QQQ",
       "structure": "iron_condor",
@@ -127,39 +36,39 @@
         "call_long": "QQQ   270122C00745000"
       },
       "width": 10.0,
-      "credit": 1.01,
+      "credit": 1.02,
       "put_credit": 0.62,
-      "call_credit": 0.39,
+      "call_credit": 0.4,
       "fees_est": 3.0,
-      "bpr": 899.0,
-      "max_loss": 899.0,
+      "bpr": 898.0,
+      "max_loss": 898.0,
       "pop": 0.804,
-      "put_short_delta": 0.069,
-      "call_short_delta": 0.133,
-      "credit_to_bpr": 0.112,
-      "ev_per_contract": 7.93,
-      "ev_on_bpr": 0.0088,
+      "put_short_delta": 0.068,
+      "call_short_delta": 0.134,
+      "credit_to_bpr": 0.114,
+      "ev_per_contract": 7.97,
+      "ev_on_bpr": 0.0089,
       "iv": 0.2796,
       "iv_rank": 0.495,
-      "underlying_price": 663.91,
+      "underlying_price": 664.38,
       "liquidity": 4,
       "earnings_date": null,
       "tag": "paper",
       "sized_for": "paper",
       "contracts": 1,
-      "max_loss_total": 899.0,
-      "bpr_total": 899.0,
+      "max_loss_total": 898.0,
+      "bpr_total": 898.0,
       "trend": "mixed",
       "sized_capped": true,
-      "reasoning": "\u26a0\ufe0f BE CAREFUL \u2014 tech ETF with a losing record (-$567). iron condor 585/575p + 735/745c \u00d71 \u2014 neutral \u2014 defined-risk both sides. Edge: IV rank 50%, EV $+8/ctr (+0.9% on BPR). POP 80% \u00b7 credit $1.01 \u00b7 max loss $899 \u00b7 BPR $899 \u00b7 36 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
+      "reasoning": "\u26a0\ufe0f BE CAREFUL \u2014 tech ETF with a losing record (-$567). iron condor 585/575p + 735/745c \u00d71 \u2014 neutral \u2014 defined-risk both sides. Edge: IV rank 50%, EV $+8/ctr (+0.9% on BPR). POP 80% \u00b7 credit $1.02 \u00b7 max loss $898 \u00b7 BPR $898 \u00b7 36 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
       "learn_multiplier": 0.549,
       "learn_notes": [
         "asset_class=single_name \u00d70.71",
         "cluster=us_tech \u00d70.77"
       ],
-      "rank_score": 0.004831,
+      "rank_score": 0.004886,
       "agent_action": "guarded",
-      "agent_reason": "Single-name asset class is in drawdown (wr 25% < 35%); QQQ is us_tech cluster already at risk; iron condor is two directional bets. Veto on principle: idiosyncratic gap risk + cluster concentration + poor asset-class timing.",
+      "agent_reason": "Single-name asset class with negative realized edge (27% wr on us_tech cluster); QQQ already in book; iron_condor is wide-legged and adds idiosyncratic gap risk in a fast regime\u2014do not compound.",
       "guarded_warn": true,
       "demoted": "guarded \u2014 surfaced with a caution, paper only",
       "agent_reviewed": true,
@@ -167,12 +76,12 @@
         "level": "clear",
         "hits": []
       },
-      "net_liq": 6187.304,
+      "net_liq": 6192.061,
       "ticket": {
         "underlying": "QQQ",
         "code": "IC",
         "order_type": "Net Credit",
-        "limit": 1.01,
+        "limit": 1.02,
         "contracts": 1,
         "expiry": "2027-01-22",
         "legs": [
@@ -205,24 +114,24 @@
             "type": "C"
           }
         ],
-        "credit_total": 101.0,
-        "max_loss_total": 899.0,
-        "bpr_total": 899.0,
+        "credit_total": 102.0,
+        "max_loss_total": 898.0,
+        "bpr_total": 898.0,
         "pop": 0.804,
         "tag": "paper",
         "manage": {
           "profit_target_pct": 50,
           "close_debit": 0.51,
-          "stop_debit": 2.52,
+          "stop_debit": 2.55,
           "exit_dte": 21
         },
         "fits_live_cap": false,
-        "live_cap": 618.73,
+        "live_cap": 619.21,
         "suggested_width": 7,
-        "fit_note": "\u26a0 max loss $899 > 10% live cap ($619) \u2014 narrow to ~7-wide for live, or keep on paper.",
-        "text": "QQQ IC \u00d71 \u2014 SELL 585P / BUY 575P / SELL 735C / BUY 745C (2027-01-22) @ $1.01 net credit. Max loss $899. After fill: GTC buy-to-close @ $0.51 (50%). \u26a0 max loss $899 > 10% live cap ($619) \u2014 narrow to ~7-wide for live, or keep on paper."
+        "fit_note": "\u26a0 max loss $898 > 10% live cap ($619) \u2014 narrow to ~7-wide for live, or keep on paper.",
+        "text": "QQQ IC \u00d71 \u2014 SELL 585P / BUY 575P / SELL 735C / BUY 745C (2027-01-22) @ $1.02 net credit. Max loss $898. After fill: GTC buy-to-close @ $0.51 (50%). \u26a0 max loss $898 > 10% live cap ($619) \u2014 narrow to ~7-wide for live, or keep on paper."
       },
-      "posted_at": "2026-12-17T17:45:57.410174+00:00"
+      "posted_at": "2026-12-17T17:49:46.449515+00:00"
     }
   ],
   "long_vol": [],
@@ -296,29 +205,29 @@
     ]
   },
   "agent": {
-    "generated_at": "2026-12-17T17:45:56.978062+00:00",
+    "generated_at": "2026-12-17T17:49:46.175543+00:00",
     "model": "claude-haiku-4-5",
-    "market_view": "VIX 20.74, elevated regime, -13% day: vol is rich and tape is in distress. This is a moment for CAUTION on directional short premium, not aggression. A down day with elevated vol often precedes snap reversals or further legs; sellers who chase the pop get caught.",
-    "portfolio_note": "Currently 3 open positions (all paper), already 2 in us_index and 1 in us_tech. Book is -$2 unrealized. Adding more short premium into a down/volatile day adds timing risk and cluster concentration.",
+    "market_view": "VIX 20.7, elevated regime, -13% down day: vol is rich and premium sellers are compensated RIGHT NOW. Tape is fast and directional (down hard); adding short calls into a rip or short puts into a sell-off is poorly timed even if caps allow it.",
+    "portfolio_note": "3 open (us_index: 2, us_tech: 1), small unrealized gain. Book is already index-heavy; adding 2 more index positions (SPY, IWM) concentrates us_index to 4/3 cap; QQQ repeats us_tech weakness.",
     "vol_verdict": "implied_rich",
     "reviewed": 3,
-    "vetoed": 2,
+    "vetoed": 3,
     "downsized": 0,
     "decisions": [
       {
         "id": "SPY|short_put_vertical|677/668",
-        "action": "approve",
-        "reason": "Veto: us_index cluster already at 2/3 cap; tape is -13% and vol elevated from stress, not calm richness. Adding puts into a sell-off is poorly timed even with favorable mechanics."
+        "action": "veto",
+        "reason": "SPY is already in book; adding second SPY short-put into a -13% down day compounds directional risk on a fast tape\u2014poorly timed despite rich premium."
       },
       {
         "id": "IWM|short_call_vertical|280/285",
         "action": "veto",
-        "reason": "Short-call-verticals underperform (31% wr vs. 35% book avg); cluster at cap; and IWM-on-calls into a down tape is fighting momentum. Skip."
+        "reason": "Short-call structure has negative realized expectancy (31% wr < 35% baseline); selling calls into an up move on an elevated-vol down day is tactical whipsaw\u2014veto."
       },
       {
         "id": "QQQ|iron_condor|585/735",
         "action": "veto",
-        "reason": "Single-name asset class is in drawdown (wr 25% < 35%); QQQ is us_tech cluster already at risk; iron condor is two directional bets. Veto on principle: idiosyncratic gap risk + cluster concentration + poor asset-class timing."
+        "reason": "Single-name asset class with negative realized edge (27% wr on us_tech cluster); QQQ already in book; iron_condor is wide-legged and adds idiosyncratic gap risk in a fast regime\u2014do not compound."
       }
     ]
   },
@@ -333,86 +242,39 @@
       "short_symbol": "SPY   270122P00677000",
       "long_symbol": "SPY   270122P00668000",
       "width": 9.0,
-      "credit": 1.03,
-      "mid_credit": 1.08,
+      "credit": 1.01,
+      "mid_credit": 1.06,
       "fees_est": 3.0,
-      "bpr": 797.0,
-      "max_loss": 797.0,
-      "pop": 0.797,
-      "short_delta": 0.185,
-      "short_spread_pct": 0.009,
-      "credit_to_bpr": 0.129,
-      "ev_per_contract": 6.78,
-      "ev_on_bpr": 0.0085,
+      "bpr": 799.0,
+      "max_loss": 799.0,
+      "pop": 0.8,
+      "short_delta": 0.182,
+      "short_spread_pct": 0.01,
+      "credit_to_bpr": 0.126,
+      "ev_per_contract": 7.07,
+      "ev_on_bpr": 0.0088,
       "iv": 0.2074,
       "iv_rank": 0.439,
-      "underlying_price": 716.24,
+      "underlying_price": 716.64,
       "liquidity": 4,
       "earnings_date": null,
       "tag": "paper",
       "sized_for": "paper",
       "contracts": 1,
-      "max_loss_total": 797.0,
-      "bpr_total": 797.0,
+      "max_loss_total": 799.0,
+      "bpr_total": 799.0,
       "trend": "bearish",
       "sized_capped": true,
-      "reasoning": "short put vertical 677/668p \u00d71 \u2014 rich premium. Edge: IV rank 44%, EV $+7/ctr (+0.9% on BPR). POP 80% \u00b7 credit $1.03 \u00b7 max loss $797 \u00b7 BPR $797 \u00b7 36 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
+      "reasoning": "short put vertical 677/668p \u00d71 \u2014 rich premium. Edge: IV rank 44%, EV $+7/ctr (+0.9% on BPR). POP 80% \u00b7 credit $1.01 \u00b7 max loss $799 \u00b7 BPR $799 \u00b7 36 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
       "learn_multiplier": 1.6,
       "learn_notes": [
         "asset_class=index_etf \u00d71.29",
         "cluster=us_index \u00d71.38",
         "structure=short_put_vertical \u00d71.11"
       ],
-      "rank_score": 0.0136,
-      "agent_action": "approve",
-      "agent_reason": "Veto: us_index cluster already at 2/3 cap; tape is -13% and vol elevated from stress, not calm richness. Adding puts into a sell-off is poorly timed even with favorable mechanics.",
-      "agent_reviewed": true,
-      "news_risk": {
-        "level": "clear",
-        "hits": []
-      },
-      "net_liq": 6187.304,
-      "ticket": {
-        "underlying": "SPY",
-        "code": "VP",
-        "order_type": "Net Credit",
-        "limit": 1.03,
-        "contracts": 1,
-        "expiry": "2027-01-22",
-        "legs": [
-          {
-            "action": "SELL",
-            "qty": 1,
-            "expiry": "2027-01-22",
-            "strike": 677.0,
-            "type": "P"
-          },
-          {
-            "action": "BUY",
-            "qty": 1,
-            "expiry": "2027-01-22",
-            "strike": 668.0,
-            "type": "P"
-          }
-        ],
-        "credit_total": 103.0,
-        "max_loss_total": 797.0,
-        "bpr_total": 797.0,
-        "pop": 0.797,
-        "tag": "paper",
-        "manage": {
-          "profit_target_pct": 50,
-          "close_debit": 0.52,
-          "stop_debit": 2.58,
-          "exit_dte": 21
-        },
-        "fits_live_cap": false,
-        "live_cap": 618.73,
-        "suggested_width": 7,
-        "fit_note": "\u26a0 max loss $797 > 10% live cap ($619) \u2014 narrow to ~7-wide for live, or keep on paper.",
-        "text": "SPY VP \u00d71 \u2014 SELL 677P / BUY 668P (2027-01-22) @ $1.03 net credit. Max loss $797. After fill: GTC buy-to-close @ $0.52 (50%). \u26a0 max loss $797 > 10% live cap ($619) \u2014 narrow to ~7-wide for live, or keep on paper."
-      },
-      "posted_at": "2026-12-17T17:45:57.410174+00:00"
+      "rank_score": 0.01408,
+      "agent_action": "veto",
+      "agent_reason": "SPY is already in book; adding second SPY short-put into a -13% down day compounds directional risk on a fast tape\u2014poorly timed despite rich premium."
     },
     {
       "underlying": "IWM",
@@ -425,19 +287,19 @@
       "long_symbol": "IWM   270122C00285000",
       "width": 5.0,
       "credit": 0.55,
-      "mid_credit": 0.58,
+      "mid_credit": 0.59,
       "fees_est": 3.0,
       "bpr": 445.0,
       "max_loss": 445.0,
-      "pop": 0.803,
-      "short_delta": 0.217,
+      "pop": 0.802,
+      "short_delta": 0.218,
       "short_spread_pct": 0.034,
       "credit_to_bpr": 0.124,
-      "ev_per_contract": 2.86,
-      "ev_on_bpr": 0.0064,
+      "ev_per_contract": 2.76,
+      "ev_on_bpr": 0.0062,
       "iv": 0.2238,
       "iv_rank": 0.282,
-      "underlying_price": 264.36,
+      "underlying_price": 264.42,
       "liquidity": 4,
       "earnings_date": null,
       "tag": "paper",
@@ -454,9 +316,9 @@
         "cluster=us_index \u00d71.38",
         "structure=short_call_vertical \u00d70.88"
       ],
-      "rank_score": 0.01008,
+      "rank_score": 0.009765,
       "agent_action": "veto",
-      "agent_reason": "Short-call-verticals underperform (31% wr vs. 35% book avg); cluster at cap; and IWM-on-calls into a down tape is fighting momentum. Skip."
+      "agent_reason": "Short-call structure has negative realized expectancy (31% wr < 35% baseline); selling calls into an up move on an elevated-vol down day is tactical whipsaw\u2014veto."
     },
     {
       "underlying": "QQQ",
@@ -476,39 +338,39 @@
         "call_long": "QQQ   270122C00745000"
       },
       "width": 10.0,
-      "credit": 1.01,
+      "credit": 1.02,
       "put_credit": 0.62,
-      "call_credit": 0.39,
+      "call_credit": 0.4,
       "fees_est": 3.0,
-      "bpr": 899.0,
-      "max_loss": 899.0,
+      "bpr": 898.0,
+      "max_loss": 898.0,
       "pop": 0.804,
-      "put_short_delta": 0.069,
-      "call_short_delta": 0.133,
-      "credit_to_bpr": 0.112,
-      "ev_per_contract": 7.93,
-      "ev_on_bpr": 0.0088,
+      "put_short_delta": 0.068,
+      "call_short_delta": 0.134,
+      "credit_to_bpr": 0.114,
+      "ev_per_contract": 7.97,
+      "ev_on_bpr": 0.0089,
       "iv": 0.2796,
       "iv_rank": 0.495,
-      "underlying_price": 663.91,
+      "underlying_price": 664.38,
       "liquidity": 4,
       "earnings_date": null,
       "tag": "paper",
       "sized_for": "paper",
       "contracts": 1,
-      "max_loss_total": 899.0,
-      "bpr_total": 899.0,
+      "max_loss_total": 898.0,
+      "bpr_total": 898.0,
       "trend": "mixed",
       "sized_capped": true,
-      "reasoning": "\u26a0\ufe0f BE CAREFUL \u2014 tech ETF with a losing record (-$567). iron condor 585/575p + 735/745c \u00d71 \u2014 neutral \u2014 defined-risk both sides. Edge: IV rank 50%, EV $+8/ctr (+0.9% on BPR). POP 80% \u00b7 credit $1.01 \u00b7 max loss $899 \u00b7 BPR $899 \u00b7 36 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
+      "reasoning": "\u26a0\ufe0f BE CAREFUL \u2014 tech ETF with a losing record (-$567). iron condor 585/575p + 735/745c \u00d71 \u2014 neutral \u2014 defined-risk both sides. Edge: IV rank 50%, EV $+8/ctr (+0.9% on BPR). POP 80% \u00b7 credit $1.02 \u00b7 max loss $898 \u00b7 BPR $898 \u00b7 36 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
       "learn_multiplier": 0.549,
       "learn_notes": [
         "asset_class=single_name \u00d70.71",
         "cluster=us_tech \u00d70.77"
       ],
-      "rank_score": 0.004831,
+      "rank_score": 0.004886,
       "agent_action": "guarded",
-      "agent_reason": "Single-name asset class is in drawdown (wr 25% < 35%); QQQ is us_tech cluster already at risk; iron condor is two directional bets. Veto on principle: idiosyncratic gap risk + cluster concentration + poor asset-class timing.",
+      "agent_reason": "Single-name asset class with negative realized edge (27% wr on us_tech cluster); QQQ already in book; iron_condor is wide-legged and adds idiosyncratic gap risk in a fast regime\u2014do not compound.",
       "guarded_warn": true,
       "demoted": "guarded \u2014 surfaced with a caution, paper only",
       "agent_reviewed": true,
@@ -516,12 +378,12 @@
         "level": "clear",
         "hits": []
       },
-      "net_liq": 6187.304,
+      "net_liq": 6192.061,
       "ticket": {
         "underlying": "QQQ",
         "code": "IC",
         "order_type": "Net Credit",
-        "limit": 1.01,
+        "limit": 1.02,
         "contracts": 1,
         "expiry": "2027-01-22",
         "legs": [
@@ -554,32 +416,32 @@
             "type": "C"
           }
         ],
-        "credit_total": 101.0,
-        "max_loss_total": 899.0,
-        "bpr_total": 899.0,
+        "credit_total": 102.0,
+        "max_loss_total": 898.0,
+        "bpr_total": 898.0,
         "pop": 0.804,
         "tag": "paper",
         "manage": {
           "profit_target_pct": 50,
           "close_debit": 0.51,
-          "stop_debit": 2.52,
+          "stop_debit": 2.55,
           "exit_dte": 21
         },
         "fits_live_cap": false,
-        "live_cap": 618.73,
+        "live_cap": 619.21,
         "suggested_width": 7,
-        "fit_note": "\u26a0 max loss $899 > 10% live cap ($619) \u2014 narrow to ~7-wide for live, or keep on paper.",
-        "text": "QQQ IC \u00d71 \u2014 SELL 585P / BUY 575P / SELL 735C / BUY 745C (2027-01-22) @ $1.01 net credit. Max loss $899. After fill: GTC buy-to-close @ $0.51 (50%). \u26a0 max loss $899 > 10% live cap ($619) \u2014 narrow to ~7-wide for live, or keep on paper."
+        "fit_note": "\u26a0 max loss $898 > 10% live cap ($619) \u2014 narrow to ~7-wide for live, or keep on paper.",
+        "text": "QQQ IC \u00d71 \u2014 SELL 585P / BUY 575P / SELL 735C / BUY 745C (2027-01-22) @ $1.02 net credit. Max loss $898. After fill: GTC buy-to-close @ $0.51 (50%). \u26a0 max loss $898 > 10% live cap ($619) \u2014 narrow to ~7-wide for live, or keep on paper."
       },
-      "posted_at": "2026-12-17T17:45:57.410174+00:00"
+      "posted_at": "2026-12-17T17:49:46.449515+00:00"
     }
   ],
   "skipped": {
-    "DIA": "failed: pv: credit/width 0.04 < 0.10",
-    "XLE": "failed: pv: spread short 40%/long 67%",
+    "DIA": "failed: pv: credit/width 0.01 < 0.10",
+    "XLE": "failed: pv: spread short 35%/long 67%",
     "XLF": "failed: pv: spread short 25%/long 67%",
     "XLV": "failed: pv: spread short 35%/long 62%",
-    "XLI": "failed: pv: spread short 25%/long 89%",
+    "XLI": "failed: pv: spread short 26%/long 89%",
     "SLV": "iv_rank 25% (floor 30%)",
     "TSLA": "iv_rank 25% (floor 30%)"
   }
