@@ -1,19 +1,19 @@
 # Ledger Summary
 
-_Generated 2026-12-17T20:54:52.404772+00:00 from tastytrade transaction history._
+_Generated 2026-12-18T13:10:20.253568+00:00 from tastytrade transaction history._
 
 ## Reconciliation
 
 | Item | Amount |
 |---|---:|
 | Starting capital | $3,389.91 |
-| Net liq (now) | $6,381.70 |
+| Net liq (now) | $6,188.91 |
 | Strategy realized (closed) | $+214.08 |
-| Strategy unrealized (open) | $+4,433.76 |
-| **Strategy P&L** | **$+4,647.84** |
+| Strategy unrealized (open) | $+4,053.76 |
+| **Strategy P&L** | **$+4,267.84** |
 | Money movement | $-1,869.98 |
-| Non-strategy activity | $+213.92 |
-| **Account P&L** | **$+2,991.79** |
+| Non-strategy activity | $+401.13 |
+| **Account P&L** | **$+2,799.00** |
 
 _Account P&L = strategy P&L + money movement + non-strategy activity (pre-ledger positions closed in-window). Total fees paid: $170.11._
 
@@ -90,5 +90,5 @@ _Account P&L = strategy P&L + money movement + non-strategy activity (pre-ledger
 | ledger_057_nvda | NVDA | 2026-12-08 | 2026-12-11 | closed | $-11.27 | — |
 | ledger_058_nvda | NVDA | 2026-12-11 | 2026-12-11 | closed | $-12.27 | — |
 | ledger_059_nvda | NVDA | 2026-12-11 | 2026-12-11 | closed | $+21.75 | — |
-| ledger_060_nvda | NVDA | 2026-12-11 | — | open | — | $+2,387.88 |
-| ledger_061_nvda | NVDA | 2026-12-17 | — | open | — | $+2,045.88 |
+| ledger_060_nvda | NVDA | 2026-12-11 | — | open | — | $+2,197.88 |
+| ledger_061_nvda | NVDA | 2026-12-17 | — | open | — | $+1,855.88 |
