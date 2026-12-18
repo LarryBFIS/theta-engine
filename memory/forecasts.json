@@ -7342,7 +7342,13 @@
       "model": "claude-haiku-4-5",
       "vol_verdict": "implied_rich",
       "market_view": "VIX 25.48, elevated regime, premium rich (-3% day confirms volatility crush opportunity). Timing is favorable for SHORT premium, but we are already long 3 open positions with QQQ (us_tech) showing weakness; adding call verticals into an up-move risk compounds directional and clus",
-      "resolved": false
+      "resolved": true,
+      "resolved_at": "2026-12-18",
+      "actual_price": 715.57,
+      "realized_move_pct": 0.0164,
+      "realized_move_signed": 0.0164,
+      "stayed_in_range": true,
+      "vol_call_correct": true
     },
     {
       "id": "1e4cd61435ba",
@@ -7357,7 +7363,13 @@
       "model": "claude-haiku-4-5",
       "vol_verdict": "implied_rich",
       "market_view": "VIX 25.48, elevated regime, premium rich (-3% day confirms volatility crush opportunity). Timing is favorable for SHORT premium, but we are already long 3 open positions with QQQ (us_tech) showing weakness; adding call verticals into an up-move risk compounds directional and clus",
-      "resolved": false
+      "resolved": true,
+      "resolved_at": "2026-12-18",
+      "actual_price": 664.41,
+      "realized_move_pct": 0.0478,
+      "realized_move_signed": 0.0478,
+      "stayed_in_range": false,
+      "vol_call_correct": false
     },
     {
       "id": "0df7ff53d57b",
@@ -7372,7 +7384,13 @@
       "model": "claude-haiku-4-5",
       "vol_verdict": "implied_rich",
       "market_view": "VIX 25.48, elevated regime, premium rich (-3% day confirms volatility crush opportunity). Timing is favorable for SHORT premium, but we are already long 3 open positions with QQQ (us_tech) showing weakness; adding call verticals into an up-move risk compounds directional and clus",
-      "resolved": false
+      "resolved": true,
+      "resolved_at": "2026-12-18",
+      "actual_price": 265.15,
+      "realized_move_pct": 0.0039,
+      "realized_move_signed": 0.0039,
+      "stayed_in_range": true,
+      "vol_call_correct": true
     },
     {
       "id": "eb756cb925c4",
@@ -7387,7 +7405,13 @@
       "model": "claude-haiku-4-5",
       "vol_verdict": "implied_rich",
       "market_view": "VIX 25.48, elevated regime, premium rich (-3% day confirms volatility crush opportunity). Timing is favorable for SHORT premium, but we are already long 3 open positions with QQQ (us_tech) showing weakness; adding call verticals into an up-move risk compounds directional and clus",
-      "resolved": false
+      "resolved": true,
+      "resolved_at": "2026-12-18",
+      "actual_price": 489.61,
+      "realized_move_pct": 0.0044,
+      "realized_move_signed": -0.0044,
+      "stayed_in_range": true,
+      "vol_call_correct": true
     },
     {
       "id": "37468afafc27",
@@ -7402,7 +7426,13 @@
       "model": "claude-haiku-4-5",
       "vol_verdict": "implied_rich",
       "market_view": "VIX 25.48, elevated regime, premium rich (-3% day confirms volatility crush opportunity). Timing is favorable for SHORT premium, but we are already long 3 open positions with QQQ (us_tech) showing weakness; adding call verticals into an up-move risk compounds directional and clus",
-      "resolved": false
+      "resolved": true,
+      "resolved_at": "2026-12-18",
+      "actual_price": 375.5,
+      "realized_move_pct": 0.0821,
+      "realized_move_signed": 0.0821,
+      "stayed_in_range": false,
+      "vol_call_correct": false
     },
     {
       "id": "c5c14f3f4908",
@@ -7702,6 +7732,81 @@
       "model": null,
       "vol_verdict": null,
       "market_view": "",
+      "resolved": false
+    },
+    {
+      "id": "c0720b1b3766",
+      "index": "SPY",
+      "forecast_date": "2026-12-18",
+      "target_date": "2026-12-25",
+      "horizon_days": 7,
+      "spot_at_forecast": 715.57,
+      "iv": 0.2025,
+      "implied_move_pct": 0.028,
+      "implied_move_abs": 20.07,
+      "model": "kimi-k3",
+      "vol_verdict": "implied_rich",
+      "market_view": "Tape rallied +1% with VIX 20.67 (elevated) \u2014 premium is rich, but the tape has upside momentum into late-December seasonal drift, so fading strength with call spreads is poorly timed right now. I'd rather harvest this vol put-side or after the rip stalls, not into it.",
+      "resolved": false
+    },
+    {
+      "id": "03d2d3282bfa",
+      "index": "QQQ",
+      "forecast_date": "2026-12-18",
+      "target_date": "2026-12-25",
+      "horizon_days": 7,
+      "spot_at_forecast": 664.41,
+      "iv": 0.2764,
+      "implied_move_pct": 0.0383,
+      "implied_move_abs": 25.43,
+      "model": "kimi-k3",
+      "vol_verdict": "implied_rich",
+      "market_view": "Tape rallied +1% with VIX 20.67 (elevated) \u2014 premium is rich, but the tape has upside momentum into late-December seasonal drift, so fading strength with call spreads is poorly timed right now. I'd rather harvest this vol put-side or after the rip stalls, not into it.",
+      "resolved": false
+    },
+    {
+      "id": "e1ac2b878e7a",
+      "index": "IWM",
+      "forecast_date": "2026-12-18",
+      "target_date": "2026-12-25",
+      "horizon_days": 7,
+      "spot_at_forecast": 265.15,
+      "iv": 0.2195,
+      "implied_move_pct": 0.0304,
+      "implied_move_abs": 8.06,
+      "model": "kimi-k3",
+      "vol_verdict": "implied_rich",
+      "market_view": "Tape rallied +1% with VIX 20.67 (elevated) \u2014 premium is rich, but the tape has upside momentum into late-December seasonal drift, so fading strength with call spreads is poorly timed right now. I'd rather harvest this vol put-side or after the rip stalls, not into it.",
+      "resolved": false
+    },
+    {
+      "id": "2c28ce3b02ad",
+      "index": "DIA",
+      "forecast_date": "2026-12-18",
+      "target_date": "2026-12-25",
+      "horizon_days": 7,
+      "spot_at_forecast": 489.61,
+      "iv": 0.1757,
+      "implied_move_pct": 0.0243,
+      "implied_move_abs": 11.91,
+      "model": "kimi-k3",
+      "vol_verdict": "implied_rich",
+      "market_view": "Tape rallied +1% with VIX 20.67 (elevated) \u2014 premium is rich, but the tape has upside momentum into late-December seasonal drift, so fading strength with call spreads is poorly timed right now. I'd rather harvest this vol put-side or after the rip stalls, not into it.",
+      "resolved": false
+    },
+    {
+      "id": "41601939a2c2",
+      "index": "TSLA",
+      "forecast_date": "2026-12-18",
+      "target_date": "2026-12-25",
+      "horizon_days": 7,
+      "spot_at_forecast": 375.5,
+      "iv": 0.4736,
+      "implied_move_pct": 0.0656,
+      "implied_move_abs": 24.63,
+      "model": "kimi-k3",
+      "vol_verdict": "implied_rich",
+      "market_view": "Tape rallied +1% with VIX 20.67 (elevated) \u2014 premium is rich, but the tape has upside momentum into late-December seasonal drift, so fading strength with call spreads is poorly timed right now. I'd rather harvest this vol put-side or after the rip stalls, not into it.",
       "resolved": false
     }
   ]
