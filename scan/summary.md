@@ -1,10 +1,10 @@
 # Opportunity scan
 
-_Generated 2026-12-18T19:49:25.726840+00:00 · short put verticals ranked by expected return on BPR · regime: normal regime (-13% day)._
+_Generated 2026-12-18T20:12:27.033251+00:00 · short put verticals ranked by expected return on BPR · regime: normal regime (-15% day)._
 
 | # | Trade | Tag | DTE | Credit | BPR | POP | Cr/BPR | EV/ctr | EV/BPR | IVR |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | QQQ 634/626p | PAPER | 35 | $0.89 | $711 | 80% | 12% | $+6 | 0.9% | 37% |
+| 1 | QQQ 635/627p | PAPER | 35 | $0.92 | $708 | 80% | 13% | $+6 | 0.9% | 35% |
 
 ## Long-vol watch · cheap IV into a catalyst (paper only)
 
