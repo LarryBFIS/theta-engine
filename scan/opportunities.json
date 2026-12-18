@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T14:13:02.652966+00:00",
+  "generated_at": "2026-12-18T14:45:33.598050+00:00",
   "regime": {
-    "vix": 20.5,
-    "vix_day_change_pct": 0.0059,
+    "vix": 20.19,
+    "vix_day_change_pct": -0.0093,
     "level": "elevated",
     "stand_down": false,
-    "note": "elevated vol \u2014 premium rich, proceed (+1% day)"
+    "note": "elevated vol \u2014 premium rich, proceed (-1% day)"
   },
   "params": {
     "min_iv_rank": 0.3,
@@ -17,88 +17,339 @@
     "longvol_max_iv_rank": 0.3,
     "longvol_catalyst_days": 14
   },
-  "top": [],
+  "top": [
+    {
+      "underlying": "QQQ",
+      "structure": "short_put_vertical",
+      "expiry": "2027-01-22",
+      "dte": 35,
+      "short_strike": 620.0,
+      "long_strike": 610.0,
+      "short_symbol": "QQQ   270122P00620000",
+      "long_symbol": "QQQ   270122P00610000",
+      "width": 10.0,
+      "credit": 1.12,
+      "mid_credit": 1.22,
+      "fees_est": 3.0,
+      "bpr": 888.0,
+      "max_loss": 888.0,
+      "pop": 0.794,
+      "short_delta": 0.183,
+      "short_spread_pct": 0.02,
+      "credit_to_bpr": 0.126,
+      "ev_per_contract": 6.84,
+      "ev_on_bpr": 0.0077,
+      "iv": 0.2764,
+      "iv_rank": 0.49,
+      "underlying_price": 667.52,
+      "liquidity": 4,
+      "earnings_date": null,
+      "tag": "paper",
+      "sized_for": "paper",
+      "contracts": 1,
+      "max_loss_total": 888.0,
+      "bpr_total": 888.0,
+      "trend": "mixed",
+      "sized_capped": true,
+      "reasoning": "\u26a0\ufe0f BE CAREFUL \u2014 tech ETF with a losing record (-$567). short put vertical 620/610p \u00d71 \u2014 rich premium. Edge: IV rank 49%, EV $+7/ctr (+0.8% on BPR). POP 79% \u00b7 credit $1.12 \u00b7 max loss $888 \u00b7 BPR $888 \u00b7 35 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
+      "learn_multiplier": 0.61,
+      "learn_notes": [
+        "asset_class=single_name \u00d70.71",
+        "cluster=us_tech \u00d70.77",
+        "structure=short_put_vertical \u00d71.12"
+      ],
+      "rank_score": 0.004697,
+      "agent_action": "guarded",
+      "agent_reason": "us_tech/single_name is a proven loser in our book (27%/25% win rates) and heavily overlaps the open SPY equity-beta risk on a down day.",
+      "guarded_warn": true,
+      "demoted": "guarded \u2014 surfaced with a caution, paper only",
+      "agent_reviewed": true,
+      "news_risk": {
+        "level": "clear",
+        "hits": []
+      },
+      "net_liq": 6085.126,
+      "ticket": {
+        "underlying": "QQQ",
+        "code": "VP",
+        "order_type": "Net Credit",
+        "limit": 1.12,
+        "contracts": 1,
+        "expiry": "2027-01-22",
+        "legs": [
+          {
+            "action": "SELL",
+            "qty": 1,
+            "expiry": "2027-01-22",
+            "strike": 620.0,
+            "type": "P"
+          },
+          {
+            "action": "BUY",
+            "qty": 1,
+            "expiry": "2027-01-22",
+            "strike": 610.0,
+            "type": "P"
+          }
+        ],
+        "credit_total": 112.0,
+        "max_loss_total": 888.0,
+        "bpr_total": 888.0,
+        "pop": 0.794,
+        "tag": "paper",
+        "manage": {
+          "profit_target_pct": 50,
+          "close_debit": 0.56,
+          "stop_debit": 2.8,
+          "exit_dte": 21
+        },
+        "fits_live_cap": false,
+        "live_cap": 608.51,
+        "suggested_width": 7,
+        "fit_note": "\u26a0 max loss $888 > 10% live cap ($609) \u2014 narrow to ~7-wide for live, or keep on paper.",
+        "text": "QQQ VP \u00d71 \u2014 SELL 620P / BUY 610P (2027-01-22) @ $1.12 net credit. Max loss $888. After fill: GTC buy-to-close @ $0.56 (50%). \u26a0 max loss $888 > 10% live cap ($609) \u2014 narrow to ~7-wide for live, or keep on paper."
+      },
+      "posted_at": "2026-12-18T14:45:33.598050+00:00"
+    }
+  ],
   "long_vol": [],
   "events": [],
   "learnings": {
     "global": {
-      "closed": 140,
+      "closed": 141,
       "wins": 49,
-      "losses": 91,
-      "win_rate": 0.35,
-      "total_pnl": -18470.0
+      "losses": 92,
+      "win_rate": 0.348,
+      "total_pnl": -18555.5
     },
     "min_sample": 20,
     "actionable": [
       {
         "dim": "asset_class",
         "value": "index_etf",
-        "multiplier": 1.3,
+        "multiplier": 1.292,
         "recommendation": "favor",
-        "n": 68
+        "n": 69
       },
       {
         "dim": "asset_class",
         "value": "single_name",
-        "multiplier": 0.705,
+        "multiplier": 0.709,
         "recommendation": "AVOID (neg expectancy; wr 25% < prior 35%)",
         "n": 65
       },
       {
         "dim": "structure",
         "value": "short_put_vertical",
-        "multiplier": 1.111,
+        "multiplier": 1.118,
         "recommendation": "favor",
         "n": 89
       },
       {
         "dim": "structure",
         "value": "short_call_vertical",
-        "multiplier": 0.889,
+        "multiplier": 0.878,
         "recommendation": "AVOID (neg expectancy; wr 31% < prior 35%)",
-        "n": 43
+        "n": 44
       },
       {
         "dim": "cluster",
         "value": "us_index",
-        "multiplier": 1.388,
+        "multiplier": 1.378,
         "recommendation": "favor",
-        "n": 61
+        "n": 62
       },
       {
         "dim": "cluster",
         "value": "us_tech",
-        "multiplier": 0.766,
+        "multiplier": 0.77,
         "recommendation": "AVOID (neg expectancy; wr 27% < prior 35%)",
         "n": 59
       },
       {
         "dim": "size",
         "value": "2x",
-        "multiplier": 1.05,
+        "multiplier": 1.056,
         "recommendation": "favor",
         "n": 24
       },
       {
         "dim": "size",
         "value": "1x",
-        "multiplier": 1.098,
+        "multiplier": 1.093,
         "recommendation": "favor",
-        "n": 85
+        "n": 86
       }
     ]
   },
-  "agent": null,
-  "all_candidates": [],
+  "agent": {
+    "generated_at": "2026-12-18T14:45:33.240292+00:00",
+    "model": "kimi-k3",
+    "market_view": "VIX 20.2 in an elevated regime with the tape down ~1% \u2014 premium is decent but the book is already long-delta via the open SPY put spread and the tape is soft. Adding more short-put exposure now is stacking long-delta into a falling tape, not harvesting a dislocation.",
+    "portfolio_note": "Book risk is small (1 open SPY put spread, +$12), but both candidates pile the same broad-equity long-delta/short-vol bet on top of it. Concentration, not position count, is the binding risk here.",
+    "vol_verdict": "fair",
+    "reviewed": 2,
+    "vetoed": 2,
+    "downsized": 0,
+    "decisions": [
+      {
+        "id": "SPY|short_put_vertical|680/671",
+        "action": "veto",
+        "reason": "Duplicates our open SPY put spread \u2014 same name, same directional bet, per-name cap already at 1 \u2014 and adds long-delta into a -1% tape."
+      },
+      {
+        "id": "QQQ|short_put_vertical|620/610",
+        "action": "veto",
+        "reason": "us_tech/single_name is a proven loser in our book (27%/25% win rates) and heavily overlaps the open SPY equity-beta risk on a down day."
+      }
+    ]
+  },
+  "all_candidates": [
+    {
+      "underlying": "SPY",
+      "structure": "short_put_vertical",
+      "expiry": "2027-01-22",
+      "dte": 35,
+      "short_strike": 680.0,
+      "long_strike": 671.0,
+      "short_symbol": "SPY   270122P00680000",
+      "long_symbol": "SPY   270122P00671000",
+      "width": 9.0,
+      "credit": 0.93,
+      "mid_credit": 1.0,
+      "fees_est": 3.0,
+      "bpr": 807.0,
+      "max_loss": 807.0,
+      "pop": 0.797,
+      "short_delta": 0.186,
+      "short_spread_pct": 0.017,
+      "credit_to_bpr": 0.115,
+      "ev_per_contract": 5.71,
+      "ev_on_bpr": 0.0071,
+      "iv": 0.2025,
+      "iv_rank": 0.424,
+      "underlying_price": 717.76,
+      "liquidity": 4,
+      "earnings_date": null,
+      "tag": "paper",
+      "sized_for": "paper",
+      "contracts": 1,
+      "max_loss_total": 807.0,
+      "bpr_total": 807.0,
+      "trend": "mixed",
+      "sized_capped": true,
+      "reasoning": "short put vertical 680/671p \u00d71 \u2014 rich premium. Edge: IV rank 42%, EV $+6/ctr (+0.7% on BPR). POP 80% \u00b7 credit $0.93 \u00b7 max loss $807 \u00b7 BPR $807 \u00b7 35 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
+      "learn_multiplier": 1.6,
+      "learn_notes": [
+        "asset_class=index_etf \u00d71.29",
+        "cluster=us_index \u00d71.38",
+        "structure=short_put_vertical \u00d71.12"
+      ],
+      "rank_score": 0.01136,
+      "agent_action": "veto",
+      "agent_reason": "Duplicates our open SPY put spread \u2014 same name, same directional bet, per-name cap already at 1 \u2014 and adds long-delta into a -1% tape."
+    },
+    {
+      "underlying": "QQQ",
+      "structure": "short_put_vertical",
+      "expiry": "2027-01-22",
+      "dte": 35,
+      "short_strike": 620.0,
+      "long_strike": 610.0,
+      "short_symbol": "QQQ   270122P00620000",
+      "long_symbol": "QQQ   270122P00610000",
+      "width": 10.0,
+      "credit": 1.12,
+      "mid_credit": 1.22,
+      "fees_est": 3.0,
+      "bpr": 888.0,
+      "max_loss": 888.0,
+      "pop": 0.794,
+      "short_delta": 0.183,
+      "short_spread_pct": 0.02,
+      "credit_to_bpr": 0.126,
+      "ev_per_contract": 6.84,
+      "ev_on_bpr": 0.0077,
+      "iv": 0.2764,
+      "iv_rank": 0.49,
+      "underlying_price": 667.52,
+      "liquidity": 4,
+      "earnings_date": null,
+      "tag": "paper",
+      "sized_for": "paper",
+      "contracts": 1,
+      "max_loss_total": 888.0,
+      "bpr_total": 888.0,
+      "trend": "mixed",
+      "sized_capped": true,
+      "reasoning": "\u26a0\ufe0f BE CAREFUL \u2014 tech ETF with a losing record (-$567). short put vertical 620/610p \u00d71 \u2014 rich premium. Edge: IV rank 49%, EV $+7/ctr (+0.8% on BPR). POP 79% \u00b7 credit $1.12 \u00b7 max loss $888 \u00b7 BPR $888 \u00b7 35 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
+      "learn_multiplier": 0.61,
+      "learn_notes": [
+        "asset_class=single_name \u00d70.71",
+        "cluster=us_tech \u00d70.77",
+        "structure=short_put_vertical \u00d71.12"
+      ],
+      "rank_score": 0.004697,
+      "agent_action": "guarded",
+      "agent_reason": "us_tech/single_name is a proven loser in our book (27%/25% win rates) and heavily overlaps the open SPY equity-beta risk on a down day.",
+      "guarded_warn": true,
+      "demoted": "guarded \u2014 surfaced with a caution, paper only",
+      "agent_reviewed": true,
+      "news_risk": {
+        "level": "clear",
+        "hits": []
+      },
+      "net_liq": 6085.126,
+      "ticket": {
+        "underlying": "QQQ",
+        "code": "VP",
+        "order_type": "Net Credit",
+        "limit": 1.12,
+        "contracts": 1,
+        "expiry": "2027-01-22",
+        "legs": [
+          {
+            "action": "SELL",
+            "qty": 1,
+            "expiry": "2027-01-22",
+            "strike": 620.0,
+            "type": "P"
+          },
+          {
+            "action": "BUY",
+            "qty": 1,
+            "expiry": "2027-01-22",
+            "strike": 610.0,
+            "type": "P"
+          }
+        ],
+        "credit_total": 112.0,
+        "max_loss_total": 888.0,
+        "bpr_total": 888.0,
+        "pop": 0.794,
+        "tag": "paper",
+        "manage": {
+          "profit_target_pct": 50,
+          "close_debit": 0.56,
+          "stop_debit": 2.8,
+          "exit_dte": 21
+        },
+        "fits_live_cap": false,
+        "live_cap": 608.51,
+        "suggested_width": 7,
+        "fit_note": "\u26a0 max loss $888 > 10% live cap ($609) \u2014 narrow to ~7-wide for live, or keep on paper.",
+        "text": "QQQ VP \u00d71 \u2014 SELL 620P / BUY 610P (2027-01-22) @ $1.12 net credit. Max loss $888. After fill: GTC buy-to-close @ $0.56 (50%). \u26a0 max loss $888 > 10% live cap ($609) \u2014 narrow to ~7-wide for live, or keep on paper."
+      },
+      "posted_at": "2026-12-18T14:45:33.598050+00:00"
+    }
+  ],
   "skipped": {
-    "SPY": "failed: pv: credit/width 0.09 < 0.10",
-    "IWM": "failed: pv: credit/width 0.08 < 0.10",
-    "DIA": "failed: pv: spread short 81%/long 37%",
-    "QQQ": "failed: pv: spread short 42%/long 51%",
-    "XLE": "failed: pv: spread short 47%/long 129%",
-    "XLF": "failed: pv: no/invalid leg quote",
-    "XLV": "failed: pv: no/invalid leg quote",
-    "XLI": "failed: pv: spread short 165%/long 185%",
+    "IWM": "failed: pv: credit/width 0.09 < 0.10",
+    "DIA": "failed: pv: spread short 44%/long 20%",
+    "XLE": "failed: pv: spread short 94%/long 181%",
+    "XLF": "failed: pv: spread short 148%/long 165%",
+    "XLV": "failed: pv: spread short 87%/long 123%",
+    "XLI": "failed: pv: spread short 41%/long 83%",
     "SLV": "iv_rank 24% (floor 30%)",
     "TSLA": "iv_rank 24% (floor 30%)"
   }
