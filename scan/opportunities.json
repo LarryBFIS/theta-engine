@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T12:49:33.899535+00:00",
+  "generated_at": "2026-12-18T13:11:54.653515+00:00",
   "regime": {
-    "vix": 20.67,
-    "vix_day_change_pct": 0.0142,
+    "vix": 20.74,
+    "vix_day_change_pct": 0.0177,
     "level": "elevated",
     "stand_down": false,
-    "note": "elevated vol \u2014 premium rich, proceed (+1% day)"
+    "note": "elevated vol \u2014 premium rich, proceed (+2% day)"
   },
   "params": {
     "min_iv_rank": 0.3,
@@ -88,73 +88,13 @@
       }
     ]
   },
-  "agent": {
-    "generated_at": "2026-12-18T12:49:33.885660+00:00",
-    "model": "kimi-k3",
-    "market_view": "Tape rallied +1% with VIX 20.67 (elevated) \u2014 premium is rich, but the tape has upside momentum into late-December seasonal drift, so fading strength with call spreads is poorly timed right now. I'd rather harvest this vol put-side or after the rip stalls, not into it.",
-    "portfolio_note": "The open book is already one correlated equity-beta bet: SPY+IWM (us_index at 2) plus QQQ, and this candidate would double SPY and push us_index to its cap. That is concentration dressed as diversification on a book with a losing realized track record \u2014 keep dry powder.",
-    "vol_verdict": "implied_rich",
-    "reviewed": 1,
-    "vetoed": 1,
-    "downsized": 0,
-    "decisions": [
-      {
-        "id": "SPY|short_call_vertical|753/762",
-        "action": "veto",
-        "reason": "Our own book shows short_call_vertical is a negative-expectancy structure (31% WR vs 35% prior), this doubles SPY (already 1 open) and takes us_index to its cap as one correlated bet, and selling calls into a +1% rip near year-end is bad ti"
-      }
-    ]
-  },
-  "all_candidates": [
-    {
-      "underlying": "SPY",
-      "structure": "short_call_vertical",
-      "expiry": "2027-01-22",
-      "dte": 35,
-      "short_strike": 753.0,
-      "long_strike": 762.0,
-      "short_symbol": "SPY   270122C00753000",
-      "long_symbol": "SPY   270122C00762000",
-      "width": 9.0,
-      "credit": 0.94,
-      "mid_credit": 1.11,
-      "fees_est": 3.0,
-      "bpr": 806.0,
-      "max_loss": 806.0,
-      "pop": 0.801,
-      "short_delta": 0.217,
-      "short_spread_pct": 0.075,
-      "credit_to_bpr": 0.117,
-      "ev_per_contract": 6.54,
-      "ev_on_bpr": 0.0081,
-      "iv": 0.2025,
-      "iv_rank": 0.424,
-      "underlying_price": 715.57,
-      "liquidity": 4,
-      "earnings_date": null,
-      "tag": "paper",
-      "sized_for": "paper",
-      "contracts": 1,
-      "max_loss_total": 806.0,
-      "bpr_total": 806.0,
-      "trend": "bearish",
-      "sized_capped": true,
-      "reasoning": "short call vertical 753/762c \u00d71 \u2014 bearish lean. Edge: IV rank 42%, EV $+7/ctr (+0.8% on BPR). POP 80% \u00b7 credit $0.94 \u00b7 max loss $806 \u00b7 BPR $806 \u00b7 35 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
-      "learn_multiplier": 1.575,
-      "learn_notes": [
-        "asset_class=index_etf \u00d71.29",
-        "cluster=us_index \u00d71.38",
-        "structure=short_call_vertical \u00d70.88"
-      ],
-      "rank_score": 0.012757,
-      "agent_action": "veto",
-      "agent_reason": "Our own book shows short_call_vertical is a negative-expectancy structure (31% WR vs 35% prior), this doubles SPY (already 1 open) and takes us_index to its cap as one correlated bet, and selling calls into a +1% rip near year-end is bad ti"
-    }
-  ],
+  "agent": null,
+  "all_candidates": [],
   "skipped": {
+    "SPY": "failed: pv: credit/width 0.09 < 0.10",
     "IWM": "failed: pv: credit/width 0.08 < 0.10",
     "DIA": "failed: pv: spread short 81%/long 37%",
-    "QQQ": "failed: pv: spread short 55%/long 68%",
+    "QQQ": "failed: pv: spread short 63%/long 68%",
     "XLE": "failed: pv: spread short 47%/long 129%",
     "XLF": "failed: pv: no/invalid leg quote",
     "XLV": "failed: pv: no/invalid leg quote",
