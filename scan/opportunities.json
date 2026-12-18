@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T17:13:19.285922+00:00",
+  "generated_at": "2026-12-18T17:45:10.912146+00:00",
   "regime": {
-    "vix": 18.04,
-    "vix_day_change_pct": -0.1148,
+    "vix": 17.92,
+    "vix_day_change_pct": -0.1207,
     "level": "normal",
     "stand_down": false,
-    "note": "normal regime (-11% day)"
+    "note": "normal regime (-12% day)"
   },
   "params": {
     "min_iv_rank": 0.3,
@@ -37,20 +37,20 @@
       },
       "width": 10.0,
       "credit": 1.14,
-      "put_credit": 0.72,
-      "call_credit": 0.42,
+      "put_credit": 0.75,
+      "call_credit": 0.39,
       "fees_est": 3.0,
       "bpr": 886.0,
       "max_loss": 886.0,
-      "pop": 0.764,
-      "put_short_delta": 0.097,
-      "call_short_delta": 0.141,
+      "pop": 0.766,
+      "put_short_delta": 0.1,
+      "call_short_delta": 0.136,
       "credit_to_bpr": 0.129,
-      "ev_per_contract": 0.2,
-      "ev_on_bpr": 0.0002,
-      "iv": 0.2427,
-      "iv_rank": 0.385,
-      "underlying_price": 676.08,
+      "ev_per_contract": 0.68,
+      "ev_on_bpr": 0.0008,
+      "iv": 0.2417,
+      "iv_rank": 0.378,
+      "underlying_price": 675.05,
       "liquidity": 4,
       "earnings_date": null,
       "tag": "paper",
@@ -60,15 +60,15 @@
       "bpr_total": 886.0,
       "trend": "mixed",
       "sized_capped": true,
-      "reasoning": "\u26a0\ufe0f BE CAREFUL \u2014 tech ETF with a losing record (-$567). iron condor 615/605p + 735/745c \u00d71 \u2014 neutral \u2014 defined-risk both sides. Edge: IV rank 38%, EV $+0/ctr (+0.0% on BPR). POP 76% \u00b7 credit $1.14 \u00b7 max loss $886 \u00b7 BPR $886 \u00b7 35 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
-      "learn_multiplier": 0.546,
+      "reasoning": "\u26a0\ufe0f BE CAREFUL \u2014 tech ETF with a losing record (-$567). iron condor 615/605p + 735/745c \u00d71 \u2014 neutral \u2014 defined-risk both sides. Edge: IV rank 38%, EV $+1/ctr (+0.1% on BPR). POP 77% \u00b7 credit $1.14 \u00b7 max loss $886 \u00b7 BPR $886 \u00b7 35 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
+      "learn_multiplier": 0.534,
       "learn_notes": [
-        "asset_class=single_name \u00d70.71",
-        "cluster=us_tech \u00d70.77"
+        "asset_class=single_name \u00d70.70",
+        "cluster=us_tech \u00d70.76"
       ],
-      "rank_score": 0.000109,
+      "rank_score": 0.000427,
       "agent_action": "guarded",
-      "agent_reason": "Near-zero EV (0.0002) on a second correlated QQQ position in the us_tech cluster \u2014 a negative-expectancy bucket for us \u2014 sold into an -11% down day with VIX only 18, so the put side is poorly timed and the premium does not compensate the ga",
+      "agent_reason": "Adds a second correlated QQQ/us_tech position on a negative-expectancy cluster with an embedded short-call vertical (also negative expectancy), at a thin 0.38 IV rank and ~zero EV just as implieds compressed 12% \u2014 unwise even if caps techni",
       "guarded_warn": true,
       "demoted": "guarded \u2014 surfaced with a caution, paper only",
       "agent_reviewed": true,
@@ -76,7 +76,7 @@
         "level": "clear",
         "hits": []
       },
-      "net_liq": 6335.664,
+      "net_liq": 6430.823,
       "ticket": {
         "underlying": "QQQ",
         "code": "IC",
@@ -117,7 +117,7 @@
         "credit_total": 114.0,
         "max_loss_total": 886.0,
         "bpr_total": 886.0,
-        "pop": 0.764,
+        "pop": 0.766,
         "tag": "paper",
         "manage": {
           "profit_target_pct": 50,
@@ -126,90 +126,90 @@
           "exit_dte": 21
         },
         "fits_live_cap": false,
-        "live_cap": 633.57,
+        "live_cap": 643.08,
         "suggested_width": 7,
-        "fit_note": "\u26a0 max loss $886 > 10% live cap ($634) \u2014 narrow to ~7-wide for live, or keep on paper.",
-        "text": "QQQ IC \u00d71 \u2014 SELL 615P / BUY 605P / SELL 735C / BUY 745C (2027-01-22) @ $1.14 net credit. Max loss $886. After fill: GTC buy-to-close @ $0.57 (50%). \u26a0 max loss $886 > 10% live cap ($634) \u2014 narrow to ~7-wide for live, or keep on paper."
+        "fit_note": "\u26a0 max loss $886 > 10% live cap ($643) \u2014 narrow to ~7-wide for live, or keep on paper.",
+        "text": "QQQ IC \u00d71 \u2014 SELL 615P / BUY 605P / SELL 735C / BUY 745C (2027-01-22) @ $1.14 net credit. Max loss $886. After fill: GTC buy-to-close @ $0.57 (50%). \u26a0 max loss $886 > 10% live cap ($643) \u2014 narrow to ~7-wide for live, or keep on paper."
       },
-      "posted_at": "2026-12-18T17:13:19.285922+00:00"
+      "posted_at": "2026-12-18T17:45:10.912146+00:00"
     }
   ],
   "long_vol": [],
   "events": [],
   "learnings": {
     "global": {
-      "closed": 141,
-      "wins": 49,
+      "closed": 142,
+      "wins": 50,
       "losses": 92,
-      "win_rate": 0.348,
-      "total_pnl": -18555.5
+      "win_rate": 0.352,
+      "total_pnl": -18506.0
     },
     "min_sample": 20,
     "actionable": [
       {
         "dim": "asset_class",
         "value": "index_etf",
-        "multiplier": 1.292,
+        "multiplier": 1.296,
         "recommendation": "favor",
-        "n": 69
+        "n": 70
       },
       {
         "dim": "asset_class",
         "value": "single_name",
-        "multiplier": 0.709,
+        "multiplier": 0.701,
         "recommendation": "AVOID (neg expectancy; wr 25% < prior 35%)",
         "n": 65
       },
       {
         "dim": "structure",
         "value": "short_put_vertical",
-        "multiplier": 1.118,
+        "multiplier": 1.122,
         "recommendation": "favor",
-        "n": 89
+        "n": 90
       },
       {
         "dim": "structure",
         "value": "short_call_vertical",
-        "multiplier": 0.878,
+        "multiplier": 0.869,
         "recommendation": "AVOID (neg expectancy; wr 31% < prior 35%)",
         "n": 44
       },
       {
         "dim": "cluster",
         "value": "us_index",
-        "multiplier": 1.378,
+        "multiplier": 1.382,
         "recommendation": "favor",
-        "n": 62
+        "n": 63
       },
       {
         "dim": "cluster",
         "value": "us_tech",
-        "multiplier": 0.77,
+        "multiplier": 0.762,
         "recommendation": "AVOID (neg expectancy; wr 27% < prior 35%)",
         "n": 59
       },
       {
         "dim": "size",
         "value": "2x",
-        "multiplier": 1.056,
-        "recommendation": "favor",
+        "multiplier": 1.046,
+        "recommendation": "neutral",
         "n": 24
       },
       {
         "dim": "size",
         "value": "1x",
-        "multiplier": 1.093,
+        "multiplier": 1.099,
         "recommendation": "favor",
-        "n": 86
+        "n": 87
       }
     ]
   },
   "agent": {
-    "generated_at": "2026-12-18T17:13:19.070144+00:00",
+    "generated_at": "2026-12-18T17:45:10.642914+00:00",
     "model": "kimi-k3",
-    "market_view": "Tape just printed a roughly -11% day while VIX sits at 18 \u2014 realized vol is far outpacing implied, and momentum is sharply lower. That is a bad moment to sell a range-bound structure on tech: the put side of any condor is being sold into an accelerating sell-off with implieds that have not repriced.",
-    "portfolio_note": "Book already holds SPY and QQQ short-vol exposure; a second QQQ position is the same us_tech bet sized up, not diversification. Keeping open risk flat into a fast tape is the right call.",
-    "vol_verdict": "implied_cheap",
+    "market_view": "Calm, normal-regime tape with VIX ~18, but implieds compressed ~12% on the day, so the premium available right now is thinner than it was this morning \u2014 a mediocre moment to sell vol, with no event excuse to lean in.",
+    "portfolio_note": "Book is tiny (1 open, +$20) but that one position is already QQQ/us_tech, so a second QQQ structure is the same bet doubled, not diversification \u2014 and us_tech is our worst realized cluster.",
+    "vol_verdict": "fair",
     "reviewed": 1,
     "vetoed": 1,
     "downsized": 0,
@@ -217,7 +217,7 @@
       {
         "id": "QQQ|iron_condor|615/735",
         "action": "veto",
-        "reason": "Near-zero EV (0.0002) on a second correlated QQQ position in the us_tech cluster \u2014 a negative-expectancy bucket for us \u2014 sold into an -11% down day with VIX only 18, so the put side is poorly timed and the premium does not compensate the ga"
+        "reason": "Adds a second correlated QQQ/us_tech position on a negative-expectancy cluster with an embedded short-call vertical (also negative expectancy), at a thin 0.38 IV rank and ~zero EV just as implieds compressed 12% \u2014 unwise even if caps techni"
       }
     ]
   },
@@ -241,20 +241,20 @@
       },
       "width": 10.0,
       "credit": 1.14,
-      "put_credit": 0.72,
-      "call_credit": 0.42,
+      "put_credit": 0.75,
+      "call_credit": 0.39,
       "fees_est": 3.0,
       "bpr": 886.0,
       "max_loss": 886.0,
-      "pop": 0.764,
-      "put_short_delta": 0.097,
-      "call_short_delta": 0.141,
+      "pop": 0.766,
+      "put_short_delta": 0.1,
+      "call_short_delta": 0.136,
       "credit_to_bpr": 0.129,
-      "ev_per_contract": 0.2,
-      "ev_on_bpr": 0.0002,
-      "iv": 0.2427,
-      "iv_rank": 0.385,
-      "underlying_price": 676.08,
+      "ev_per_contract": 0.68,
+      "ev_on_bpr": 0.0008,
+      "iv": 0.2417,
+      "iv_rank": 0.378,
+      "underlying_price": 675.05,
       "liquidity": 4,
       "earnings_date": null,
       "tag": "paper",
@@ -264,15 +264,15 @@
       "bpr_total": 886.0,
       "trend": "mixed",
       "sized_capped": true,
-      "reasoning": "\u26a0\ufe0f BE CAREFUL \u2014 tech ETF with a losing record (-$567). iron condor 615/605p + 735/745c \u00d71 \u2014 neutral \u2014 defined-risk both sides. Edge: IV rank 38%, EV $+0/ctr (+0.0% on BPR). POP 76% \u00b7 credit $1.14 \u00b7 max loss $886 \u00b7 BPR $886 \u00b7 35 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
-      "learn_multiplier": 0.546,
+      "reasoning": "\u26a0\ufe0f BE CAREFUL \u2014 tech ETF with a losing record (-$567). iron condor 615/605p + 735/745c \u00d71 \u2014 neutral \u2014 defined-risk both sides. Edge: IV rank 38%, EV $+1/ctr (+0.1% on BPR). POP 77% \u00b7 credit $1.14 \u00b7 max loss $886 \u00b7 BPR $886 \u00b7 35 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
+      "learn_multiplier": 0.534,
       "learn_notes": [
-        "asset_class=single_name \u00d70.71",
-        "cluster=us_tech \u00d70.77"
+        "asset_class=single_name \u00d70.70",
+        "cluster=us_tech \u00d70.76"
       ],
-      "rank_score": 0.000109,
+      "rank_score": 0.000427,
       "agent_action": "guarded",
-      "agent_reason": "Near-zero EV (0.0002) on a second correlated QQQ position in the us_tech cluster \u2014 a negative-expectancy bucket for us \u2014 sold into an -11% down day with VIX only 18, so the put side is poorly timed and the premium does not compensate the ga",
+      "agent_reason": "Adds a second correlated QQQ/us_tech position on a negative-expectancy cluster with an embedded short-call vertical (also negative expectancy), at a thin 0.38 IV rank and ~zero EV just as implieds compressed 12% \u2014 unwise even if caps techni",
       "guarded_warn": true,
       "demoted": "guarded \u2014 surfaced with a caution, paper only",
       "agent_reviewed": true,
@@ -280,7 +280,7 @@
         "level": "clear",
         "hits": []
       },
-      "net_liq": 6335.664,
+      "net_liq": 6430.823,
       "ticket": {
         "underlying": "QQQ",
         "code": "IC",
@@ -321,7 +321,7 @@
         "credit_total": 114.0,
         "max_loss_total": 886.0,
         "bpr_total": 886.0,
-        "pop": 0.764,
+        "pop": 0.766,
         "tag": "paper",
         "manage": {
           "profit_target_pct": 50,
@@ -330,23 +330,23 @@
           "exit_dte": 21
         },
         "fits_live_cap": false,
-        "live_cap": 633.57,
+        "live_cap": 643.08,
         "suggested_width": 7,
-        "fit_note": "\u26a0 max loss $886 > 10% live cap ($634) \u2014 narrow to ~7-wide for live, or keep on paper.",
-        "text": "QQQ IC \u00d71 \u2014 SELL 615P / BUY 605P / SELL 735C / BUY 745C (2027-01-22) @ $1.14 net credit. Max loss $886. After fill: GTC buy-to-close @ $0.57 (50%). \u26a0 max loss $886 > 10% live cap ($634) \u2014 narrow to ~7-wide for live, or keep on paper."
+        "fit_note": "\u26a0 max loss $886 > 10% live cap ($643) \u2014 narrow to ~7-wide for live, or keep on paper.",
+        "text": "QQQ IC \u00d71 \u2014 SELL 615P / BUY 605P / SELL 735C / BUY 745C (2027-01-22) @ $1.14 net credit. Max loss $886. After fill: GTC buy-to-close @ $0.57 (50%). \u26a0 max loss $886 > 10% live cap ($643) \u2014 narrow to ~7-wide for live, or keep on paper."
       },
-      "posted_at": "2026-12-18T17:13:19.285922+00:00"
+      "posted_at": "2026-12-18T17:45:10.912146+00:00"
     }
   ],
   "skipped": {
     "SPY": "failed: pv: credit/width 0.10 < 0.10",
     "IWM": "iv_rank 14% (floor 22%)",
-    "DIA": "failed: pv: credit/width 0.06 < 0.10",
-    "XLE": "failed: pv: spread short 38%/long 137%",
-    "XLF": "failed: pv: spread short 35%/long 129%",
+    "DIA": "failed: pv: spread short 39%/long 23%",
+    "XLE": "failed: pv: spread short 45%/long 137%",
+    "XLF": "failed: pv: spread short 53%/long 129%",
     "XLV": "failed: pv: spread short 50%/long 77%",
-    "XLI": "failed: pv: spread short 62%/long 90%",
+    "XLI": "failed: pv: spread short 61%/long 73%",
     "SLV": "iv_rank 22% (floor 30%)",
-    "TSLA": "iv_rank 16% (floor 30%)"
+    "TSLA": "iv_rank 15% (floor 30%)"
   }
 }
