@@ -2893,21 +2893,55 @@
       "opened_credit": 0.91,
       "status": "open",
       "realized_pnl": null,
-      "unrealized_pnl": 15.0,
-      "current_debit": 0.76,
+      "unrealized_pnl": 13.0,
+      "current_debit": 0.78,
+      "close_reason": null
+    },
+    {
+      "id": "paper_0094_qqq",
+      "sig": "QQQ_620_735_2027-01-22",
+      "underlying": "QQQ",
+      "structure": "iron_condor",
+      "short_strike": 620.0,
+      "long_strike": 735.0,
+      "short_symbol": null,
+      "long_symbol": null,
+      "symbols": {
+        "put_short": "QQQ   270122P00620000",
+        "put_long": "QQQ   270122P00610000",
+        "call_short": "QQQ   270122C00735000",
+        "call_long": "QQQ   270122C00745000"
+      },
+      "expiry": "2027-01-22",
+      "credit": 1.07,
+      "bpr": 893.0,
+      "pop": 0.772,
+      "iv_rank": 0.372,
+      "tag": "paper",
+      "contracts": 1,
+      "event": null,
+      "close_date": null,
+      "day_trade": null,
+      "close_after_et": null,
+      "opened_at": "2026-12-21",
+      "opened_credit": 1.07,
+      "status": "open",
+      "realized_pnl": null,
+      "unrealized_pnl": -17.0,
+      "current_debit": 1.24,
       "close_reason": null
     }
   ],
-  "updated_at": "2026-12-21T14:37:01.799700+00:00",
+  "updated_at": "2026-12-21T14:45:35.641874+00:00",
   "summary": {
-    "trades": 93,
-    "open": 1,
+    "trades": 94,
+    "open": 2,
     "closed": 92,
     "wins": 37,
     "losses": 55,
     "win_rate": 0.402,
     "realized_pnl": -9860.5,
-    "open_unrealized_pnl": 15.0,
-    "total_pnl": -9845.5
+    "open_unrealized_pnl": -4.0,
+    "total_pnl": -9864.5
   }
 }
