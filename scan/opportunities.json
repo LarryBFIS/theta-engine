@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T12:49:18.024118+00:00",
+  "generated_at": "2026-12-22T13:14:10.954055+00:00",
   "regime": {
-    "vix": 17.68,
-    "vix_day_change_pct": 0.04,
+    "vix": 17.85,
+    "vix_day_change_pct": 0.05,
     "level": "normal",
     "stand_down": false,
-    "note": "normal regime (+4% day)"
+    "note": "normal regime (+5% day)"
   },
   "params": {
     "min_iv_rank": 0.3,
@@ -22,76 +22,76 @@
   "events": [],
   "learnings": {
     "global": {
-      "closed": 143,
+      "closed": 144,
       "wins": 50,
-      "losses": 93,
-      "win_rate": 0.35,
-      "total_pnl": -18709.5
+      "losses": 94,
+      "win_rate": 0.347,
+      "total_pnl": -18891.5
     },
     "min_sample": 20,
     "actionable": [
       {
         "dim": "asset_class",
         "value": "index_etf",
-        "multiplier": 1.305,
+        "multiplier": 1.313,
         "recommendation": "favor",
         "n": 70
       },
       {
         "dim": "asset_class",
         "value": "single_name",
-        "multiplier": 0.696,
+        "multiplier": 0.691,
         "recommendation": "AVOID (neg expectancy; wr 24% < prior 35%)",
-        "n": 66
+        "n": 67
       },
       {
         "dim": "structure",
         "value": "short_put_vertical",
-        "multiplier": 1.118,
+        "multiplier": 1.126,
         "recommendation": "favor",
         "n": 91
       },
       {
         "dim": "structure",
         "value": "short_call_vertical",
-        "multiplier": 0.874,
+        "multiplier": 0.879,
         "recommendation": "AVOID (neg expectancy; wr 31% < prior 35%)",
         "n": 44
       },
       {
         "dim": "cluster",
         "value": "us_index",
-        "multiplier": 1.391,
+        "multiplier": 1.399,
         "recommendation": "favor",
         "n": 63
       },
       {
         "dim": "cluster",
         "value": "us_tech",
-        "multiplier": 0.756,
+        "multiplier": 0.749,
         "recommendation": "AVOID (neg expectancy; wr 26% < prior 35%)",
-        "n": 60
+        "n": 61
       },
       {
         "dim": "size",
         "value": "2x",
-        "multiplier": 1.051,
+        "multiplier": 1.056,
         "recommendation": "favor",
         "n": 24
       },
       {
         "dim": "size",
         "value": "1x",
-        "multiplier": 1.094,
+        "multiplier": 1.09,
         "recommendation": "favor",
-        "n": 88
+        "n": 89
       }
     ]
   },
   "agent": null,
   "all_candidates": [],
   "skipped": {
-    "SPY": "failed: pv: credit/width 0.08 < 0.10",
+    "SPY": "failed: pv: credit/width 0.09 < 0.10",
     "IWM": "iv_rank 4% (floor 22%)",
     "DIA": "iv_rank 21% (floor 22%)",
     "QQQ": "iv_rank 30% (floor 30%)",
