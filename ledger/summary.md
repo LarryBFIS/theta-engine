@@ -1,6 +1,6 @@
 # Ledger Summary
 
-_Generated 2026-12-22T14:12:12.609303+00:00 from tastytrade transaction history._
+_Generated 2026-12-22T14:13:31.858708+00:00 from tastytrade transaction history._
 
 ## Reconciliation
 
