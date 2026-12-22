@@ -1,19 +1,19 @@
 # Ledger Summary
 
-_Generated 2026-12-22T16:14:14.641150+00:00 from tastytrade transaction history._
+_Generated 2026-12-22T16:20:05.431605+00:00 from tastytrade transaction history._
 
 ## Reconciliation
 
 | Item | Amount |
 |---|---:|
 | Starting capital | $3,389.91 |
-| Net liq (now) | $5,845.16 |
+| Net liq (now) | $5,818.62 |
 | Strategy realized (closed) | $+214.08 |
 | Strategy unrealized (open) | $+3,193.76 |
 | **Strategy P&L** | **$+3,407.84** |
 | Money movement | $-1,869.98 |
-| Non-strategy activity | $+917.38 |
-| **Account P&L** | **$+2,455.25** |
+| Non-strategy activity | $+890.85 |
+| **Account P&L** | **$+2,428.71** |
 
 _Account P&L = strategy P&L + money movement + non-strategy activity (pre-ledger positions closed in-window). Total fees paid: $170.11._
 
