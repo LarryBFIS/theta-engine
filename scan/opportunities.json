@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T14:46:02.251947+00:00",
+  "generated_at": "2026-12-22T14:48:53.079461+00:00",
   "regime": {
-    "vix": 17.54,
-    "vix_day_change_pct": 0.0318,
+    "vix": 17.72,
+    "vix_day_change_pct": 0.0424,
     "level": "normal",
     "stand_down": false,
-    "note": "normal regime (+3% day)"
+    "note": "normal regime (+4% day)"
   },
   "params": {
     "min_iv_rank": 0.3,
@@ -17,99 +17,7 @@
     "longvol_max_iv_rank": 0.3,
     "longvol_catalyst_days": 14
   },
-  "top": [
-    {
-      "underlying": "SPY",
-      "structure": "short_put_vertical",
-      "expiry": "2027-01-22",
-      "dte": 31,
-      "short_strike": 698.0,
-      "long_strike": 689.0,
-      "short_symbol": "SPY   270122P00698000",
-      "long_symbol": "SPY   270122P00689000",
-      "width": 9.0,
-      "credit": 0.9,
-      "mid_credit": 0.95,
-      "fees_est": 3.0,
-      "bpr": 810.0,
-      "max_loss": 810.0,
-      "pop": 0.797,
-      "short_delta": 0.189,
-      "short_spread_pct": 0.012,
-      "credit_to_bpr": 0.111,
-      "ev_per_contract": 5.55,
-      "ev_on_bpr": 0.0069,
-      "iv": 0.1669,
-      "iv_rank": 0.253,
-      "underlying_price": 727.72,
-      "liquidity": 4,
-      "earnings_date": null,
-      "tag": "paper",
-      "sized_for": "paper",
-      "contracts": 1,
-      "max_loss_total": 810.0,
-      "bpr_total": 810.0,
-      "trend": "mixed",
-      "sized_capped": true,
-      "reasoning": "short put vertical 698/689p \u00d71 \u2014 rich premium. Edge: IV rank 25%, EV $+6/ctr (+0.7% on BPR). POP 80% \u00b7 credit $0.90 \u00b7 max loss $810 \u00b7 BPR $810 \u00b7 31 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
-      "learn_multiplier": 1.6,
-      "learn_notes": [
-        "asset_class=index_etf \u00d71.30",
-        "cluster=us_index \u00d71.39",
-        "structure=short_put_vertical \u00d71.12"
-      ],
-      "rank_score": 0.01104,
-      "agent_action": "approve",
-      "agent_reason": "Favored asset class (index_etf) + favored structure (short_put_vertical), 31 DTE, solid POP 0.797, IV rank 0.253 is mid-range (neither rich nor cheap but defensible in normal regime), 1 contract fits caps, paper mode, timing is neutral-to-g",
-      "agent_reviewed": true,
-      "news_risk": {
-        "level": "clear",
-        "hits": []
-      },
-      "net_liq": 5882.653,
-      "ticket": {
-        "underlying": "SPY",
-        "code": "VP",
-        "order_type": "Net Credit",
-        "limit": 0.9,
-        "contracts": 1,
-        "expiry": "2027-01-22",
-        "legs": [
-          {
-            "action": "SELL",
-            "qty": 1,
-            "expiry": "2027-01-22",
-            "strike": 698.0,
-            "type": "P"
-          },
-          {
-            "action": "BUY",
-            "qty": 1,
-            "expiry": "2027-01-22",
-            "strike": 689.0,
-            "type": "P"
-          }
-        ],
-        "credit_total": 90.0,
-        "max_loss_total": 810.0,
-        "bpr_total": 810.0,
-        "pop": 0.797,
-        "tag": "paper",
-        "manage": {
-          "profit_target_pct": 50,
-          "close_debit": 0.45,
-          "stop_debit": 2.25,
-          "exit_dte": 21
-        },
-        "fits_live_cap": false,
-        "live_cap": 588.27,
-        "suggested_width": 6,
-        "fit_note": "\u26a0 max loss $810 > 10% live cap ($588) \u2014 narrow to ~6-wide for live, or keep on paper.",
-        "text": "SPY VP \u00d71 \u2014 SELL 698P / BUY 689P (2027-01-22) @ $0.90 net credit. Max loss $810. After fill: GTC buy-to-close @ $0.45 (50%). \u26a0 max loss $810 > 10% live cap ($588) \u2014 narrow to ~6-wide for live, or keep on paper."
-      },
-      "posted_at": "2026-12-22T14:46:02.251947+00:00"
-    }
-  ],
+  "top": [],
   "long_vol": [],
   "events": [],
   "learnings": {
@@ -180,122 +88,15 @@
       }
     ]
   },
-  "agent": {
-    "generated_at": "2026-12-22T14:46:01.921665+00:00",
-    "model": "claude-haiku-4-5",
-    "market_view": "Market up +3% in normal regime, VIX 17.54 (below mean), implied vol fairly valued. This is benign tape for premium selling\u2014no event risk and no sharp directional acceleration to frontrun.",
-    "portfolio_note": "Book is empty (0 open). Single candidate is index-based, favored structure, well-sized. No correlation concerns.",
-    "vol_verdict": "fair",
-    "reviewed": 1,
-    "vetoed": 0,
-    "downsized": 0,
-    "decisions": [
-      {
-        "id": "SPY|short_put_vertical|698/689",
-        "action": "approve",
-        "reason": "Favored asset class (index_etf) + favored structure (short_put_vertical), 31 DTE, solid POP 0.797, IV rank 0.253 is mid-range (neither rich nor cheap but defensible in normal regime), 1 contract fits caps, paper mode, timing is neutral-to-g"
-      }
-    ]
-  },
-  "all_candidates": [
-    {
-      "underlying": "SPY",
-      "structure": "short_put_vertical",
-      "expiry": "2027-01-22",
-      "dte": 31,
-      "short_strike": 698.0,
-      "long_strike": 689.0,
-      "short_symbol": "SPY   270122P00698000",
-      "long_symbol": "SPY   270122P00689000",
-      "width": 9.0,
-      "credit": 0.9,
-      "mid_credit": 0.95,
-      "fees_est": 3.0,
-      "bpr": 810.0,
-      "max_loss": 810.0,
-      "pop": 0.797,
-      "short_delta": 0.189,
-      "short_spread_pct": 0.012,
-      "credit_to_bpr": 0.111,
-      "ev_per_contract": 5.55,
-      "ev_on_bpr": 0.0069,
-      "iv": 0.1669,
-      "iv_rank": 0.253,
-      "underlying_price": 727.72,
-      "liquidity": 4,
-      "earnings_date": null,
-      "tag": "paper",
-      "sized_for": "paper",
-      "contracts": 1,
-      "max_loss_total": 810.0,
-      "bpr_total": 810.0,
-      "trend": "mixed",
-      "sized_capped": true,
-      "reasoning": "short put vertical 698/689p \u00d71 \u2014 rich premium. Edge: IV rank 25%, EV $+6/ctr (+0.7% on BPR). POP 80% \u00b7 credit $0.90 \u00b7 max loss $810 \u00b7 BPR $810 \u00b7 31 DTE. Manage: take 50% / cut 1.5\u00d7 / exit 21 DTE / no earnings.",
-      "learn_multiplier": 1.6,
-      "learn_notes": [
-        "asset_class=index_etf \u00d71.30",
-        "cluster=us_index \u00d71.39",
-        "structure=short_put_vertical \u00d71.12"
-      ],
-      "rank_score": 0.01104,
-      "agent_action": "approve",
-      "agent_reason": "Favored asset class (index_etf) + favored structure (short_put_vertical), 31 DTE, solid POP 0.797, IV rank 0.253 is mid-range (neither rich nor cheap but defensible in normal regime), 1 contract fits caps, paper mode, timing is neutral-to-g",
-      "agent_reviewed": true,
-      "news_risk": {
-        "level": "clear",
-        "hits": []
-      },
-      "net_liq": 5882.653,
-      "ticket": {
-        "underlying": "SPY",
-        "code": "VP",
-        "order_type": "Net Credit",
-        "limit": 0.9,
-        "contracts": 1,
-        "expiry": "2027-01-22",
-        "legs": [
-          {
-            "action": "SELL",
-            "qty": 1,
-            "expiry": "2027-01-22",
-            "strike": 698.0,
-            "type": "P"
-          },
-          {
-            "action": "BUY",
-            "qty": 1,
-            "expiry": "2027-01-22",
-            "strike": 689.0,
-            "type": "P"
-          }
-        ],
-        "credit_total": 90.0,
-        "max_loss_total": 810.0,
-        "bpr_total": 810.0,
-        "pop": 0.797,
-        "tag": "paper",
-        "manage": {
-          "profit_target_pct": 50,
-          "close_debit": 0.45,
-          "stop_debit": 2.25,
-          "exit_dte": 21
-        },
-        "fits_live_cap": false,
-        "live_cap": 588.27,
-        "suggested_width": 6,
-        "fit_note": "\u26a0 max loss $810 > 10% live cap ($588) \u2014 narrow to ~6-wide for live, or keep on paper.",
-        "text": "SPY VP \u00d71 \u2014 SELL 698P / BUY 689P (2027-01-22) @ $0.90 net credit. Max loss $810. After fill: GTC buy-to-close @ $0.45 (50%). \u26a0 max loss $810 > 10% live cap ($588) \u2014 narrow to ~6-wide for live, or keep on paper."
-      },
-      "posted_at": "2026-12-22T14:46:02.251947+00:00"
-    }
-  ],
+  "agent": null,
+  "all_candidates": [],
   "skipped": {
-    "IWM": "iv_rank 4% (floor 22%)",
+    "SPY": "failed: pv: credit/width 0.10 < 0.10",
+    "IWM": "iv_rank 7% (floor 22%)",
     "DIA": "iv_rank 21% (floor 22%)",
     "QQQ": "iv_rank 30% (floor 30%)",
     "XLE": "failed: pv: no/invalid leg quote",
-    "XLF": "failed: pv: spread short 92%/long 193%",
+    "XLF": "failed: pv: spread short 101%/long 190%",
     "XLV": "failed: pv: spread short 70%/long 182%",
     "XLI": "failed: pv: spread short 76%/long 127%",
     "SLV": "iv_rank 22% (floor 30%)",
