@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T14:48:38.034431+00:00",
+  "generated_at": "2026-12-23T15:12:08.236817+00:00",
   "regime": {
-    "vix": 17.26,
-    "vix_day_change_pct": 0.0153,
+    "vix": 16.73,
+    "vix_day_change_pct": -0.0159,
     "level": "normal",
     "stand_down": false,
-    "note": "normal regime (+2% day)"
+    "note": "normal regime (-2% day)"
   },
   "params": {
     "min_iv_rank": 0.3,
@@ -91,15 +91,15 @@
   "agent": null,
   "all_candidates": [],
   "skipped": {
-    "SPY": "no metrics/price",
-    "IWM": "no metrics/price",
-    "DIA": "no metrics/price",
-    "QQQ": "no metrics/price",
-    "XLE": "no metrics/price",
-    "XLF": "no metrics/price",
-    "XLV": "no metrics/price",
-    "XLI": "no metrics/price",
-    "SLV": "no metrics/price",
-    "TSLA": "no metrics/price"
+    "SPY": "failed: pv: credit/width 0.09 < 0.10",
+    "IWM": "iv_rank 6% (floor 22%)",
+    "DIA": "iv_rank 20% (floor 22%)",
+    "QQQ": "iv_rank 29% (floor 30%)",
+    "XLE": "failed: pv: no/invalid leg quote",
+    "XLF": "failed: pv: spread short 77%/long 150%",
+    "XLV": "failed: pv: spread short 73%/long 169%",
+    "XLI": "failed: pv: spread short 77%/long 147%",
+    "SLV": "iv_rank 21% (floor 30%)",
+    "TSLA": "iv_rank 6% (floor 30%)"
   }
 }
