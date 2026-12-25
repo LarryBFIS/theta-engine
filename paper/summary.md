@@ -1,6 +1,6 @@
 # Paper-trade book
 
-_Shadow P&L of the scanner's picks — zero risk, proving the edge. Updated 2026-12-25T13:48:43.443598+00:00._
+_Shadow P&L of the scanner's picks — zero risk, proving the edge. Updated 2026-12-25T14:48:51.397209+00:00._
 
 **96 trades · 2 open / 94 closed · win rate 39% · realized $-10312.00 · open $+9.00 · total $-10303.00**
 
