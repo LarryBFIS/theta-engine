@@ -1,6 +1,6 @@
 # Opportunity scan
 
-_Generated 2026-12-29T19:48:45.382447+00:00 · short put verticals ranked by expected return on BPR · regime: normal regime (+3% day)._
+_Generated 2026-12-30T12:48:50.039067+00:00 · short put verticals ranked by expected return on BPR · regime: normal regime (+0% day)._
 
 | # | Trade | Tag | DTE | Credit | BPR | POP | Cr/BPR | EV/ctr | EV/BPR | IVR |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
