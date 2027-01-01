@@ -1,6 +1,6 @@
 # Engine learnings — realized edge by bucket
 
-_Generated 2027-01-01T16:48:41.116973+00:00 · from the outcomes ledger. Buckets act on the scanner only at n ≥ 20 closes (shrunk toward the global prior). Below that they're shown but inert (×1.00)._
+_Generated 2027-01-01T17:48:46.966575+00:00 · from the outcomes ledger. Buckets act on the scanner only at n ≥ 20 closes (shrunk toward the global prior). Below that they're shown but inert (×1.00)._
 
 **Global: 145 closed · win rate 34% · realized $-19161.00**
 
